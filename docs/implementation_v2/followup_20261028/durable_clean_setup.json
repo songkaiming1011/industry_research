@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\followup_20261028\\rebuild_clean.py",
+    "--destination",
+    "durable_clean_data",
+    "--config-output",
+    "durable_clean_research.json",
+    "--input-evidence",
+    "durable_clean_inputs.json",
+    "--run-id",
+    "followup_clean_verify_002",
+    "--build-label",
+    "durable_clean_pipeline"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1606.453
+}

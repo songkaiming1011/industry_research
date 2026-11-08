@@ -1,0 +1,80 @@
+{
+  "stage": "R2",
+  "baseline_source_manifest": "docs/implementation_v2/R1/source_manifest.json",
+  "code_version": "sha256:44f34162dcd9ab9a44d35ebdf4a06b989c32c37e99aaa8c119ccc62990308083",
+  "changes": [
+    {
+      "path": "config/industry/battery_research.json",
+      "operation": "modified",
+      "before_sha256": "8d3f73224746533ce537c40405828d172f541f826865810ec9e586df59655dae",
+      "after_sha256": "63584eaa04e14d0dde36f7d3a8050f7e9f3feed08c488753b65bf5f7812b2803"
+    },
+    {
+      "path": "industry_core/pipeline.py",
+      "operation": "modified",
+      "before_sha256": "5d6872aa8797fe4779e5383f33fec597c07ba921744789685790d3005fc326b1",
+      "after_sha256": "d56554f90731c2a14871b52456ef7d708b926ecc2101cc2f8e04a1ca69a22988"
+    },
+    {
+      "path": "industry_core/schemas.py",
+      "operation": "modified",
+      "before_sha256": "49ccfbe0d31e5501bba10607d4e178c7813fdcc1e9f8172ccfb6a95fdb8fade9",
+      "after_sha256": "40ed44b5f9c3183b5559f2d72da8071269dff75eee8e2eb19c4a82cbc78efb7b"
+    },
+    {
+      "path": "industry_finance/metric_loader.py",
+      "operation": "modified",
+      "before_sha256": "29bfde44c2b23177592ccdf9ac7e81ca5663b0f98dcaed9b9fcc9b0d0b10dd5e",
+      "after_sha256": "7bc0bb3fef4451182ce5b6a61109b53db53a1ac99e2176a779379503a129bf7e"
+    },
+    {
+      "path": "ingestion/chunker.py",
+      "operation": "modified",
+      "before_sha256": "f60797d4970c1e392a216da20ecdfa7ddb11bea221b7548be1dd7eb266ad12ec",
+      "after_sha256": "874113232e30fd23f30e19e2b80d2fa8a2a01988fd34178b49e16a1d14e725e4"
+    },
+    {
+      "path": "ingestion/document_processor.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "ba0e2e86c328df2657c12b239e1f979d3ca9d40896dd473f285ffff739ed09d4"
+    },
+    {
+      "path": "ingestion/html_parser.py",
+      "operation": "modified",
+      "before_sha256": "2891c57b6766ad86557ac72df543605a730e7093aef3e4a2f932e99c6327a1e7",
+      "after_sha256": "7bc78dbb8adc611de04a519c25eb45a02283b1af70d99436b9ecbefc4b1535a9"
+    },
+    {
+      "path": "ingestion/pdf_parser.py",
+      "operation": "modified",
+      "before_sha256": "3c35d5c60c9350beef182084a1c238ebbd7665bb9ce341d595081b87dc538b36",
+      "after_sha256": "008337d7aa3d976765caaeaab750d785c3d8dd733eb016d2417d6c49b6c9ee09"
+    },
+    {
+      "path": "ingestion/real_parsers.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "3e2b73835fe3b58bff11dbd777c5b22d5482c28a09d1175d2e35e0fb99667435"
+    },
+    {
+      "path": "ingestion/source_importer.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "c1d34aea28fb7d793434732a2b84666d25b9b2049084eb130a057e85be005394"
+    },
+    {
+      "path": "ingestion/versions.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "019fa7f3f8a106d179ac141fc693b972f6586877b0bdb9d2c61c80533c8862ae"
+    },
+    {
+      "path": "tests/industry/test_r2_parsing.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "9543d3b89a1f26f1105554942fc2064f2d6656e8a47b2812b910c87dee451703"
+    }
+  ],
+  "documentation_directory": "docs/implementation_v2/R2"
+}

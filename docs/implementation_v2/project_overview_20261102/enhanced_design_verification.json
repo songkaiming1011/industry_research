@@ -1,0 +1,49 @@
+﻿{
+    "document":  "docs/方向一_AI辅助行业研究系统_推荐增强版完整设计方案_20261102.md",
+    "sha256":  "1aa29003d446f5e7e6d67cd3184808074d8b6c995a492312db98d8281cd3fc30",
+    "lines":  682,
+    "characters":  24500,
+    "numbered_sections":  [
+                              1,
+                              2,
+                              3,
+                              4,
+                              5,
+                              6,
+                              7,
+                              8,
+                              9,
+                              10,
+                              11,
+                              12,
+                              13,
+                              14,
+                              15,
+                              16,
+                              17,
+                              18,
+                              19,
+                              20,
+                              21,
+                              22,
+                              23,
+                              24
+                          ],
+    "local_links_checked":  16,
+    "broken_local_links":  [
+
+                           ],
+    "official_technical_urls":  [
+                                    "https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html",
+                                    "https://huggingface.co/BAAI/bge-reranker-base",
+                                    "https://help.aliyun.com/en/model-studio/qwen-structured-output",
+                                    "https://www.sbert.net/docs/package_reference/cross_encoder/evaluation.html"
+                                ],
+    "paired_code_fences":  true,
+    "design_only":  true,
+    "business_code_modified":  false,
+    "lock_or_acceptance_modified":  false,
+    "model_downloaded":  false,
+    "cloud_called":  false,
+    "regression_rerun":  false
+}

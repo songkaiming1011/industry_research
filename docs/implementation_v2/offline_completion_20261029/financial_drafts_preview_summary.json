@@ -1,0 +1,10 @@
+{
+ "passed": true,
+ "scope": "raw_draft_preview_not_new_pipeline",
+ "drafts": 417,
+ "documents": 21,
+ "all_have_raw_locator_and_unverified_state": true,
+ "metric_facts_created": 0,
+ "original_metric_file_unchanged": true,
+ "snapshot_unchanged": true
+}

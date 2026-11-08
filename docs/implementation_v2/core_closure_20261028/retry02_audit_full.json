@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/validate_industry_run.py",
+    "--config",
+    "config/industry/battery_core_verification.json",
+    "--run-id",
+    "battery_core_verify_002",
+    "--profile",
+    "full",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_audit_full_gaps.json"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 36.485
+}

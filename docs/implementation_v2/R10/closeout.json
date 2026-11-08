@@ -1,0 +1,165 @@
+{
+  "recorded_at": "2026-10-28T10:27:50.774799+08:00",
+  "stage": "R10",
+  "code_and_nonhuman_checks": "passed",
+  "overall_status": "partial_pending_formal_data_human_and_online_acceptance",
+  "final_demo": "demo_run_002",
+  "old_demo_run_001": "preserved_by_user_instruction",
+  "runs": {
+    "demo_run_002": {
+      "folder": "data/industry/runs/demo_run_002",
+      "run_status": "completed",
+      "profile": "verification",
+      "acceptance_passed": true,
+      "code_version": "sha256:cbe34c2b32dde84bb3f52651de708a04bcae9cfa115ec5f921fed49465038ef7",
+      "artifact_manifest_sha256": "7f1b4d057ac9c4f0d63c1e84d55274dab68d979c2f363fd7fdab51e0c0f3bc5b"
+    },
+    "r10_clean_real_002": {
+      "folder": "docs/implementation_v2/R10/final_clean_data/runs/r10_clean_real_002",
+      "run_status": "completed",
+      "profile": "verification",
+      "acceptance_passed": true,
+      "code_version": "sha256:cbe34c2b32dde84bb3f52651de708a04bcae9cfa115ec5f921fed49465038ef7",
+      "artifact_manifest_sha256": "ff8977c6272ba300a1b848c069dd8f6f6f44546f7738ea6253add6aa3aab9c61"
+    }
+  },
+  "tests": {
+    "r10_fixture_tests": 28,
+    "r8_r9_r10_specialized": 83,
+    "isolated_offline": {
+      "tests": 475,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "online": {
+      "executed": false,
+      "count": 4,
+      "test_ids": [
+        "tests/industry/test_r7_qa.py::test_real_cloud_call_is_evidence_bound",
+        "tests/test_tushare.py::test_tushare_connection",
+        "tests/test_week7_day1-2.py::test_text_data_collection",
+        "tests/test_week7_day3-4.py::test_rag_system"
+      ]
+    },
+    "real_integrity_checks": 58,
+    "real_app_checks": 14
+  },
+  "real_data": {
+    "documents": 25,
+    "chunks": 16078,
+    "companies": 5,
+    "graph_nodes": 67,
+    "candidate_relations": 110,
+    "candidate_events": 56,
+    "financial_facts": 0,
+    "verified_financial_facts": 0,
+    "human_approved_relations": 0,
+    "labeled_retrieval_questions": 0,
+    "labeled_extraction_sentences": 0
+  },
+  "formal_audits": {
+    "verification": {
+      "passed": true,
+      "gaps": []
+    },
+    "minimal": {
+      "passed": false,
+      "gaps": [
+        "frozen_profile_binding",
+        "minimum_common_metrics",
+        "minimum_reviewed_relations",
+        "key_financial_check_coverage",
+        "key_financial_check_pass_rate",
+        "report_approved",
+        "human_browser_review"
+      ]
+    },
+    "full": {
+      "passed": false,
+      "gaps": [
+        "frozen_profile_binding",
+        "minimum_sources",
+        "minimum_common_metrics",
+        "minimum_reviewed_relations",
+        "key_financial_check_coverage",
+        "key_financial_check_pass_rate",
+        "report_approved",
+        "minimum_evaluation_queries",
+        "recall_at_5",
+        "mrr_at_5",
+        "human_browser_review",
+        "minimum_independent_report_reviewers",
+        "extraction_human_evaluated"
+      ]
+    }
+  },
+  "performance": {
+    "cold_initialization_seconds": [
+      58.03335559999687,
+      57.82686139999714,
+      58.74839979999524
+    ],
+    "warm_statistics": {
+      "search_seconds": {
+        "n": 20,
+        "p95_seconds": 0.10729040000296663,
+        "median_seconds": 0.07747920000110753,
+        "budget_seconds": 1,
+        "within_budget": true
+      },
+      "qa_seconds": {
+        "n": 20,
+        "p95_seconds": 0.1840779000049224,
+        "median_seconds": 0.07990319999953499,
+        "budget_seconds": 3,
+        "within_budget": true
+      },
+      "report_seconds": {
+        "n": 20,
+        "p95_seconds": 0.31161530000099447,
+        "median_seconds": 0.2939019499972346,
+        "budget_seconds": 10,
+        "within_budget": true
+      }
+    },
+    "reference_scale_acceptance": "not_claimed_different_corpus_size"
+  },
+  "quality_metrics": {
+    "recall_at_5": null,
+    "mrr_at_5": null,
+    "extraction_accuracy": null,
+    "human_original_value_accuracy": null,
+    "known_forgery_rejection": {
+      "rejected": 7,
+      "total": 7,
+      "value": 1.0
+    }
+  },
+  "human_browser_review": {
+    "status": "not_performed",
+    "reviewer_id": null,
+    "reviewed_at": null
+  },
+  "human_report_reviews": {
+    "status": "not_performed",
+    "reviewers": []
+  },
+  "human_15_minute_demo": "not_performed",
+  "research_cutoff": {
+    "value": "2025-08-30",
+    "user_confirmation": "pending"
+  },
+  "financial_verification_registration_workflow": "prior_stage_dependency_still_pending",
+  "evidence": {
+    "integrity": "final_closeout_checks.json",
+    "evaluation": "final_evaluate_cli/",
+    "performance": "benchmark_final.json",
+    "tests": "final_exit_verification/results.json",
+    "exports": "delivery_final/",
+    "credentials": "credential_check_final.json"
+  },
+  "thresholds_and_lock": "unchanged",
+  "historical_audit": "16_files_unchanged",
+  "source_files_missing": 0
+}

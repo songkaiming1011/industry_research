@@ -1,0 +1,22 @@
+{
+ "schema_version": "2.0.0",
+ "input_set_version": "human_work_core002_20261028",
+ "inputs": {
+  "extraction_labels": {
+   "path": "evaluation/human_work_core002_20261028/extraction_labels.json",
+   "sha256": "e9cb4ae14fc394135738356d2e7d2bc18e46f06f928d7bf2936b8d8e4393e573"
+  },
+  "answer_reviews": {
+   "path": "evaluation/human_work_core002_20261028/answer_reviews.json",
+   "sha256": "fd37893920fd0b571f29b5c8bd847ad7d2bee069563168118f43aa8552354a16"
+  },
+  "report_reviews": {
+   "path": "evaluation/human_work_core002_20261028/report_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  },
+  "browser_reviews": {
+   "path": "evaluation/human_work_core002_20261028/browser_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  }
+ }
+}

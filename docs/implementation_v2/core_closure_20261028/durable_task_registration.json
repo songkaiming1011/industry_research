@@ -1,0 +1,12 @@
+{
+    "task_name":  "IndustryV2_CoreClosure_20261028_OneShot",
+    "trigger":  "once",
+    "scheduled_at":  "2026-10-28T22:58:19.3696369+08:00",
+    "execution_limit_hours":  3,
+    "runner":  "docs/implementation_v2/core_closure_20261028/run_durable.py",
+    "clean_run":  "core_clean_verify_001",
+    "online_executed":  false,
+    "window":  "hidden",
+    "privilege":  "current user / Limited",
+    "main_run":  "battery_core_verify_001"
+}

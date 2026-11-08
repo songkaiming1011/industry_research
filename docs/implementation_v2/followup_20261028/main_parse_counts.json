@@ -1,0 +1,10 @@
+{
+ "run_id": "battery_followup_verify_005",
+ "source_count": 25,
+ "chunk_count": 16078,
+ "all_chunks_before_cutoff": true,
+ "parse_stage": {
+  "stage": "parse",
+  "status": "succeeded"
+ }
+}

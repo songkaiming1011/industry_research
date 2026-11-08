@@ -1,0 +1,102 @@
+{
+  "run_id": "battery_r9_verify_001",
+  "profile": "verification",
+  "run_status": "building",
+  "code_version": "sha256:b75565ebb14dd9684d28ba213854284287a258a9fe041d0fe99f0e3bf55b103b",
+  "stages": [
+    {
+      "stage": "ingest",
+      "status": "succeeded"
+    },
+    {
+      "stage": "parse",
+      "status": "succeeded"
+    },
+    {
+      "stage": "extract",
+      "status": "succeeded"
+    },
+    {
+      "stage": "review",
+      "status": "succeeded"
+    },
+    {
+      "stage": "graph",
+      "status": "succeeded"
+    },
+    {
+      "stage": "finance",
+      "status": "succeeded"
+    },
+    {
+      "stage": "index",
+      "status": "succeeded"
+    },
+    {
+      "stage": "qa",
+      "status": "succeeded"
+    },
+    {
+      "stage": "report",
+      "status": "succeeded"
+    }
+  ],
+  "acceptance_status": "not_run",
+  "published_snapshot": false,
+  "reports": {
+    "files": {
+      "report_e1a3ded0551bc010213b.html": {
+        "bytes": 52406,
+        "media_type": "text/html",
+        "sha256": "bae987058e3f3f72463dc0168f27cdd0f0538407eefdd3b521f9014fe2f429ca"
+      },
+      "report_e1a3ded0551bc010213b.md": {
+        "bytes": 25095,
+        "media_type": "text/markdown",
+        "sha256": "9203881b58ea58eb5ef00710e67427e9fc0d2917c6a092359059385d4bc5afc0"
+      },
+      "report_e1a3ded0551bc010213b_card.md": {
+        "bytes": 2444,
+        "media_type": "text/markdown",
+        "sha256": "1adac649d915c8f35c99fe7092491b46731037076cadf85e11092e4d65d1b8c7"
+      }
+    },
+    "pending_items": 3,
+    "render_version": "report-render-v1",
+    "report_id": "report_e1a3ded0551bc010213b",
+    "run_id": "battery_r9_verify_001",
+    "state": "draft",
+    "state_reason": "没有关键财务数字 Claim",
+    "statistics": {
+      "all_claims": {
+        "check_coverage": 1.0,
+        "checked_pass_rate": 1.0,
+        "claims": 20,
+        "evidence_link_coverage": 1.0,
+        "failed": 0,
+        "insufficient": 0,
+        "not_checked": 0,
+        "requires_review": 0
+      },
+      "key_number_claims": {
+        "check_coverage": null,
+        "checked_pass_rate": null,
+        "claims": 0,
+        "evidence_link_coverage": null,
+        "failed": 0,
+        "insufficient": 0,
+        "not_checked": 0,
+        "requires_review": 0
+      },
+      "sections": {
+        "company_comparison": "insufficient",
+        "competition": "insufficient",
+        "events_policy": "candidate_events",
+        "industry_chain": "insufficient",
+        "overview": "evidence_quotes",
+        "pending": "list",
+        "risks": "evidence_quotes"
+      }
+    }
+  }
+}

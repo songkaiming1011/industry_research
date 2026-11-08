@@ -1,0 +1,3436 @@
+{
+ "status": "proposal_not_executed",
+ "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+ "cutoff_confirmed": false,
+ "network_access_executed": false,
+ "maximum_policy_candidates": 9,
+ "model_origin_metadata_files": 11,
+ "candidates": [
+  {
+   "reference_text": "《关于加快推动新型储能发展的指导意见》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_6d3b2f7ac13e36382034d04bc7f827e4",
+     "document_id": "GOTION_2023_half_year",
+     "document_version": "disclosure_1217697559",
+     "locator": {
+      "chunk_char_end": 755,
+      "chunk_char_start": 674,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          56.66400146484375,
+          643.2579345703125,
+          238.3000030517578,
+          656.5419311523438
+         ],
+         "block_id": 26,
+         "char_end": 17,
+         "char_start": 0,
+         "paragraph_id": "para_44f6bd338860e2060dd9c197",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          669.89794921875,
+          265.17999267578125,
+          683.1819458007812
+         ],
+         "block_id": 27,
+         "char_end": 18,
+         "char_start": 0,
+         "paragraph_id": "para_50a4f8d12626f56540e8594f",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          698.158935546875,
+          539.9950561523438,
+          708.7189331054688
+         ],
+         "block_id": 28,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_a42e467b695a6fe5cbd153f5",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          715.2879638671875,
+          469.25,
+          728.5719604492188
+         ],
+         "block_id": 29,
+         "char_end": 39,
+         "char_start": 0,
+         "paragraph_id": "para_68a30dcfff59b3f4f5a0ac41",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          295.32000732421875,
+          780.4070434570312,
+          302.52001953125,
+          792.096923828125
+         ],
+         "block_id": 1,
+         "char_end": 1,
+         "char_start": 0,
+         "paragraph_id": "para_177fbb3a3a587748b055317d",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          351.9800109863281,
+          41.971046447753906,
+          541.4200439453125,
+          53.66096496582031
+         ],
+         "block_id": 0,
+         "char_end": 23,
+         "char_start": 0,
+         "paragraph_id": "para_ebad366f326b92d263bfdeb1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          76.14892578125,
+          529.4639892578125,
+          86.70893096923828
+         ],
+         "block_id": 2,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_e804ef4307feac746dc8c29e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          93.24800109863281,
+          500.7099914550781,
+          106.5320053100586
+         ],
+         "block_id": 3,
+         "char_end": 42,
+         "char_start": 0,
+         "paragraph_id": "para_9cd682514e4b77b4468ed702",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          121.5389404296875,
+          529.43505859375,
+          132.09893798828125
+         ],
+         "block_id": 4,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_26c10d76e70a814154d81b72",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          138.63795471191406,
+          322.0799865722656,
+          151.9219512939453
+         ],
+         "block_id": 5,
+         "char_end": 25,
+         "char_start": 0,
+         "paragraph_id": "para_6b9c751eb38a137ff0447281",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          166.658935546875,
+          529.43505859375,
+          177.21893310546875
+         ],
+         "block_id": 6,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_16c7ba4fe9d85d19511feff4",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          183.7580108642578,
+          238.3000030517578,
+          197.04200744628906
+         ],
+         "block_id": 7,
+         "char_end": 17,
+         "char_start": 0,
+         "paragraph_id": "para_8587010b2ced84473a2b34c8",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          210.41798400878906,
+          191.47000122070312,
+          223.7019805908203
+         ],
+         "block_id": 8,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_c3e3190fa6a7ac957b6801c1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          238.678955078125,
+          529.6041870117188,
+          249.23895263671875
+         ],
+         "block_id": 9,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_fc8654b3aaf659530e244e9b",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          255.77796936035156,
+          521.8300170898438,
+          269.0619812011719
+         ],
+         "block_id": 10,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_cb501d3824335234aa0cdbd8",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          282.4479675292969,
+          290.8800048828125,
+          295.7319641113281
+         ],
+         "block_id": 11,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_ba153122b06b0ec9eb273bb5",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          308.8479919433594,
+          196.75,
+          322.1319885253906
+         ],
+         "block_id": 12,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_6fe90bc10323e4fdf9b3a5b4",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          335.4880065917969,
+          159.7899932861328,
+          348.7720031738281
+         ],
+         "block_id": 13,
+         "char_end": 8,
+         "char_start": 0,
+         "paragraph_id": "para_ddef9b97efc64e8a08df717d",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          363.4110107421875,
+          529.470947265625,
+          375.1009521484375
+         ],
+         "block_id": 14,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_67240b7da19931025d519b4e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          382.48895263671875,
+          529.1921997070312,
+          393.0489501953125
+         ],
+         "block_id": 15,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_38d35736ccd417f16497e29d",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          401.20892333984375,
+          529.1921997070312,
+          411.7689208984375
+         ],
+         "block_id": 16,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_d403f9f035f889986087848c",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          419.59100341796875,
+          529.533935546875,
+          431.28094482421875
+         ],
+         "block_id": 17,
+         "char_end": 47,
+         "char_start": 0,
+         "paragraph_id": "para_c008cb9288f400171e404941",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          438.3110046386719,
+          529.57421875,
+          450.00091552734375
+         ],
+         "block_id": 18,
+         "char_end": 46,
+         "char_start": 0,
+         "paragraph_id": "para_fe658a755bb942e9fcc6809e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          457.3889465332031,
+          529.2029418945312,
+          467.9489440917969
+         ],
+         "block_id": 19,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_6ef61b6a0d023e9c42601225",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          476.10894775390625,
+          529.1921997070312,
+          486.6689453125
+         ],
+         "block_id": 20,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_3fa771e12f13a788b9368050",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          493.2080078125,
+          469.25,
+          506.49200439453125
+         ],
+         "block_id": 21,
+         "char_end": 39,
+         "char_start": 0,
+         "paragraph_id": "para_4b46526807610d533bc2f9d1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          519.6079711914062,
+          159.7899932861328,
+          532.8919677734375
+         ],
+         "block_id": 22,
+         "char_end": 8,
+         "char_start": 0,
+         "paragraph_id": "para_7c03a5876523f3d07d1f2e56",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          547.89892578125,
+          529.43505859375,
+          558.4589233398438
+         ],
+         "block_id": 23,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_d5bf7410c7fb6b75754e538c",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          566.281005859375,
+          529.6300048828125,
+          577.9708862304688
+         ],
+         "block_id": 24,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_0ed1c84fd0c0f49dcf268959",
+         "physical_page": 10,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_54be365a767ea80552e858e1a6b9",
+     "text": "2023 年上半年，我国政府颁布了一系列政\n策，如《关于加快推动新型储能发展的指导意见》、《“十四五”新型储能发展实施方案》等，引导和支\n持储能电池行业健康发展。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《锂离子电池行业规范条件（2024 年本）》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_f7abf8cb5f4c80b79e159d1353ec1038",
+     "document_id": "CATL_2024_annual",
+     "document_version": "disclosure_1222806982",
+     "locator": {
+      "chunk_char_end": 607,
+      "chunk_char_start": 542,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          80.18399810791016,
+          434.3709716796875,
+          411.2799987792969,
+          444.333984375
+         ],
+         "block_id": 16,
+         "char_end": 19,
+         "char_start": 0,
+         "paragraph_id": "para_72f643457abaee241ac962d7",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          490.05096435546875,
+          155.02999877929688,
+          500.01397705078125
+         ],
+         "block_id": 17,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_f80431c3caa8bdbed9f8ae30",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          455.4189758300781,
+          531.83203125,
+          535.053955078125
+         ],
+         "block_id": 18,
+         "char_end": 256,
+         "char_start": 0,
+         "paragraph_id": "para_8f18a48b8f0b4fe841716252",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          557.2510375976562,
+          173.02999877929688,
+          567.2139892578125
+         ],
+         "block_id": 19,
+         "char_end": 16,
+         "char_start": 0,
+         "paragraph_id": "para_d13c40723cb92edde99e62d9",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          545.7789916992188,
+          531.7099609375,
+          578.8539428710938
+         ],
+         "block_id": 20,
+         "char_end": 105,
+         "char_start": 0,
+         "paragraph_id": "para_0b988de8417488029c1fcb89",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          600.2410278320312,
+          112.06999969482422,
+          610.2039794921875
+         ],
+         "block_id": 21,
+         "char_end": 9,
+         "char_start": 0,
+         "paragraph_id": "para_7564750cf222957505c4ffea",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          125.77999877929688,
+          588.8889770507812,
+          194.25198364257812,
+          621.8439331054688
+         ],
+         "block_id": 22,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_85c9de3a3d34d9f45b75ca33",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          588.8889770507812,
+          531.7099609375,
+          621.8439331054688
+         ],
+         "block_id": 23,
+         "char_end": 96,
+         "char_start": 0,
+         "paragraph_id": "para_5043108f3bfe9f4089eed7bb",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          643.2009887695312,
+          155.02999877929688,
+          653.1639404296875
+         ],
+         "block_id": 24,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_6b1fdc6c557e980451f25770",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          631.5609741210938,
+          531.7099609375,
+          664.803955078125
+         ],
+         "block_id": 25,
+         "char_end": 100,
+         "char_start": 0,
+         "paragraph_id": "para_a07eb801991f6416b483f672",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          694.8489379882812,
+          194.25198364257812,
+          716.1639404296875
+         ],
+         "block_id": 26,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_04c03e1e50cc07606e292b21",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          677.041015625,
+          531.9400024414062,
+          733.6839599609375
+         ],
+         "block_id": 27,
+         "char_end": 178,
+         "char_start": 0,
+         "paragraph_id": "para_91d23bc7bbabf98bbd4c0a91",
+         "physical_page": 12,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_4b0676d2b493b3270836d386a35e",
+     "text": "2024 年6 月 \n工信部\n《锂离子电池行业规范条件（2024 年本）》，引导企业加强技术创新、提高产品质\n量、降低生产成本。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《电动汽车用动力蓄电池安全要求》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_ce6ec4c5938db3d7815fb884a4f97643",
+     "document_id": "BYD_2025_half_year",
+     "document_version": "disclosure_1224626653",
+     "locator": {
+      "chunk_char_end": 947,
+      "chunk_char_start": 836,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          74.63999938964844,
+          648.718994140625,
+          538.660888671875,
+          657.7460327148438
+         ],
+         "block_id": 31,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_b63261ed1bf75124962e6179",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          666.718994140625,
+          538.6799926757812,
+          675.7460327148438
+         ],
+         "block_id": 32,
+         "char_end": 56,
+         "char_start": 0,
+         "paragraph_id": "para_e39374ea3bebcb067d583a46",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          684.718994140625,
+          538.6785278320312,
+          693.7460327148438
+         ],
+         "block_id": 33,
+         "char_end": 60,
+         "char_start": 0,
+         "paragraph_id": "para_5a5b0a232ba0050c76de6fdb",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          702.718994140625,
+          434.6400146484375,
+          711.7460327148438
+         ],
+         "block_id": 34,
+         "char_end": 42,
+         "char_start": 0,
+         "paragraph_id": "para_b137f90dfab0952df08a69cc",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          74.63999938964844,
+          725.7589721679688,
+          538.660888671875,
+          734.7860107421875
+         ],
+         "block_id": 35,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_1c7475ee49c331d219ca4e52",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          743.7589721679688,
+          538.660888671875,
+          752.7860107421875
+         ],
+         "block_id": 36,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_7f80b55c36680abc9df08865",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          292.67999267578125,
+          781.0850219726562,
+          302.6035461425781,
+          793.0460205078125
+         ],
+         "block_id": 1,
+         "char_end": 2,
+         "char_start": 0,
+         "paragraph_id": "para_7db984747e2bc11206776a38",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          363.239990234375,
+          43.919002532958984,
+          538.7999877929688,
+          52.94600296020508
+         ],
+         "block_id": 0,
+         "char_end": 22,
+         "char_start": 0,
+         "paragraph_id": "para_4bd0887879bc1323b0b4b576",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          78.718994140625,
+          538.660888671875,
+          87.7459945678711
+         ],
+         "block_id": 2,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_43c7fc87ef88e29f6b86b2c5",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          96.718994140625,
+          542.6400146484375,
+          105.7459945678711
+         ],
+         "block_id": 3,
+         "char_end": 56,
+         "char_start": 0,
+         "paragraph_id": "para_b9f7010b84010d543cb56df4",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          114.718994140625,
+          538.660888671875,
+          123.7459945678711
+         ],
+         "block_id": 4,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_cae13c1cfada5a392f39e632",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          132.718994140625,
+          538.660888671875,
+          141.74600219726562
+         ],
+         "block_id": 5,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_83358590a15e6a70961b7e42",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          150.718994140625,
+          538.660888671875,
+          159.74600219726562
+         ],
+         "block_id": 6,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_c7f5b0b7d7f4717fe3281ea3",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          168.718994140625,
+          538.660888671875,
+          177.74600219726562
+         ],
+         "block_id": 7,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_12c36833524679fc0f854501",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          186.718994140625,
+          538.660888671875,
+          195.74600219726562
+         ],
+         "block_id": 8,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_573d762a8bb8d497deb93090",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          204.718994140625,
+          538.660888671875,
+          213.74600219726562
+         ],
+         "block_id": 9,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_8d9f63ebdee74e544d14f461",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          222.718994140625,
+          538.660888671875,
+          231.74600219726562
+         ],
+         "block_id": 10,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_9e760076ea5fb359976d0d55",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          240.718994140625,
+          538.6776123046875,
+          249.74600219726562
+         ],
+         "block_id": 11,
+         "char_end": 59,
+         "char_start": 0,
+         "paragraph_id": "para_b1c1e8b32a6967db5d1355de",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          258.7190246582031,
+          538.660888671875,
+          267.7460021972656
+         ],
+         "block_id": 12,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_4d5786e3a08aa0813543f802",
+         "physical_page": 11,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_dbc221a43696f928f773eab66d61",
+     "text": "同月，工业和信息化部组织制定的强制性国家标准《电动汽车用动力蓄电池安全要求》（GB 38031—2025）由国家市\n场监督管理总局、国家标准化管理委员会批准发布，将于二零二六年七月一日起开始实施，该标准有利于保障消费者生命",
+     "verification_status": "not_checked"
+    },
+    {
+     "chunk_id": "chunk_49571b28dd3ea357cf19a19caf2f3ed8",
+     "document_id": "CATL_2025_half_year",
+     "document_version": "disclosure_1224342874",
+     "locator": {
+      "chunk_char_end": 587,
+      "chunk_char_start": 469,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          56.63999938964844,
+          407.8810119628906,
+          538.667724609375,
+          419.5709228515625
+         ],
+         "block_id": 15,
+         "char_end": 59,
+         "char_start": 0,
+         "paragraph_id": "para_8a478aa8d6497c8b30e25c57",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          431.301025390625,
+          538.6494140625,
+          442.990966796875
+         ],
+         "block_id": 16,
+         "char_end": 46,
+         "char_start": 0,
+         "paragraph_id": "para_f3d13e3c12a3246381a39f9e",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          453.4179992675781,
+          469.4200134277344,
+          466.7019958496094
+         ],
+         "block_id": 17,
+         "char_end": 39,
+         "char_start": 0,
+         "paragraph_id": "para_3ca9b232da0eb928cfb1bd5c",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          485.9010009765625,
+          538.79541015625,
+          497.5909423828125
+         ],
+         "block_id": 18,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_71b5026ff8e517f47363e099",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          509.3009948730469,
+          80.30400085449219,
+          520.9909057617188
+         ],
+         "block_id": 19,
+         "char_end": 2,
+         "char_start": 0,
+         "paragraph_id": "para_1528feb272fc395d034db913",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          540.5010375976562,
+          169.94000244140625,
+          552.19091796875
+         ],
+         "block_id": 20,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_172c733884d93cbe834cf146",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          572.0389404296875,
+          538.2066040039062,
+          582.5989379882812
+         ],
+         "block_id": 21,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_ed69f458698eb38a110e7cd0",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          595.1310424804688,
+          538.7922973632812,
+          606.8209228515625
+         ],
+         "block_id": 22,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_e909303684962fa6bda96750",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          618.868896484375,
+          538.0068969726562,
+          629.4288940429688
+         ],
+         "block_id": 23,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_5833b2af53d54583c169b6e9",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          642.2689208984375,
+          538.0068969726562,
+          652.8289184570312
+         ],
+         "block_id": 24,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_d69b93d0e38561943e769590",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          665.6689453125,
+          538.6799926757812,
+          676.2289428710938
+         ],
+         "block_id": 25,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_d1bf2df07eb3c383bd531f23",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          689.0689697265625,
+          538.6599731445312,
+          699.6289672851562
+         ],
+         "block_id": 26,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_6406365a23792180e7fc9d0b",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          712.1310424804688,
+          538.7999877929688,
+          723.8209228515625
+         ],
+         "block_id": 27,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_256bb3690fc4dd152ac40e69",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          735.5270385742188,
+          538.6648559570312,
+          747.2169189453125
+         ],
+         "block_id": 28,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_b2b35fb08fa611fb5c007513",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          529.5599975585938,
+          782.1089477539062,
+          543.0599975585938,
+          791.1089477539062
+         ],
+         "block_id": 1,
+         "char_end": 2,
+         "char_start": 0,
+         "paragraph_id": "para_d617c6efbcf4c6ff27b9b6d7",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          309.42999267578125,
+          43.58097457885742,
+          540.8099975585938,
+          53.543975830078125
+         ],
+         "block_id": 0,
+         "char_end": 28,
+         "char_start": 0,
+         "paragraph_id": "para_f0629d3076c2168f44ae95d0",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          78.428955078125,
+          538.6599731445312,
+          88.98896026611328
+         ],
+         "block_id": 2,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_7b7554574ce050f6ba383087",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          101.49100494384766,
+          301.030029296875,
+          113.18092346191406
+         ],
+         "block_id": 3,
+         "char_end": 23,
+         "char_start": 0,
+         "paragraph_id": "para_8741b824a255fa2b69ffb783",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          132.69100952148438,
+          538.6011352539062,
+          144.3809356689453
+         ],
+         "block_id": 4,
+         "char_end": 46,
+         "char_start": 0,
+         "paragraph_id": "para_98106f7a90ef8a9bc1aa3a9b",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          156.09103393554688,
+          538.6676635742188,
+          167.7809600830078
+         ],
+         "block_id": 5,
+         "char_end": 47,
+         "char_start": 0,
+         "paragraph_id": "para_ebf91e9dfb64d90d5a32185b",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          179.49099731445312,
+          538.6600341796875,
+          191.18092346191406
+         ],
+         "block_id": 6,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_91dc0ff589e84697d3ce2e80",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          202.89102172851562,
+          145.94000244140625,
+          214.58094787597656
+         ],
+         "block_id": 7,
+         "char_end": 8,
+         "char_start": 0,
+         "paragraph_id": "para_26b2d49ebb0602bf86917b59",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          234.09103393554688,
+          169.94000244140625,
+          245.7809600830078
+         ],
+         "block_id": 8,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_df5e45d43db17c162d3cd0f1",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          265.658935546875,
+          548.9068603515625,
+          276.21893310546875
+         ],
+         "block_id": 9,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_9ee73a71a0933a02ec2b141b",
+         "physical_page": 15,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          289.0589599609375,
+          548.5668334960938,
+          299.61895751953125
+         ],
+         "block_id": 10,
+         "char_end": 46,
+         "char_start": 0,
+         "paragraph_id": "para_31ad32447e6d4995a42ea5c7",
+         "physical_page": 15,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_02155eb7922d2abd93a9d65dfdf2",
+     "text": "此外，公司始终注重产品性能、质量和安全，报告\n期内，工业和信息化部组织制定的GB 38031-2025《电动汽车用动力蓄电池安全要求》强制性国家标准经\n国家市场监督管理总局、国家标准化管理委员会批准发布，将于2026年7月1日正式实施。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《关于促进新型储能并网和调度运用的通知》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_f7abf8cb5f4c80b79e159d1353ec1038",
+     "document_id": "CATL_2024_annual",
+     "document_version": "disclosure_1222806982",
+     "locator": {
+      "chunk_char_end": 414,
+      "chunk_char_start": 291,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          80.18399810791016,
+          434.3709716796875,
+          411.2799987792969,
+          444.333984375
+         ],
+         "block_id": 16,
+         "char_end": 19,
+         "char_start": 0,
+         "paragraph_id": "para_72f643457abaee241ac962d7",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          490.05096435546875,
+          155.02999877929688,
+          500.01397705078125
+         ],
+         "block_id": 17,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_f80431c3caa8bdbed9f8ae30",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          455.4189758300781,
+          531.83203125,
+          535.053955078125
+         ],
+         "block_id": 18,
+         "char_end": 256,
+         "char_start": 0,
+         "paragraph_id": "para_8f18a48b8f0b4fe841716252",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          557.2510375976562,
+          173.02999877929688,
+          567.2139892578125
+         ],
+         "block_id": 19,
+         "char_end": 16,
+         "char_start": 0,
+         "paragraph_id": "para_d13c40723cb92edde99e62d9",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          545.7789916992188,
+          531.7099609375,
+          578.8539428710938
+         ],
+         "block_id": 20,
+         "char_end": 105,
+         "char_start": 0,
+         "paragraph_id": "para_0b988de8417488029c1fcb89",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          600.2410278320312,
+          112.06999969482422,
+          610.2039794921875
+         ],
+         "block_id": 21,
+         "char_end": 9,
+         "char_start": 0,
+         "paragraph_id": "para_7564750cf222957505c4ffea",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          125.77999877929688,
+          588.8889770507812,
+          194.25198364257812,
+          621.8439331054688
+         ],
+         "block_id": 22,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_85c9de3a3d34d9f45b75ca33",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          588.8889770507812,
+          531.7099609375,
+          621.8439331054688
+         ],
+         "block_id": 23,
+         "char_end": 96,
+         "char_start": 0,
+         "paragraph_id": "para_5043108f3bfe9f4089eed7bb",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          643.2009887695312,
+          155.02999877929688,
+          653.1639404296875
+         ],
+         "block_id": 24,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_6b1fdc6c557e980451f25770",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          631.5609741210938,
+          531.7099609375,
+          664.803955078125
+         ],
+         "block_id": 25,
+         "char_end": 100,
+         "char_start": 0,
+         "paragraph_id": "para_a07eb801991f6416b483f672",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          694.8489379882812,
+          194.25198364257812,
+          716.1639404296875
+         ],
+         "block_id": 26,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_04c03e1e50cc07606e292b21",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          677.041015625,
+          531.9400024414062,
+          733.6839599609375
+         ],
+         "block_id": 27,
+         "char_end": 178,
+         "char_start": 0,
+         "paragraph_id": "para_91d23bc7bbabf98bbd4c0a91",
+         "physical_page": 12,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_d37ab31c1fe553d1f9e16bc12bfd",
+     "text": "2024 年4 月 \n国家能源局\n《关于促进新型储能并网和调度运用的通知》，通过规范并网接入、优化调度方\n式、加强运行管理等措施，明确新型储能的功能定位和技术要求，持续完善新型储\n能调度机制，保障新型储能合理高效利用，有力支撑新型电力系统建设。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《关于建立碳足迹管理体系的实施方案》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_f7abf8cb5f4c80b79e159d1353ec1038",
+     "document_id": "CATL_2024_annual",
+     "document_version": "disclosure_1222806982",
+     "locator": {
+      "chunk_char_end": 504,
+      "chunk_char_start": 414,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          80.18399810791016,
+          434.3709716796875,
+          411.2799987792969,
+          444.333984375
+         ],
+         "block_id": 16,
+         "char_end": 19,
+         "char_start": 0,
+         "paragraph_id": "para_72f643457abaee241ac962d7",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          490.05096435546875,
+          155.02999877929688,
+          500.01397705078125
+         ],
+         "block_id": 17,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_f80431c3caa8bdbed9f8ae30",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          455.4189758300781,
+          531.83203125,
+          535.053955078125
+         ],
+         "block_id": 18,
+         "char_end": 256,
+         "char_start": 0,
+         "paragraph_id": "para_8f18a48b8f0b4fe841716252",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          557.2510375976562,
+          173.02999877929688,
+          567.2139892578125
+         ],
+         "block_id": 19,
+         "char_end": 16,
+         "char_start": 0,
+         "paragraph_id": "para_d13c40723cb92edde99e62d9",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          545.7789916992188,
+          531.7099609375,
+          578.8539428710938
+         ],
+         "block_id": 20,
+         "char_end": 105,
+         "char_start": 0,
+         "paragraph_id": "para_0b988de8417488029c1fcb89",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          600.2410278320312,
+          112.06999969482422,
+          610.2039794921875
+         ],
+         "block_id": 21,
+         "char_end": 9,
+         "char_start": 0,
+         "paragraph_id": "para_7564750cf222957505c4ffea",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          125.77999877929688,
+          588.8889770507812,
+          194.25198364257812,
+          621.8439331054688
+         ],
+         "block_id": 22,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_85c9de3a3d34d9f45b75ca33",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          588.8889770507812,
+          531.7099609375,
+          621.8439331054688
+         ],
+         "block_id": 23,
+         "char_end": 96,
+         "char_start": 0,
+         "paragraph_id": "para_5043108f3bfe9f4089eed7bb",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          643.2009887695312,
+          155.02999877929688,
+          653.1639404296875
+         ],
+         "block_id": 24,
+         "char_end": 14,
+         "char_start": 0,
+         "paragraph_id": "para_6b1fdc6c557e980451f25770",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          631.5609741210938,
+          531.7099609375,
+          664.803955078125
+         ],
+         "block_id": 25,
+         "char_end": 100,
+         "char_start": 0,
+         "paragraph_id": "para_a07eb801991f6416b483f672",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          63.50400161743164,
+          694.8489379882812,
+          194.25198364257812,
+          716.1639404296875
+         ],
+         "block_id": 26,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_04c03e1e50cc07606e292b21",
+         "physical_page": 12,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          205.00999450683594,
+          677.041015625,
+          531.9400024414062,
+          733.6839599609375
+         ],
+         "block_id": 27,
+         "char_end": 178,
+         "char_start": 0,
+         "paragraph_id": "para_91d23bc7bbabf98bbd4c0a91",
+         "physical_page": 12,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_1c7b741f228c8524865f0fddacb2",
+     "text": "2024 年5 月\n生态环境部、发\n改委、工信部等\n十五部门\n《关于建立碳足迹管理体系的实施方案》，优先聚焦锂电池、新能源汽车、光伏和\n电子电器等重点产品，制定发布核算规则标准。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《2024 年能源工作指导意见》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_d36a1ec841858ba54cc342713d74adcf",
+     "document_id": "GOTION_2024_annual",
+     "document_version": "disclosure_1223284129",
+     "locator": {
+      "chunk_char_end": 551,
+      "chunk_char_start": 432,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          56.63999938964844,
+          606.7710571289062,
+          529.2939453125,
+          618.4609375
+         ],
+         "block_id": 22,
+         "char_end": 49,
+         "char_start": 0,
+         "paragraph_id": "para_2518e24c2a0cdd488d54546f",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          629.81103515625,
+          529.525390625,
+          641.5009155273438
+         ],
+         "block_id": 23,
+         "char_end": 57,
+         "char_start": 0,
+         "paragraph_id": "para_3bb6807a14252a223daec45a",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          653.0689697265625,
+          529.3900756835938,
+          663.6289672851562
+         ],
+         "block_id": 24,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_1edd093eb6bd5b72a0310f55",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          674.4879760742188,
+          458.95001220703125,
+          687.77197265625
+         ],
+         "block_id": 25,
+         "char_end": 38,
+         "char_start": 0,
+         "paragraph_id": "para_de5ffe1ce302f7cd6c74bff7",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          703.5279541015625,
+          186.02000427246094,
+          716.8119506835938
+         ],
+         "block_id": 26,
+         "char_end": 10,
+         "char_start": 0,
+         "paragraph_id": "para_30ad9218cc776c287a499bc6",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          734.06494140625,
+          529.5369873046875,
+          744.6249389648438
+         ],
+         "block_id": 27,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_d06cd4f56a910cd10bca78b7",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          757.12890625,
+          529.3900756835938,
+          767.6889038085938
+         ],
+         "block_id": 28,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_23e3dd6424e4fe622d9dc469",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          295.25,
+          780.4310302734375,
+          302.45001220703125,
+          792.1209106445312
+         ],
+         "block_id": 1,
+         "char_end": 1,
+         "char_start": 0,
+         "paragraph_id": "para_2917d2d927470dd16b035b6c",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          362.7099914550781,
+          42.071022033691406,
+          541.1799926757812,
+          53.76094055175781
+         ],
+         "block_id": 0,
+         "char_end": 22,
+         "char_start": 0,
+         "paragraph_id": "para_6761136c29a0af89661bcd23",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          82.86895751953125,
+          529.394775390625,
+          93.42896270751953
+         ],
+         "block_id": 2,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_8f008beec5cf5fc8f7f29089",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          105.908935546875,
+          529.3900756835938,
+          116.46894073486328
+         ],
+         "block_id": 3,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_e57a1447785a076c736f4015",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          128.49099731445312,
+          529.4199829101562,
+          140.18092346191406
+         ],
+         "block_id": 4,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_4c3c639a2ecebe62ecaffc84",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          151.53103637695312,
+          529.257568359375,
+          163.22096252441406
+         ],
+         "block_id": 5,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_fa8b2482e488d16f39765d44",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          174.908935546875,
+          529.3900756835938,
+          185.46893310546875
+         ],
+         "block_id": 6,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_03ff56d3ed2bf620dae76a60",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          197.82891845703125,
+          529.4025268554688,
+          208.388916015625
+         ],
+         "block_id": 7,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_ab93cb0c8df3a90ec96b5d7d",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          219.2480010986328,
+          406.3900146484375,
+          232.53199768066406
+         ],
+         "block_id": 8,
+         "char_end": 33,
+         "char_start": 0,
+         "paragraph_id": "para_032f93831d649fc9625667af",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.66400146484375,
+          249.60098266601562,
+          528.8790283203125,
+          261.2908935546875
+         ],
+         "block_id": 9,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_a3f9369a390df1069cc36a93",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          272.85894775390625,
+          529.3900756835938,
+          283.4189453125
+         ],
+         "block_id": 10,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_96abd4b36c608445d6e3276b",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          294.2779846191406,
+          479.9800109863281,
+          307.5619812011719
+         ],
+         "block_id": 11,
+         "char_end": 40,
+         "char_start": 0,
+         "paragraph_id": "para_92f3cde7289b12cecd867d34",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          325.2380065917969,
+          240.41000366210938,
+          338.5220031738281
+         ],
+         "block_id": 12,
+         "char_end": 15,
+         "char_start": 0,
+         "paragraph_id": "para_69618057abc445def3749cf8",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          76.7040023803711,
+          360.45892333984375,
+          529.5062255859375,
+          371.0189208984375
+         ],
+         "block_id": 13,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_8be4c0539e0de6706116e8f9",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          383.5210266113281,
+          529.2999877929688,
+          395.2109375
+         ],
+         "block_id": 14,
+         "char_end": 54,
+         "char_start": 0,
+         "paragraph_id": "para_5f3305fdf3488792ae257498",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.63999938964844,
+          405.6579895019531,
+          235.61000061035156,
+          418.9419860839844
+         ],
+         "block_id": 15,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_ca8fbc76aab08ac55b80637e",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          76.7040023803711,
+          435.0579833984375,
+          174.6199951171875,
+          448.34197998046875
+         ],
+         "block_id": 16,
+         "char_end": 9,
+         "char_start": 0,
+         "paragraph_id": "para_908011fc773b0681c6a3108c",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          76.7040023803711,
+          466.07891845703125,
+          529.5062255859375,
+          476.638916015625
+         ],
+         "block_id": 17,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_b14014da343ebe77d03860df",
+         "physical_page": 11,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_c373ad7c3f6871596068cde79ac7",
+     "text": "国家出台的《2024 年能源工作指导意见》《2024 年政\n府工作报告》《“十四五”可再生能源发展规划》《2030 年前碳达峰行动方案》等政策文件，明确提出\n了加快构建新型能源体系和新型电力系统的目标，全面推动电力配套基础设施的投资建设。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《2024—2025 年节能降碳行动方案》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_06bc69e9fbb2aa3c6c2b9195d97d57bd",
+     "document_id": "BYD_2024_half_year",
+     "document_version": "disclosure_1221030552",
+     "locator": {
+      "chunk_char_end": 777,
+      "chunk_char_start": 680,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          68.06400299072266,
+          670.6810302734375,
+          527.6199951171875,
+          680.6439819335938
+         ],
+         "block_id": 33,
+         "char_end": 56,
+         "char_start": 0,
+         "paragraph_id": "para_14b81a16aa8796be87c2d906",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          688.4889526367188,
+          527.3880004882812,
+          697.4889526367188
+         ],
+         "block_id": 34,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_1f969c9dab9c8aee9344789f",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          706.0289916992188,
+          527.6199951171875,
+          715.0289916992188
+         ],
+         "block_id": 35,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_3d2ad214c7e4ac83f47b3e12",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          723.5489501953125,
+          171.55999755859375,
+          732.5489501953125
+         ],
+         "block_id": 36,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_0e4a7907260cbec4fbce269b",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          85.94400024414062,
+          746.948974609375,
+          527.3800048828125,
+          755.948974609375
+         ],
+         "block_id": 37,
+         "char_end": 49,
+         "char_start": 0,
+         "paragraph_id": "para_ae1a2fbf2b73623010dd2a60",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          764.468994140625,
+          527.3880004882812,
+          773.468994140625
+         ],
+         "block_id": 38,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_74ef2fcf58578833b1c9d34b",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          292.7300109863281,
+          789.1349487304688,
+          305.2120056152344,
+          799.1699829101562
+         ],
+         "block_id": 1,
+         "char_end": 2,
+         "char_start": 0,
+         "paragraph_id": "para_da47173ec1d1ae70c748fd9b",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          57.49501419067383,
+          529.75,
+          80.38999938964844
+         ],
+         "block_id": 0,
+         "char_end": 22,
+         "char_start": 0,
+         "paragraph_id": "para_165b93150423d201e3977b00",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          81.68898010253906,
+          527.3880004882812,
+          90.68898010253906
+         ],
+         "block_id": 2,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_71902359c72046087835f83b",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          99.08900451660156,
+          527.3880004882812,
+          108.08900451660156
+         ],
+         "block_id": 3,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_84dc9b3e0912951b9e0349ff",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          116.60896301269531,
+          527.3880004882812,
+          125.60896301269531
+         ],
+         "block_id": 4,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_7854b1c06877e74fab1f7a11",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          134.1289825439453,
+          527.3880004882812,
+          143.1289825439453
+         ],
+         "block_id": 5,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_5a0242b65c2ce83313689cb7",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          151.6490020751953,
+          527.3880004882812,
+          160.6490020751953
+         ],
+         "block_id": 6,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_a911f80e7c5d3ba69c81c554",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          169.16896057128906,
+          527.3880004882812,
+          178.16896057128906
+         ],
+         "block_id": 7,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_23d75a6fc33943a0fa9c32d7",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          186.68898010253906,
+          527.3880004882812,
+          195.68898010253906
+         ],
+         "block_id": 8,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_777ff1481e2ab128fd975446",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          204.20899963378906,
+          527.4819946289062,
+          213.20899963378906
+         ],
+         "block_id": 9,
+         "char_end": 55,
+         "char_start": 0,
+         "paragraph_id": "para_602e65e29c6522234724d81c",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          221.72901916503906,
+          527.3880004882812,
+          230.72901916503906
+         ],
+         "block_id": 10,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_b67058e76eb939afceca8368",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          239.2790069580078,
+          527.739990234375,
+          248.2790069580078
+         ],
+         "block_id": 11,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_39a3dbe59e19024c8bb1c58c",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          256.7989807128906,
+          541.1400146484375,
+          265.7989807128906
+         ],
+         "block_id": 12,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_b7ee52ce6cae4fdc2c2c3969",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          85.94400024414062,
+          280.1990051269531,
+          527.2680053710938,
+          289.1990051269531
+         ],
+         "block_id": 13,
+         "char_end": 49,
+         "char_start": 0,
+         "paragraph_id": "para_9fcfe0a09843e0db80299709",
+         "physical_page": 11,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.06400299072266,
+          297.7190246582031,
+          527.3880004882812,
+          306.7190246582031
+         ],
+         "block_id": 14,
+         "char_end": 51,
+         "char_start": 0,
+         "paragraph_id": "para_28b7777d55d93c9b29825182",
+         "physical_page": 11,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_5316d74df505340c8ad438d6a363",
+     "text": "同月，国务院印发《2024—2025 年节能降碳行动方案》，提出逐步取消各地新能源\n汽车购买限制，落实便利新能源汽车通行等支持政策，利好新能源汽车市场扩容，为实现碳达峰碳中和目标奠定坚实\n基础。",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《关于延续和优化新能源汽车车辆购置税减免政策的公告》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_cbb737f5f9ede3c7c3c72890849f22cd",
+     "document_id": "BYD_2023_annual",
+     "document_version": "disclosure_1219412018",
+     "locator": {
+      "chunk_char_end": 507,
+      "chunk_char_start": 394,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          68.18399810791016,
+          470.12591552734375,
+          527.3184204101562,
+          479.24591064453125
+         ],
+         "block_id": 21,
+         "char_end": 55,
+         "char_start": 0,
+         "paragraph_id": "para_10981a362ea4f9dab9adf987",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          487.6659240722656,
+          526.8377075195312,
+          496.7859191894531
+         ],
+         "block_id": 22,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_7252f0b5feab19b7b9944f01",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          505.1859436035156,
+          527.3446044921875,
+          514.3059692382812
+         ],
+         "block_id": 23,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_c9f19b43a70aaab1c6b73d02",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          522.7058715820312,
+          541.6599731445312,
+          531.825927734375
+         ],
+         "block_id": 24,
+         "char_end": 54,
+         "char_start": 0,
+         "paragraph_id": "para_e649a8f8caf5a83e3ff7fd98",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          89.56800079345703,
+          540.2258911132812,
+          536.5756225585938,
+          549.345947265625
+         ],
+         "block_id": 25,
+         "char_end": 47,
+         "char_start": 0,
+         "paragraph_id": "para_9594910686f926a8b95663c3",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          557.745849609375,
+          527.318603515625,
+          566.8659057617188
+         ],
+         "block_id": 26,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_bb4c6724735aed63f44c35a4",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          575.2958984375,
+          527.2538452148438,
+          584.4159545898438
+         ],
+         "block_id": 27,
+         "char_end": 49,
+         "char_start": 0,
+         "paragraph_id": "para_5ff67696e1f57ed04bb9d11a",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          592.81591796875,
+          527.1348876953125,
+          601.9359741210938
+         ],
+         "block_id": 28,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_aa7840eca6a224c386bef94b",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          610.3358764648438,
+          527.318603515625,
+          619.4559326171875
+         ],
+         "block_id": 29,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_b713f03e9f5ca61813bcf985",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          627.8558959960938,
+          527.318603515625,
+          636.9759521484375
+         ],
+         "block_id": 30,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_2a62f69bf247246f091ea1d7",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          645.3758544921875,
+          527.318603515625,
+          654.4959106445312
+         ],
+         "block_id": 31,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_50322dcea89db4e55c6c8966",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          662.9158935546875,
+          527.318603515625,
+          672.0359497070312
+         ],
+         "block_id": 32,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_e83aecfc6f8ff82df2a33170",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          680.4359130859375,
+          527.6146240234375,
+          689.5559692382812
+         ],
+         "block_id": 33,
+         "char_end": 49,
+         "char_start": 0,
+         "paragraph_id": "para_14d23e3e216f59ff79818b49",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          697.9558715820312,
+          527.318603515625,
+          707.075927734375
+         ],
+         "block_id": 34,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_a4cbd007dc2abbd9daf23211",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          715.4758911132812,
+          527.318603515625,
+          724.595947265625
+         ],
+         "block_id": 35,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_9e11657fe6115cf4b6e36f1d",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          732.9959106445312,
+          526.9586181640625,
+          742.115966796875
+         ],
+         "block_id": 36,
+         "char_end": 54,
+         "char_start": 0,
+         "paragraph_id": "para_d73f49ec3ed69e7a8379e897",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          750.5418701171875,
+          527.318603515625,
+          759.6619262695312
+         ],
+         "block_id": 37,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_bf4c144156f62d50539b67fd",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          778.81005859375,
+          304.55999755859375,
+          799.2258911132812
+         ],
+         "block_id": 1,
+         "char_end": 2,
+         "char_start": 0,
+         "paragraph_id": "para_9c5b9b323e698f8cb1cb2315",
+         "physical_page": 13,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          56.98637771606445,
+          530.6334228515625,
+          81.18988800048828
+         ],
+         "block_id": 0,
+         "char_end": 21,
+         "char_start": 0,
+         "paragraph_id": "para_6be564663615edd9a6780343",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          83.62593841552734,
+          527.42919921875,
+          92.74594116210938
+         ],
+         "block_id": 2,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_b7f5eb4b25a32f103f47dfbf",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          68.18399810791016,
+          101.1458969116211,
+          524.1400146484375,
+          110.26589965820312
+         ],
+         "block_id": 3,
+         "char_end": 48,
+         "char_start": 0,
+         "paragraph_id": "para_978c3c74da159828031dd287",
+         "physical_page": 14,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_a7ac574d6652dfe523ebaf220377",
+     "text": "六月，财政部等三部门联合\n发布《关于延续和优化新能源汽车车辆购置税减免政策的公告》，再度延长新能源汽车购置税减免政策期限至\n二零二七年十二月三十一日，减免力度分年度逐步退坡，以稳定市场预期，促进新能源汽车消费潜力进一步释\n放。",
+     "verification_status": "not_checked"
+    },
+    {
+     "chunk_id": "chunk_a88d5487ade38062e90f1cdbe3b638f2",
+     "document_id": "EVE_2023_half_year",
+     "document_version": "disclosure_1218857919",
+     "locator": {
+      "chunk_char_end": 427,
+      "chunk_char_start": 376,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          56.66400146484375,
+          301.5109558105469,
+          529.4400024414062,
+          311.4739685058594
+         ],
+         "block_id": 16,
+         "char_end": 61,
+         "char_start": 0,
+         "paragraph_id": "para_5862690cfc5baecee00d5b8a",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          317.3990173339844,
+          528.9840698242188,
+          326.3990173339844
+         ],
+         "block_id": 17,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_bde1d2c33888da5b1e2c0dd9",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          332.9989929199219,
+          528.9840698242188,
+          341.9989929199219
+         ],
+         "block_id": 18,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_531b4a9ca5d619fcc5d8a626",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          348.31097412109375,
+          436.989990234375,
+          358.27398681640625
+         ],
+         "block_id": 19,
+         "char_end": 42,
+         "char_start": 0,
+         "paragraph_id": "para_66f7e836704a2f65954be72e",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          74.66400146484375,
+          366.1189880371094,
+          528.8760375976562,
+          375.1189880371094
+         ],
+         "block_id": 20,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_85c5b28873b18c9788c0c621",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          381.718994140625,
+          528.9840698242188,
+          390.718994140625
+         ],
+         "block_id": 21,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_2eaa640ea364d234d11ac718",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          397.0309753417969,
+          529.27001953125,
+          406.9939880371094
+         ],
+         "block_id": 22,
+         "char_end": 58,
+         "char_start": 0,
+         "paragraph_id": "para_c5450f5f9a3d3cd93720ceeb",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          412.9189758300781,
+          529.2269897460938,
+          421.9189758300781
+         ],
+         "block_id": 23,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_91d0ad54f0655139a256a697",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          428.51898193359375,
+          538.2269897460938,
+          437.51898193359375
+         ],
+         "block_id": 24,
+         "char_end": 54,
+         "char_start": 0,
+         "paragraph_id": "para_96a7bb088fbedc231f1ce72e",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          444.13897705078125,
+          528.9840698242188,
+          453.13897705078125
+         ],
+         "block_id": 25,
+         "char_end": 52,
+         "char_start": 0,
+         "paragraph_id": "para_cf455e59fce7f98eef93e3a8",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          459.4509582519531,
+          529.4200439453125,
+          469.4139709472656
+         ],
+         "block_id": 26,
+         "char_end": 62,
+         "char_start": 0,
+         "paragraph_id": "para_c83b3a44b75bd9639cabcff5",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          475.05096435546875,
+          182.66000366210938,
+          485.01397705078125
+         ],
+         "block_id": 27,
+         "char_end": 17,
+         "char_start": 0,
+         "paragraph_id": "para_68312eefb001dddd86def376",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          74.66400146484375,
+          492.97900390625,
+          528.8760375976562,
+          501.97900390625
+         ],
+         "block_id": 28,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_4b0481c369e1e1e2db991a54",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          508.2909240722656,
+          538.3200073242188,
+          518.25390625
+         ],
+         "block_id": 29,
+         "char_end": 56,
+         "char_start": 0,
+         "paragraph_id": "para_e802295615b4d1deca316164",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          523.8909912109375,
+          538.3079833984375,
+          533.8539428710938
+         ],
+         "block_id": 30,
+         "char_end": 55,
+         "char_start": 0,
+         "paragraph_id": "para_d0212af2c808e61275b5d987",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          539.4910278320312,
+          529.072021484375,
+          549.4539794921875
+         ],
+         "block_id": 31,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_5145400faa592ecbd966affd",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          555.0910034179688,
+          481.6300048828125,
+          565.053955078125
+         ],
+         "block_id": 32,
+         "char_end": 55,
+         "char_start": 0,
+         "paragraph_id": "para_cbf16c81ae13cfa0f2a06d6d",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          74.66400146484375,
+          572.7310180664062,
+          271.1199951171875,
+          582.6939697265625
+         ],
+         "block_id": 33,
+         "char_end": 22,
+         "char_start": 0,
+         "paragraph_id": "para_55620b17fc534d497c5a8569",
+         "physical_page": 14,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          74.66400146484375,
+          590.5389404296875,
+          528.8760375976562,
+          599.5389404296875
+         ],
+         "block_id": 34,
+         "char_end": 50,
+         "char_start": 0,
+         "paragraph_id": "para_943bbfdd5d3b5b9ba876ef21",
+         "physical_page": 14,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_897982779c1b94a09d4b0653c611",
+     "text": "三部门出台《关于延续和优化新能源汽车车辆购置税减免政策的公告》，稳定企业和消费者信心，更好促进市场化；",
+     "verification_status": "not_checked"
+    }
+   ]
+  },
+  {
+   "reference_text": "《“十四五”新型储能发展实施方案》",
+   "official_source_url": null,
+   "official_publication_date": null,
+   "official_version": null,
+   "status": "candidate_only_official_source_not_collected",
+   "issuer_evidence": [
+    {
+     "chunk_id": "chunk_6d3b2f7ac13e36382034d04bc7f827e4",
+     "document_id": "GOTION_2023_half_year",
+     "document_version": "disclosure_1217697559",
+     "locator": {
+      "chunk_char_end": 755,
+      "chunk_char_start": 674,
+      "chunk_locator": {
+       "parts": [
+        {
+         "bbox": [
+          56.66400146484375,
+          643.2579345703125,
+          238.3000030517578,
+          656.5419311523438
+         ],
+         "block_id": 26,
+         "char_end": 17,
+         "char_start": 0,
+         "paragraph_id": "para_44f6bd338860e2060dd9c197",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          669.89794921875,
+          265.17999267578125,
+          683.1819458007812
+         ],
+         "block_id": 27,
+         "char_end": 18,
+         "char_start": 0,
+         "paragraph_id": "para_50a4f8d12626f56540e8594f",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          698.158935546875,
+          539.9950561523438,
+          708.7189331054688
+         ],
+         "block_id": 28,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_a42e467b695a6fe5cbd153f5",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          715.2879638671875,
+          469.25,
+          728.5719604492188
+         ],
+         "block_id": 29,
+         "char_end": 39,
+         "char_start": 0,
+         "paragraph_id": "para_68a30dcfff59b3f4f5a0ac41",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          295.32000732421875,
+          780.4070434570312,
+          302.52001953125,
+          792.096923828125
+         ],
+         "block_id": 1,
+         "char_end": 1,
+         "char_start": 0,
+         "paragraph_id": "para_177fbb3a3a587748b055317d",
+         "physical_page": 9,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          351.9800109863281,
+          41.971046447753906,
+          541.4200439453125,
+          53.66096496582031
+         ],
+         "block_id": 0,
+         "char_end": 23,
+         "char_start": 0,
+         "paragraph_id": "para_ebad366f326b92d263bfdeb1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          76.14892578125,
+          529.4639892578125,
+          86.70893096923828
+         ],
+         "block_id": 2,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_e804ef4307feac746dc8c29e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          93.24800109863281,
+          500.7099914550781,
+          106.5320053100586
+         ],
+         "block_id": 3,
+         "char_end": 42,
+         "char_start": 0,
+         "paragraph_id": "para_9cd682514e4b77b4468ed702",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          121.5389404296875,
+          529.43505859375,
+          132.09893798828125
+         ],
+         "block_id": 4,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_26c10d76e70a814154d81b72",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          138.63795471191406,
+          322.0799865722656,
+          151.9219512939453
+         ],
+         "block_id": 5,
+         "char_end": 25,
+         "char_start": 0,
+         "paragraph_id": "para_6b9c751eb38a137ff0447281",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          166.658935546875,
+          529.43505859375,
+          177.21893310546875
+         ],
+         "block_id": 6,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_16c7ba4fe9d85d19511feff4",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          183.7580108642578,
+          238.3000030517578,
+          197.04200744628906
+         ],
+         "block_id": 7,
+         "char_end": 17,
+         "char_start": 0,
+         "paragraph_id": "para_8587010b2ced84473a2b34c8",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          210.41798400878906,
+          191.47000122070312,
+          223.7019805908203
+         ],
+         "block_id": 8,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_c3e3190fa6a7ac957b6801c1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          238.678955078125,
+          529.6041870117188,
+          249.23895263671875
+         ],
+         "block_id": 9,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_fc8654b3aaf659530e244e9b",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          255.77796936035156,
+          521.8300170898438,
+          269.0619812011719
+         ],
+         "block_id": 10,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_cb501d3824335234aa0cdbd8",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          282.4479675292969,
+          290.8800048828125,
+          295.7319641113281
+         ],
+         "block_id": 11,
+         "char_end": 20,
+         "char_start": 0,
+         "paragraph_id": "para_ba153122b06b0ec9eb273bb5",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          308.8479919433594,
+          196.75,
+          322.1319885253906
+         ],
+         "block_id": 12,
+         "char_end": 11,
+         "char_start": 0,
+         "paragraph_id": "para_6fe90bc10323e4fdf9b3a5b4",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          335.4880065917969,
+          159.7899932861328,
+          348.7720031738281
+         ],
+         "block_id": 13,
+         "char_end": 8,
+         "char_start": 0,
+         "paragraph_id": "para_ddef9b97efc64e8a08df717d",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          363.4110107421875,
+          529.470947265625,
+          375.1009521484375
+         ],
+         "block_id": 14,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_67240b7da19931025d519b4e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          382.48895263671875,
+          529.1921997070312,
+          393.0489501953125
+         ],
+         "block_id": 15,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_38d35736ccd417f16497e29d",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          401.20892333984375,
+          529.1921997070312,
+          411.7689208984375
+         ],
+         "block_id": 16,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_d403f9f035f889986087848c",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          419.59100341796875,
+          529.533935546875,
+          431.28094482421875
+         ],
+         "block_id": 17,
+         "char_end": 47,
+         "char_start": 0,
+         "paragraph_id": "para_c008cb9288f400171e404941",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          438.3110046386719,
+          529.57421875,
+          450.00091552734375
+         ],
+         "block_id": 18,
+         "char_end": 46,
+         "char_start": 0,
+         "paragraph_id": "para_fe658a755bb942e9fcc6809e",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          457.3889465332031,
+          529.2029418945312,
+          467.9489440917969
+         ],
+         "block_id": 19,
+         "char_end": 44,
+         "char_start": 0,
+         "paragraph_id": "para_6ef61b6a0d023e9c42601225",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          476.10894775390625,
+          529.1921997070312,
+          486.6689453125
+         ],
+         "block_id": 20,
+         "char_end": 45,
+         "char_start": 0,
+         "paragraph_id": "para_3fa771e12f13a788b9368050",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          493.2080078125,
+          469.25,
+          506.49200439453125
+         ],
+         "block_id": 21,
+         "char_end": 39,
+         "char_start": 0,
+         "paragraph_id": "para_4b46526807610d533bc2f9d1",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          519.6079711914062,
+          159.7899932861328,
+          532.8919677734375
+         ],
+         "block_id": 22,
+         "char_end": 8,
+         "char_start": 0,
+         "paragraph_id": "para_7c03a5876523f3d07d1f2e56",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          77.78399658203125,
+          547.89892578125,
+          529.43505859375,
+          558.4589233398438
+         ],
+         "block_id": 23,
+         "char_end": 43,
+         "char_start": 0,
+         "paragraph_id": "para_d5bf7410c7fb6b75754e538c",
+         "physical_page": 10,
+         "type": "pdf"
+        },
+        {
+         "bbox": [
+          56.66400146484375,
+          566.281005859375,
+          529.6300048828125,
+          577.9708862304688
+         ],
+         "block_id": 24,
+         "char_end": 53,
+         "char_start": 0,
+         "paragraph_id": "para_0ed1c84fd0c0f49dcf268959",
+         "physical_page": 10,
+         "type": "pdf"
+        }
+       ],
+       "type": "pdf"
+      },
+      "type": "pdf"
+     },
+     "run_id": "battery_followup_verify_006",
+     "sentence_id": "sentence_54be365a767ea80552e858e1a6b9",
+     "text": "2023 年上半年，我国政府颁布了一系列政\n策，如《关于加快推动新型储能发展的指导意见》、《“十四五”新型储能发展实施方案》等，引导和支\n持储能电池行业健康发展。",
+     "verification_status": "not_checked"
+    }
+   ]
+  }
+ ]
+}

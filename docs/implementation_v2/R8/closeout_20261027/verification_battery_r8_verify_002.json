@@ -1,0 +1,2203 @@
+{
+  "checked_at": "2026-10-27T09:01:56.830657+08:00",
+  "scope": "R8 closeout; not R10 acceptance",
+  "network": "disabled",
+  "checks": [
+    {
+      "name": "build_process_exit",
+      "passed": true,
+      "actual": [
+        "0"
+      ]
+    },
+    {
+      "name": "all_registered_artifact_hashes_and_binding",
+      "passed": true,
+      "actual": 45
+    },
+    {
+      "name": "unpublished_building_run",
+      "passed": true,
+      "actual": "building"
+    },
+    {
+      "name": "build_001.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_002.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_003.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_004.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_005.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        },
+        {
+          "stage": "graph",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_006.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        },
+        {
+          "stage": "graph",
+          "status": "succeeded"
+        },
+        {
+          "stage": "finance",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_007.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        },
+        {
+          "stage": "graph",
+          "status": "succeeded"
+        },
+        {
+          "stage": "finance",
+          "status": "succeeded"
+        },
+        {
+          "stage": "index",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_008.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        },
+        {
+          "stage": "graph",
+          "status": "succeeded"
+        },
+        {
+          "stage": "finance",
+          "status": "succeeded"
+        },
+        {
+          "stage": "index",
+          "status": "succeeded"
+        },
+        {
+          "stage": "qa",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "build_009.json",
+      "passed": true,
+      "actual": [
+        {
+          "stage": "ingest",
+          "status": "succeeded"
+        },
+        {
+          "stage": "parse",
+          "status": "succeeded"
+        },
+        {
+          "stage": "extract",
+          "status": "succeeded"
+        },
+        {
+          "stage": "review",
+          "status": "succeeded"
+        },
+        {
+          "stage": "graph",
+          "status": "succeeded"
+        },
+        {
+          "stage": "finance",
+          "status": "succeeded"
+        },
+        {
+          "stage": "index",
+          "status": "succeeded"
+        },
+        {
+          "stage": "qa",
+          "status": "succeeded"
+        },
+        {
+          "stage": "report",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "name": "nine_stage_logs_no_validate",
+      "passed": true,
+      "actual": 9
+    },
+    {
+      "name": "final_code_matches_run",
+      "passed": true,
+      "actual": "sha256:73b7351379026ac7fc668c244760edc0025a058ad3ffb79515b3a2c17de012fc"
+    },
+    {
+      "name": "report_binding_and_draft",
+      "passed": true,
+      "actual": {
+        "report_id": "report_27dd453db89e64f82a20",
+        "state": "draft"
+      }
+    },
+    {
+      "name": "summary_matches_report_and_exports",
+      "passed": true,
+      "actual": {
+        "files": {
+          "report_27dd453db89e64f82a20.html": {
+            "bytes": 53304,
+            "media_type": "text/html",
+            "sha256": "8dc7ebfef38239da0844aae27dbf40fa672958d21e13be933b87c5b1c532837f"
+          },
+          "report_27dd453db89e64f82a20.md": {
+            "bytes": 25995,
+            "media_type": "text/markdown",
+            "sha256": "08608459da452c5606bd1f1d8758a72664f4c822d17254f123fbbb667997ec79"
+          },
+          "report_27dd453db89e64f82a20_card.md": {
+            "bytes": 2442,
+            "media_type": "text/markdown",
+            "sha256": "474240fdf8e3ef008605a29dda0ee1723e935e1bb838f7b6a5f590f04b57bbb6"
+          }
+        },
+        "pending_items": 3,
+        "render_version": "report-render-v1",
+        "report_id": "report_27dd453db89e64f82a20",
+        "run_id": "battery_r8_verify_002",
+        "state": "draft",
+        "state_reason": "没有关键财务数字 Claim",
+        "statistics": {
+          "all_claims": {
+            "check_coverage": 1.0,
+            "checked_pass_rate": 1.0,
+            "claims": 20,
+            "evidence_link_coverage": 1.0,
+            "failed": 0,
+            "insufficient": 0,
+            "not_checked": 0,
+            "requires_review": 0
+          },
+          "key_number_claims": {
+            "check_coverage": null,
+            "checked_pass_rate": null,
+            "claims": 0,
+            "evidence_link_coverage": null,
+            "failed": 0,
+            "insufficient": 0,
+            "not_checked": 0,
+            "requires_review": 0
+          },
+          "sections": {
+            "company_comparison": "insufficient",
+            "competition": "insufficient",
+            "events_policy": "candidate_events",
+            "industry_chain": "insufficient",
+            "overview": "evidence_quotes",
+            "pending": "list",
+            "risks": "evidence_quotes"
+          }
+        }
+      }
+    },
+    {
+      "name": "three_exports",
+      "passed": true,
+      "actual": [
+        "report_27dd453db89e64f82a20.html.json",
+        "report_27dd453db89e64f82a20.md.json",
+        "report_27dd453db89e64f82a20_card.md.json"
+      ]
+    },
+    {
+      "name": "export:report_27dd453db89e64f82a20.html",
+      "passed": true,
+      "actual": {
+        "name": "report_27dd453db89e64f82a20.html",
+        "sha256": "8dc7ebfef38239da0844aae27dbf40fa672958d21e13be933b87c5b1c532837f",
+        "bytes": 53304
+      }
+    },
+    {
+      "name": "export:report_27dd453db89e64f82a20.md",
+      "passed": true,
+      "actual": {
+        "name": "report_27dd453db89e64f82a20.md",
+        "sha256": "08608459da452c5606bd1f1d8758a72664f4c822d17254f123fbbb667997ec79",
+        "bytes": 25995
+      }
+    },
+    {
+      "name": "export:report_27dd453db89e64f82a20_card.md",
+      "passed": true,
+      "actual": {
+        "name": "report_27dd453db89e64f82a20_card.md",
+        "sha256": "474240fdf8e3ef008605a29dda0ee1723e935e1bb838f7b6a5f590f04b57bbb6",
+        "bytes": 2442
+      }
+    },
+    {
+      "name": "markdown_footnotes",
+      "passed": true,
+      "actual": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "html_offline_tables_and_anchors",
+      "passed": true,
+      "actual": {
+        "tables": 18,
+        "svg": 12,
+        "resources": []
+      }
+    },
+    {
+      "name": "source_hash:BYD_2023_annual",
+      "passed": true,
+      "actual": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036"
+    },
+    {
+      "name": "source_hash:BYD_2024_annual",
+      "passed": true,
+      "actual": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3"
+    },
+    {
+      "name": "source_hash:CALB_2023_annual",
+      "passed": true,
+      "actual": "3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a"
+    },
+    {
+      "name": "source_hash:CALB_2024_annual",
+      "passed": true,
+      "actual": "de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0"
+    },
+    {
+      "name": "source_hash:CATL_2023_annual",
+      "passed": true,
+      "actual": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471"
+    },
+    {
+      "name": "source_hash:CATL_2024_annual",
+      "passed": true,
+      "actual": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad"
+    },
+    {
+      "name": "source_hash:EVE_2023_annual",
+      "passed": true,
+      "actual": "959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e"
+    },
+    {
+      "name": "source_hash:EVE_2024_annual",
+      "passed": true,
+      "actual": "06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa"
+    },
+    {
+      "name": "source_hash:GOTION_2023_annual",
+      "passed": true,
+      "actual": "865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d"
+    },
+    {
+      "name": "source_hash:GOTION_2024_annual",
+      "passed": true,
+      "actual": "cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba"
+    },
+    {
+      "name": "source_hash:BYD_2023_half_year",
+      "passed": true,
+      "actual": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04"
+    },
+    {
+      "name": "source_hash:BYD_2024_half_year",
+      "passed": true,
+      "actual": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba"
+    },
+    {
+      "name": "source_hash:BYD_2025_half_year",
+      "passed": true,
+      "actual": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea"
+    },
+    {
+      "name": "source_hash:CALB_2023_half_year",
+      "passed": true,
+      "actual": "2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4"
+    },
+    {
+      "name": "source_hash:CALB_2024_half_year",
+      "passed": true,
+      "actual": "a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa"
+    },
+    {
+      "name": "source_hash:CALB_2025_half_year",
+      "passed": true,
+      "actual": "83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08"
+    },
+    {
+      "name": "source_hash:CATL_2023_half_year",
+      "passed": true,
+      "actual": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2"
+    },
+    {
+      "name": "source_hash:CATL_2024_half_year",
+      "passed": true,
+      "actual": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1"
+    },
+    {
+      "name": "source_hash:CATL_2025_half_year",
+      "passed": true,
+      "actual": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f"
+    },
+    {
+      "name": "source_hash:EVE_2023_half_year",
+      "passed": true,
+      "actual": "7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259"
+    },
+    {
+      "name": "source_hash:EVE_2024_half_year",
+      "passed": true,
+      "actual": "28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652"
+    },
+    {
+      "name": "source_hash:EVE_2025_half_year",
+      "passed": true,
+      "actual": "c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365"
+    },
+    {
+      "name": "source_hash:GOTION_2023_half_year",
+      "passed": true,
+      "actual": "d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa"
+    },
+    {
+      "name": "source_hash:GOTION_2024_half_year",
+      "passed": true,
+      "actual": "69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906"
+    },
+    {
+      "name": "source_hash:GOTION_2025_half_year",
+      "passed": true,
+      "actual": "5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b"
+    },
+    {
+      "name": "claim:claim_5514f2f30ab5e963",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_5514f2f30ab5e963",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "Research 发布信息，2025 年上半年全球动力电池装车量为504.4GWh，同比增长37.3%。国内市场方面， 根据中国汽车工业协会发布信息，2025 年上半年中国新能源车销量为587.8 万辆，同比增长35.5%，渗透 率超过50%；根据中国汽车动力电池产业创新联盟发布信息，2025 年上半年全国动力电池装机",
+        "subject_ids": [
+          "GOTION"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_50342b97299ff2c8b58d456d8720be25"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_50342b97299ff2c8b58d456d8720be25"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_5514f2f30ab5e963",
+      "passed": true,
+      "actual": "ev_chunk_50342b97299ff2c8b58d456d8720be25"
+    },
+    {
+      "name": "claim:claim_1b05042fb12233d2",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_1b05042fb12233d2",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "快充效率、循环寿命等方面不断优化，拓展了动力电池在电动商用车市场的应用边界。根据中汽协数据，2025 年1-6 月 新能源商用车国内销量35.4 万辆，同比增长55.9%，渗透率达到21.8%。根据SNE Research 预测，2025 年新能源商用车 的动力电池装机量全球总需求为115GWh。公司在商用车市场具备先",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_c8d2fde082fc010fee741d0f8401e28b"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_c8d2fde082fc010fee741d0f8401e28b"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_1b05042fb12233d2",
+      "passed": true,
+      "actual": "ev_chunk_c8d2fde082fc010fee741d0f8401e28b"
+    },
+    {
+      "name": "claim:claim_df04b0f111931bad",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_df04b0f111931bad",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "新能源汽车及动力电池产业预计还将保持快的增长性。据科瑞咨询预测，2023 年中国电动车销量将超过890 万辆， 预计同比增长30%左右。GGII 预测2023 年国内动力电池出货有望超800GWh，同比增长80%左右。 （3）储能电池行业 世界各国在“双碳”目标的指引下，逐步增加清洁能源装机规模，建设以风光新能源为主的",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_6526ec8eebcd242e1b8f8cf9bded3ee9"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_6526ec8eebcd242e1b8f8cf9bded3ee9"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_df04b0f111931bad",
+      "passed": true,
+      "actual": "ev_chunk_6526ec8eebcd242e1b8f8cf9bded3ee9"
+    },
+    {
+      "name": "claim:claim_ee0eb27a8431b3da",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_ee0eb27a8431b3da",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "极布局，推出一系列产品解决方案，助力机器人行业发展。凭借技术积累优势，相关产品方案获得头部客户认可，预计 未来将有更多方案推向市场，为机器人提供“芯动能”。 2、国内及海外旺盛的装机需求推动储能电池出货快速增长 在全球向低碳经济转型的背景下，中国“双碳”战略、欧盟“绿色协议”等政策和激励措施，推动了储能系统在多 领域的",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_bd9f3e6bb895371d821c57cd363347a2"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_bd9f3e6bb895371d821c57cd363347a2"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_ee0eb27a8431b3da",
+      "passed": true,
+      "actual": "ev_chunk_bd9f3e6bb895371d821c57cd363347a2"
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_50342b97299ff2c8b58d456d8720be25",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-30T23:59:59.999999+08:00",
+        "chunk_id": "chunk_50342b97299ff2c8b58d456d8720be25",
+        "document_id": "GOTION_2025_half_year",
+        "document_version": "disclosure_1224628140",
+        "evidence_id": "ev_chunk_50342b97299ff2c8b58d456d8720be25",
+        "locator": {
+          "chunk_id": "chunk_50342b97299ff2c8b58d456d8720be25",
+          "paragraph_ids": [
+            "para_7bcf9cc22de8338180fb980d",
+            "para_0b48a41737d794e8d0024242",
+            "para_847f75b1a78d84e405cc18b2",
+            "para_dda0fc62396b78ae0b405d38",
+            "para_25d66f47d590c7bfdf4f2219",
+            "para_1d4fe286ecdb913d51bbb38c",
+            "para_ebaeb0f051c5c729c91ed273",
+            "para_414046c4351346141bebd09a",
+            "para_c71c7beddf8565b88c724761",
+            "para_2528b25283c47b703dfff0c8",
+            "para_78d6105f3d08188f4ff85a40",
+            "para_8a04a954b50df09e69725d85",
+            "para_e01ea659829fb53d8c892c6e",
+            "para_fc92443db75fa2887890aa69",
+            "para_e5e3458cd296488e6d0c11a6",
+            "para_bb608315c0cc96c3f89c2dd0",
+            "para_283a6868f48e04753d1ccdfd",
+            "para_2a67464019e61cc84ced2318",
+            "para_71ca73eeefcb584249b7dbb2",
+            "para_ce9028c7236e27ed6a9d8a02"
+          ],
+          "physical_page_end": 11,
+          "physical_page_start": 10,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 78%；语义相似度 0.52",
+        "published_at": "2025-08-30",
+        "quote": "Research 发布信息，2025 年上半年全球动力电池装车量为504.4GWh，同比增长37.3%。国内市场方面， 根据中国汽车工业协会发布信息，2025 年上半年中国新能源车销量为587.8 万辆，同比增长35.5%，渗透 率超过50%；根据中国汽车动力电池产业创新联盟发布信息，2025 年上半年全国动力电池装机量为 299.6GWh，同比增长47.3%。 储能行业受益于全球能源转型与电网稳定性需求，电芯大容量化、长循环寿命成为核心趋势，工商 业及家用储能场景加速渗透，",
+        "relevance": 0.6543,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628140.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_c8d2fde082fc010fee741d0f8401e28b",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-22T23:59:59.999999+08:00",
+        "chunk_id": "chunk_c8d2fde082fc010fee741d0f8401e28b",
+        "document_id": "EVE_2025_half_year",
+        "document_version": "disclosure_1224535979",
+        "evidence_id": "ev_chunk_c8d2fde082fc010fee741d0f8401e28b",
+        "locator": {
+          "chunk_id": "chunk_c8d2fde082fc010fee741d0f8401e28b",
+          "paragraph_ids": [
+            "para_8553a12565d7320c64443450",
+            "para_a0e83c77ac7ab4130ce32631",
+            "para_e3a5c69d1dbfecf3ee941dc9",
+            "para_b3f3fec95598c199f408afab",
+            "para_ff6584fa9c6b102be235e27c",
+            "para_b167781b5fae8bcbb20db0cb",
+            "para_c3234046fd97280612bfeb30",
+            "para_c5e2cec961619b98177ec318",
+            "para_64e9ee9161e1649fc4d5d2ca",
+            "para_d68eef99e350aeaa7cf45b24",
+            "para_151307780fc04ad04dee5a65",
+            "para_0ef436950958d24a1548ada5",
+            "para_da18c7b758188a4a1b554bb6",
+            "para_c04b60e48214a1b40823b34a",
+            "para_2df642c0b29afa2283e30b4c",
+            "para_a769b29cbee5f2cc4212e69a",
+            "para_34a1c358a960336355045123",
+            "para_a243c47dab8c0c74e8becb49",
+            "para_7e0c3a918545ca24ff5305bd",
+            "para_f79e60eaf206043ef3c2311d"
+          ],
+          "physical_page_end": 15,
+          "physical_page_start": 15,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 67%；语义相似度 0.49",
+        "published_at": "2025-08-22",
+        "quote": "快充效率、循环寿命等方面不断优化，拓展了动力电池在电动商用车市场的应用边界。根据中汽协数据，2025 年1-6 月 新能源商用车国内销量35.4 万辆，同比增长55.9%，渗透率达到21.8%。根据SNE Research 预测，2025 年新能源商用车 的动力电池装机量全球总需求为115GWh。公司在商用车市场具备先发优势，在VAN 车、新能源轻卡、重卡等各细分渗 透率快速提升的背景下把握先机，提升市场份额。根据中国汽车动力电池产业创新联盟数据，2025 上半年公司商用车装",
+        "relevance": 0.6225,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224535979.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+      "passed": false,
+      "actual": {
+        "available_at": "2023-08-25T23:59:59.999999+08:00",
+        "chunk_id": "chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+        "document_id": "EVE_2023_half_year",
+        "document_version": "disclosure_1218857919",
+        "evidence_id": "ev_chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+        "locator": {
+          "chunk_id": "chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+          "paragraph_ids": [
+            "para_e0f8fbc94210bdad00cd2b7d",
+            "para_901fa0345273796b2a4411d5",
+            "para_87c43f9da92ec621d7c3c445",
+            "para_d339d4586c34920f3f8f1ea1",
+            "para_17353a8897a8d29403d84dae",
+            "para_c1e7b72430d290e91d61ab57",
+            "para_ce5077c1b1228177712eab0a",
+            "para_6536ad2aee37bdc6a2bc6ec5",
+            "para_1b927c892ab0abaee88c3bf3",
+            "para_d1bcc5e713631cdd8c7a5cc9",
+            "para_39524a5a1055243429c66eab",
+            "para_347b583a7fed39933375b140",
+            "para_e3b05b0abbef49a644bff700",
+            "para_a0a4b500e1de5b79366ea042",
+            "para_1b4f95df7c51e9ac26180f7d",
+            "para_6f5fab7013de6d6dc7c81bf6",
+            "para_95902fae2a7b18ab8fe94ff3",
+            "para_b46185cf7c45b1f60cca0bb0",
+            "para_d7350ec12f5d22b6e88c3efb",
+            "para_184db57e1dd54243445af5cf"
+          ],
+          "physical_page_end": 12,
+          "physical_page_start": 11,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 78%；语义相似度 0.47",
+        "published_at": "2023-08-25",
+        "quote": "新能源汽车及动力电池产业预计还将保持快的增长性。据科瑞咨询预测，2023 年中国电动车销量将超过890 万辆， 预计同比增长30%左右。GGII 预测2023 年国内动力电池出货有望超800GWh，同比增长80%左右。 （3）储能电池行业 世界各国在“双碳”目标的指引下，逐步增加清洁能源装机规模，建设以风光新能源为主的新型电力系统。储能系 统能够在发电侧起到调频作用，减少弃光、弃风率；在电网侧削峰平谷，平滑电网输出；在用户侧应用场景逐渐丰富， 在工商业储能、户用储能、通讯基站",
+        "relevance": 0.622,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-25/1218857919.PDF",
+        "title": "2023年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_bd9f3e6bb895371d821c57cd363347a2",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-22T23:59:59.999999+08:00",
+        "chunk_id": "chunk_bd9f3e6bb895371d821c57cd363347a2",
+        "document_id": "EVE_2025_half_year",
+        "document_version": "disclosure_1224535979",
+        "evidence_id": "ev_chunk_bd9f3e6bb895371d821c57cd363347a2",
+        "locator": {
+          "chunk_id": "chunk_bd9f3e6bb895371d821c57cd363347a2",
+          "paragraph_ids": [
+            "para_2e2a24bb7b4259517c6fe80b",
+            "para_c1224e0cf09ecf92b857ded8",
+            "para_6d17fe8b8bec8a2bc06e40e0",
+            "para_8b49bca2c5266a203de9b7df",
+            "para_7e7b5ae46bd47b6e1e582d26",
+            "para_78c69c6ce2a78219e5405f87",
+            "para_129c72c03795246266da4b48",
+            "para_87472dbf30d2c828782f14fa",
+            "para_0eae192eeab7ad0a8c56e3d1",
+            "para_2a86a34700ca0a4fa54c852b",
+            "para_dd8ade5aafacc665dcd8ff32",
+            "para_ec5e6153d4fcd429fad82e60",
+            "para_df3a3427e448ca8ce2ffb1ea",
+            "para_5db69ec3f7a1a0a8714e8611",
+            "para_cafcfe3ae56303a67a639454",
+            "para_5c2c9a4c4c7b0ed0e3bf88b2",
+            "para_dd1bb74acfcef550fc566078",
+            "para_7526e9fe8ea56e5e806e81b0",
+            "para_1011ca3318e7a6cca0e3c2a7",
+            "para_0a4bec97af8285b3ccf8dcd2"
+          ],
+          "physical_page_end": 15,
+          "physical_page_start": 14,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 67%；语义相似度 0.53",
+        "published_at": "2025-08-22",
+        "quote": "极布局，推出一系列产品解决方案，助力机器人行业发展。凭借技术积累优势，相关产品方案获得头部客户认可，预计 未来将有更多方案推向市场，为机器人提供“芯动能”。 2、国内及海外旺盛的装机需求推动储能电池出货快速增长 在全球向低碳经济转型的背景下，中国“双碳”战略、欧盟“绿色协议”等政策和激励措施，推动了储能系统在多 领域的部署，扩大了市场并巩固了锂离子电池在储能行业的主导地位。2025 年，储能行业预计还将保持较快增速，根据 国内能源咨询机构GGII 预测，2025 年全球储能市",
+        "relevance": 0.6168,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224535979.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "claim:claim_12986e4c3c2b328d",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_12986e4c3c2b328d",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "此外，公司始终注重产品性能、质量和安全，报告 期内，工业和信息化部组织制定的GB 38031-2025《电动汽车用动力蓄电池安全要求》强制性国家标准经 国家市场监督管理总局、国家标准化管理委员会批准发布，将于2026年7月1日正式实施。",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_49571b28dd3ea357cf19a19caf2f3ed8"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_49571b28dd3ea357cf19a19caf2f3ed8"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_12986e4c3c2b328d",
+      "passed": true,
+      "actual": "ev_chunk_49571b28dd3ea357cf19a19caf2f3ed8"
+    },
+    {
+      "name": "claim:claim_15684eee1f37f082",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_15684eee1f37f082",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "同日，公司同 意由整体协调人（代表国际承销商）悉数行使超额配售权，并于2025 年5 月23 日完成20,336,700 股H 股 股份的发行。",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_15684eee1f37f082",
+      "passed": true,
+      "actual": "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+    },
+    {
+      "name": "claim:claim_a47de11d4daf1789",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_a47de11d4daf1789",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "经香港联合交易所有限公司批准，公司发行135,578,600 股 H 股股份（行使超额配售权之前）于2025 年5 月20 日在香港联交所主板挂牌并上市交易。",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_a47de11d4daf1789",
+      "passed": true,
+      "actual": "ev_chunk_1a1c26f83c55da25b699f72c50d7ab6e"
+    },
+    {
+      "name": "claim:claim_9aaf24fcdc0b9f5c",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_9aaf24fcdc0b9f5c",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "此外，公司于2025 年5 月20 日在香港联交所主板成功挂牌上市（股票代码：03750），全球发售股份 总数为155,915,300 股（行使超额配售权后），发行价格为263.00 港元/股，募集资金总额为410 亿港元， 并将上述募集资金用于匈牙利项目建设及营运资金、一般企业用途。",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_6ad227e228072d803c0608ae5aae56c8"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_6ad227e228072d803c0608ae5aae56c8"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_9aaf24fcdc0b9f5c",
+      "passed": true,
+      "actual": "ev_chunk_6ad227e228072d803c0608ae5aae56c8"
+    },
+    {
+      "name": "claim:claim_9c2a056023a499bb",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_9c2a056023a499bb",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "附屬公司及聯營公司的重大收購及出售 於2025年5月6日，本公司與江蘇奧力威傳感高科股份有限公司（「蘇奧傳感」 或「目標公司」）實際控制人李宏慶先生（「賣方」）訂立《股份轉讓協議》和《表 決權放棄協議》。",
+        "subject_ids": [
+          "CALB"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_3f30d2ad321eec16f63eb5bafb639105"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_3f30d2ad321eec16f63eb5bafb639105"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_9c2a056023a499bb",
+      "passed": true,
+      "actual": "ev_chunk_3f30d2ad321eec16f63eb5bafb639105"
+    },
+    {
+      "name": "claim:claim_21976246d5ce3223",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_21976246d5ce3223",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "公司于2025 年3 月24 日发布两款全极耳产品30PL、50PL，推出倍率型圆柱电池全面解决方案，为行业痛点提供系统性破局之道。",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_89b556fbb6a2c8710a978ab141a09129"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_89b556fbb6a2c8710a978ab141a09129"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_21976246d5ce3223",
+      "passed": true,
+      "actual": "ev_chunk_89b556fbb6a2c8710a978ab141a09129"
+    },
+    {
+      "name": "claim:claim_e00f87076a6e527f",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_e00f87076a6e527f",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "报告期内证券发行情况的说明 经中国证券监督管理委员会《关于同意惠州亿纬锂能股份有限公司向不特定对象发行可转换公司债券注册的批复》 （证监许可〔2024〕1910 号）核准，公司于2025 年3 月24 日向不特定对象发行可转换公司债券5,000 万张，每张面值 为人民币100 元，募集资金总额为人民币",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_3ba595a2303615f38704f0d03920a881"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_3ba595a2303615f38704f0d03920a881"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_e00f87076a6e527f",
+      "passed": true,
+      "actual": "ev_chunk_3ba595a2303615f38704f0d03920a881"
+    },
+    {
+      "name": "claim:claim_da99bc33dcd5e689",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_da99bc33dcd5e689",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "2、配售H 股 于2025 年3 月11 日，本公司成功按配售价335.2 港元向不少于六名的承配人（彼等及其最终实益拥有人为独立 于本公司、本公司之关联人士、本公司或其任何附属公司之任何董事、监事、最高行政人员或主要股东或彼等各自之 联系人并概无关联的第三方）配发及发行合计129,800,000 股新H 股，占经配发",
+        "subject_ids": [
+          "BYD"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_0e9bfd2a46d1181595c0be5e27d289a7"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_0e9bfd2a46d1181595c0be5e27d289a7"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_da99bc33dcd5e689",
+      "passed": true,
+      "actual": "ev_chunk_0e9bfd2a46d1181595c0be5e27d289a7"
+    },
+    {
+      "name": "claim:claim_183355b111e41394",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_183355b111e41394",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "为提升技术实力、提速出海进程，亦通过吸引若干高品质机构投资者参与配售，进一步丰富公司股东基础，优化资产 负债结构，公司于2025 年3 月3 日召开第八届董事会第十四次会议，审议通过《关于公司行使一般性授权在香港联 合交易所有限公司主板配售股份的议案》，同意根据《公司章程》及公司2023 年度股东大会的决议，行使股东大",
+        "subject_ids": [
+          "BYD"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_5655cd21ea6c3d01dc6093c9d01f6fcd"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_5655cd21ea6c3d01dc6093c9d01f6fcd"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_183355b111e41394",
+      "passed": true,
+      "actual": "ev_chunk_5655cd21ea6c3d01dc6093c9d01f6fcd"
+    },
+    {
+      "name": "claim:claim_05a85d10b3856d54",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_05a85d10b3856d54",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "公司的马来西亚电池生产基地是公司首个实现海外量产交付的工厂，规划覆盖消费电池、动力电池及储能电池全系 列产品，2025 年2 月16 日便完成产线调试并实现首颗小圆柱电池产品的成功下线，向全球展现了“亿纬速度”；",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_d86cedc50f32b8497289e900270e11e6"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_d86cedc50f32b8497289e900270e11e6"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_05a85d10b3856d54",
+      "passed": true,
+      "actual": "ev_chunk_d86cedc50f32b8497289e900270e11e6"
+    },
+    {
+      "name": "claim:claim_2232f0d4eab5f736",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_2232f0d4eab5f736",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "其他说明： （4）使用企业集团资产和清偿企业集团债务的重大限制 （5）向纳入合并财务报表范围的结构化主体提供的财务支持或其他支持 其他说明： 2、在子公司的所有者权益份额发生变化且仍控制子公司的交易 （1）在子公司所有者权益份额发生变化的情况说明 公司于2025 年1 月14 日召开第六届董事会第四十七次会议审议通过了",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_f03f027b7d1f6f9d95775c7178fd1691"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_f03f027b7d1f6f9d95775c7178fd1691"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_2232f0d4eab5f736",
+      "passed": true,
+      "actual": "ev_chunk_f03f027b7d1f6f9d95775c7178fd1691"
+    },
+    {
+      "name": "claim:claim_7c56a2f067d9eb61",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_7c56a2f067d9eb61",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "text_fact",
+        "text": "3、2024 年12 月11 日，公司控股股东国轩控股、李缜及李晨（以下合称“创始股东方”）与公司战 略股东大众中国签订了《股东协议之补充协议》，大众中国同意延长放弃表决权承诺期限，即自非公开 发行和股份转让涉及的公司相关股份均登记至大众中国名下起72 个月内或大众中国自行决定的更长期 间内，其将不可撤销地放弃其持有的",
+        "subject_ids": [
+          "GOTION"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_4e0d3d37cad35ce27e0e22a8e9b39249"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_4e0d3d37cad35ce27e0e22a8e9b39249"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_7c56a2f067d9eb61",
+      "passed": true,
+      "actual": "ev_chunk_4e0d3d37cad35ce27e0e22a8e9b39249"
+    },
+    {
+      "name": "claim:claim_a2afb30817807f73",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_a2afb30817807f73",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "risk",
+        "text": "1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等业务品种，锁定汇兑成本",
+        "subject_ids": [
+          "EVE"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_a63ab38ed7b4218b3d714cc140f4af56"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_a63ab38ed7b4218b3d714cc140f4af56"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_a2afb30817807f73",
+      "passed": true,
+      "actual": "ev_chunk_a63ab38ed7b4218b3d714cc140f4af56"
+    },
+    {
+      "name": "claim:claim_89f181b9c148fe0a",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_89f181b9c148fe0a",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "risk",
+        "text": "1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易",
+        "subject_ids": [
+          "GOTION"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_70c1368857abcac5f88d476004003f32"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_70c1368857abcac5f88d476004003f32"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_89f181b9c148fe0a",
+      "passed": true,
+      "actual": "ev_chunk_70c1368857abcac5f88d476004003f32"
+    },
+    {
+      "name": "claim:claim_42df4f1a2f994f35",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_42df4f1a2f994f35",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "risk",
+        "text": "宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在不确定性，如果宏观经济衰 退或增速减缓，影响到居民可支配收入水平，行业可能会受到一定程度的冲击，进而影响集团主要业务的发展，集团 经营将面临宏观经济波动带来的风险。 （二）行业发展风险 目前新能源汽车已成为全球汽车产业发展的",
+        "subject_ids": [
+          "BYD"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_59f1934373cb46b3585ff53b5361054f"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_59f1934373cb46b3585ff53b5361054f"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_42df4f1a2f994f35",
+      "passed": true,
+      "actual": "ev_chunk_59f1934373cb46b3585ff53b5361054f"
+    },
+    {
+      "name": "claim:claim_0d536a562827ba55",
+      "passed": true,
+      "actual": {
+        "claim_id": "claim_0d536a562827ba55",
+        "run_id": "battery_r8_verify_002",
+        "claim_type": "risk",
+        "text": "强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，完善售后体系，稳健拓展海外市场，有效防控 风险。 （二）原材料价格波动风险 风险分析：锂、钴作为动力电池的主要原材料，其价",
+        "subject_ids": [
+          "GOTION"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    },
+    {
+      "name": "claim_quote:claim_0d536a562827ba55",
+      "passed": true,
+      "actual": "ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6"
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_a63ab38ed7b4218b3d714cc140f4af56",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-22T23:59:59.999999+08:00",
+        "chunk_id": "chunk_a63ab38ed7b4218b3d714cc140f4af56",
+        "document_id": "EVE_2025_half_year",
+        "document_version": "disclosure_1224535979",
+        "evidence_id": "ev_chunk_a63ab38ed7b4218b3d714cc140f4af56",
+        "locator": {
+          "chunk_id": "chunk_a63ab38ed7b4218b3d714cc140f4af56",
+          "paragraph_ids": [
+            "para_a57f2a0ff14c042ebd872a49",
+            "para_bf55468ab51231885a8981a8",
+            "para_f2e8b7534e65685c5157bb4d",
+            "para_ebcfa91929948a194f24a49b",
+            "para_fd5f43b794d3aaa98225fb42",
+            "para_f87d3be0b9c05d7b5b37cbd9",
+            "para_e7e7d3c5788a476b20b54f9f",
+            "para_15d8c22fe1cf66c3429f15a6",
+            "para_0c23a6e88d9b3d3e9051c7f6",
+            "para_ff707bdc4124e377487e46d0",
+            "para_e57db7db15bc588f028135cd",
+            "para_c739e47f037c8bb1a757802c",
+            "para_baaa8a873012762f9d8ad775",
+            "para_cc8eff6f57d46ba688b40955",
+            "para_c4a5bb7db4fcf4013f7df97e",
+            "para_26a313e0476c39fec62ce35c",
+            "para_02ebac089595c5f27b3da3aa",
+            "para_005ebe585b308a8cb0654850",
+            "para_0310e29a6b84148ea164387d",
+            "para_534e9b1672147e1f7acfabbc"
+          ],
+          "physical_page_end": 28,
+          "physical_page_start": 28,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.46",
+        "published_at": "2025-08-22",
+        "quote": "主要控股参股公司情况说明 亿纬动力、亿纬亚洲的上述财务数据是来源于其合并报表，已合并其子公司的财务数据。 九、公司控制的结构化主体情况 □适用不适用 十、公司面临的风险和应对措施 1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等",
+        "relevance": 0.6441,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224535979.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_70c1368857abcac5f88d476004003f32",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-30T23:59:59.999999+08:00",
+        "chunk_id": "chunk_70c1368857abcac5f88d476004003f32",
+        "document_id": "GOTION_2025_half_year",
+        "document_version": "disclosure_1224628140",
+        "evidence_id": "ev_chunk_70c1368857abcac5f88d476004003f32",
+        "locator": {
+          "chunk_id": "chunk_70c1368857abcac5f88d476004003f32",
+          "paragraph_ids": [
+            "para_c26d6512095687f026dd66cc",
+            "para_76869eed95cf5bb58f611196",
+            "para_764c6fa7e133eee9ae086ffe",
+            "para_224b5438afab220df6845932",
+            "para_436aaeff00fbcfc32fdf9b2d",
+            "para_3fd884715f9dd9aebb193017",
+            "para_3799ff95b73b26a7f25b5971",
+            "para_38270b70d72a9e7dfd6a09f5",
+            "para_fee56326d9f1ede5f5134bcd",
+            "para_bbf737bd9eea0368117ca349",
+            "para_720e8c1ab5f376d4190bc56e",
+            "para_eb9d6bb7a30abaec6414f402"
+          ],
+          "physical_page_end": 21,
+          "physical_page_start": 21,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 67%；语义相似度 0.49",
+        "published_at": "2025-08-30",
+        "quote": "风险：1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易管理制度》，并对相应业务的操作原则、审批权限、业务流程、信息 隔离、风险管理等方面进行明确规定，在整个套期保值操作过程中所有交易都将严格按照上述制度执行。",
+        "relevance": 0.6291,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628140.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_59f1934373cb46b3585ff53b5361054f",
+      "passed": false,
+      "actual": {
+        "available_at": "2024-08-29T23:59:59.999999+08:00",
+        "chunk_id": "chunk_59f1934373cb46b3585ff53b5361054f",
+        "document_id": "BYD_2024_half_year",
+        "document_version": "disclosure_1221030552",
+        "evidence_id": "ev_chunk_59f1934373cb46b3585ff53b5361054f",
+        "locator": {
+          "chunk_id": "chunk_59f1934373cb46b3585ff53b5361054f",
+          "paragraph_ids": [
+            "para_45d663e0f6e8ef582f6b0404",
+            "para_7ad5f69987654b3ad11608a9",
+            "para_c7f25877f70ca2e837b03cd0",
+            "para_917a832cfb21d2167b2285ad",
+            "para_32b4e898889ab1f8efd5fbec",
+            "para_1b346250294e25337a376a6e",
+            "para_94c9dbbb5e5cbfea6df9ebfa",
+            "para_6c886d787e9d6f7a4a0327be",
+            "para_2feeca88f1bc977cbc527a50",
+            "para_55090f61b1ad48405280b1c2",
+            "para_bba18beb31a9f3b9a4bce5c7",
+            "para_fa1f483572c3bc4633cd0659",
+            "para_deb735d924bbecc2bd9c69b3",
+            "para_335d0396b57866b7123eb90f",
+            "para_da6d3f3e5f10334c83d73e8a",
+            "para_fb7436fac22fadac0be214a9",
+            "para_d20efef255f3969dff6baa06",
+            "para_38c83386d3fdb09d77b57347",
+            "para_a8474475912ebec073890b9d",
+            "para_a7ad81ca23af1af212629da1"
+          ],
+          "physical_page_end": 24,
+          "physical_page_start": 23,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.42",
+        "published_at": "2024-08-29",
+        "quote": "报告期内取得和处置子公司的情况 适用 □不适用 报告期内取得和处置子公司情况，详见“第十节财务报告-九.合并范围的变更” 相关内容。 主要控股参股公司情况说明 报告期内主要参股公司的情况，详见“第十节财务报告-十、在其他主体中的权益”相关内容。 23 比亚迪股份有限公司2024 年半年度报告全文 九、公司控制的结构化主体情况 □适用 不适用 十、公司面临的风险和应对措施 （一）宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在",
+        "relevance": 0.61,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221030552.PDF",
+        "title": "2024年半年度报告"
+      }
+    },
+    {
+      "name": "displayed_evidence:ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+      "passed": false,
+      "actual": {
+        "available_at": "2025-08-30T23:59:59.999999+08:00",
+        "chunk_id": "chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+        "document_id": "GOTION_2025_half_year",
+        "document_version": "disclosure_1224628140",
+        "evidence_id": "ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+        "locator": {
+          "chunk_id": "chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+          "paragraph_ids": [
+            "para_2b6f19b987bdd3ed37b397b4",
+            "para_926fdaed8565d32c62f24702",
+            "para_f347a9118142710c51ff9c5f",
+            "para_af0c2f5e9402660dc46fa710",
+            "para_cac21cd4971c0582dd4fc239",
+            "para_f068531d7337277a7b67fc22",
+            "para_282ee7c1df3b73fff0510242",
+            "para_a17c96c4996bc0f302b3a46c",
+            "para_ea168243fff43b098ea36c12",
+            "para_38a9d388303c7d860f8e7c59",
+            "para_beed5319213dab17c20c8eb3",
+            "para_62d8ece276073bf9fa041215",
+            "para_57a05216faa1ef15bc5713d8",
+            "para_c53f43e40d2b61e4abcd2098",
+            "para_2061ea060f33bb92715189dd",
+            "para_13fbfff4c9cb9c04241784ac",
+            "para_b681874f81daec7e6d735f57",
+            "para_51e7fcb9559cd71d54ec265a",
+            "para_5d404d61ab63fbb0d7b47575",
+            "para_2050cc3d081f0d96ebb1292e"
+          ],
+          "physical_page_end": 28,
+          "physical_page_start": 27,
+          "type": "pdf"
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.42",
+        "published_at": "2025-08-30",
+        "quote": "主要控股参股公司情况说明 九、公司控制的结构化主体情况 □适用不适用 十、公司面临的风险和应对措施 （一）市场波动风险 风险分析：全球政治经济环境仍存在不确定性，且海外市场发展节奏阶段性放缓，伴随着国内外企 业产能逐步释放，国际市场竞争将会加剧。 应对策略：一是加强跟踪研究分析，强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，",
+        "relevance": 0.6085,
+        "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628140.PDF",
+        "title": "2025年半年度报告"
+      }
+    },
+    {
+      "name": "claim_statistics",
+      "passed": true,
+      "actual": {
+        "all_claims": {
+          "check_coverage": 1.0,
+          "checked_pass_rate": 1.0,
+          "claims": 20,
+          "evidence_link_coverage": 1.0,
+          "failed": 0,
+          "insufficient": 0,
+          "not_checked": 0,
+          "requires_review": 0
+        },
+        "key_number_claims": {
+          "check_coverage": null,
+          "checked_pass_rate": null,
+          "claims": 0,
+          "evidence_link_coverage": null,
+          "failed": 0,
+          "insufficient": 0,
+          "not_checked": 0,
+          "requires_review": 0
+        },
+        "sections": {
+          "company_comparison": "insufficient",
+          "competition": "insufficient",
+          "events_policy": "candidate_events",
+          "industry_chain": "insufficient",
+          "overview": "evidence_quotes",
+          "pending": "list",
+          "risks": "evidence_quotes"
+        }
+      }
+    },
+    {
+      "name": "cutoff:chunk_0e9bfd2a46d1181595c0be5e27d289a7",
+      "passed": true,
+      "actual": "2025-03-25T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_0e9bfd2a46d1181595c0be5e27d289a7",
+      "passed": true,
+      "actual": {
+        "document_id": "BYD_2024_annual",
+        "physical_pages": [
+          269
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_1a1c26f83c55da25b699f72c50d7ab6e",
+      "passed": true,
+      "actual": "2025-07-31T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_1a1c26f83c55da25b699f72c50d7ab6e",
+      "passed": true,
+      "actual": {
+        "document_id": "CATL_2025_half_year",
+        "physical_pages": [
+          82,
+          83
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_3ba595a2303615f38704f0d03920a881",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_3ba595a2303615f38704f0d03920a881",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          47
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_3f30d2ad321eec16f63eb5bafb639105",
+      "passed": true,
+      "actual": "2025-08-27T22:00:00+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_3f30d2ad321eec16f63eb5bafb639105",
+      "passed": true,
+      "actual": {
+        "document_id": "CALB_2025_half_year",
+        "physical_pages": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_49571b28dd3ea357cf19a19caf2f3ed8",
+      "passed": true,
+      "actual": "2025-07-31T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_49571b28dd3ea357cf19a19caf2f3ed8",
+      "passed": true,
+      "actual": {
+        "document_id": "CATL_2025_half_year",
+        "physical_pages": [
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_4e0d3d37cad35ce27e0e22a8e9b39249",
+      "passed": true,
+      "actual": "2025-04-25T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_4e0d3d37cad35ce27e0e22a8e9b39249",
+      "passed": true,
+      "actual": {
+        "document_id": "GOTION_2024_annual",
+        "physical_pages": [
+          109,
+          110
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_50342b97299ff2c8b58d456d8720be25",
+      "passed": true,
+      "actual": "2025-08-30T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_50342b97299ff2c8b58d456d8720be25",
+      "passed": true,
+      "actual": {
+        "document_id": "GOTION_2025_half_year",
+        "physical_pages": [
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_5655cd21ea6c3d01dc6093c9d01f6fcd",
+      "passed": true,
+      "actual": "2025-08-30T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_5655cd21ea6c3d01dc6093c9d01f6fcd",
+      "passed": true,
+      "actual": {
+        "document_id": "BYD_2025_half_year",
+        "physical_pages": [
+          57
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_59f1934373cb46b3585ff53b5361054f",
+      "passed": true,
+      "actual": "2024-08-29T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_59f1934373cb46b3585ff53b5361054f",
+      "passed": true,
+      "actual": {
+        "document_id": "BYD_2024_half_year",
+        "physical_pages": [
+          23,
+          24
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+      "passed": true,
+      "actual": "2023-08-25T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_6526ec8eebcd242e1b8f8cf9bded3ee9",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2023_half_year",
+        "physical_pages": [
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_6ad227e228072d803c0608ae5aae56c8",
+      "passed": true,
+      "actual": "2025-07-31T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_6ad227e228072d803c0608ae5aae56c8",
+      "passed": true,
+      "actual": {
+        "document_id": "CATL_2025_half_year",
+        "physical_pages": [
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_70c1368857abcac5f88d476004003f32",
+      "passed": true,
+      "actual": "2025-08-30T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_70c1368857abcac5f88d476004003f32",
+      "passed": true,
+      "actual": {
+        "document_id": "GOTION_2025_half_year",
+        "physical_pages": [
+          21
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_89b556fbb6a2c8710a978ab141a09129",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_89b556fbb6a2c8710a978ab141a09129",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          13,
+          14
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_a63ab38ed7b4218b3d714cc140f4af56",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_a63ab38ed7b4218b3d714cc140f4af56",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_bd9f3e6bb895371d821c57cd363347a2",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_bd9f3e6bb895371d821c57cd363347a2",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_c8d2fde082fc010fee741d0f8401e28b",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_c8d2fde082fc010fee741d0f8401e28b",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          15
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_d86cedc50f32b8497289e900270e11e6",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_d86cedc50f32b8497289e900270e11e6",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          18
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_f03f027b7d1f6f9d95775c7178fd1691",
+      "passed": true,
+      "actual": "2025-08-22T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_f03f027b7d1f6f9d95775c7178fd1691",
+      "passed": true,
+      "actual": {
+        "document_id": "EVE_2025_half_year",
+        "physical_pages": [
+          166
+        ]
+      }
+    },
+    {
+      "name": "cutoff:chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+      "passed": true,
+      "actual": "2025-08-30T23:59:59.999999+08:00"
+    },
+    {
+      "name": "original_pdf_locator:chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+      "passed": true,
+      "actual": {
+        "document_id": "GOTION_2025_half_year",
+        "physical_pages": [
+          27,
+          28
+        ]
+      }
+    },
+    {
+      "name": "exported_risk_matches_checked_claim:ev_chunk_a63ab38ed7b4218b3d714cc140f4af56",
+      "passed": false,
+      "actual": {
+        "quote": "主要控股参股公司情况说明 亿纬动力、亿纬亚洲的上述财务数据是来源于其合并报表，已合并其子公司的财务数据。 九、公司控制的结构化主体情况 □适用不适用 十、公司面临的风险和应对措施 1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等",
+        "checked_claim": "1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等业务品种，锁定汇兑成本"
+      }
+    },
+    {
+      "name": "exported_risk_matches_checked_claim:ev_chunk_70c1368857abcac5f88d476004003f32",
+      "passed": false,
+      "actual": {
+        "quote": "风险：1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易管理制度》，并对相应业务的操作原则、审批权限、业务流程、信息 隔离、风险管理等方面进行明确规定，在整个套期保值操作过程中所有交易都将严格按照上述制度执行。",
+        "checked_claim": "1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易"
+      }
+    },
+    {
+      "name": "exported_risk_matches_checked_claim:ev_chunk_59f1934373cb46b3585ff53b5361054f",
+      "passed": false,
+      "actual": {
+        "quote": "报告期内取得和处置子公司的情况 适用 □不适用 报告期内取得和处置子公司情况，详见“第十节财务报告-九.合并范围的变更” 相关内容。 主要控股参股公司情况说明 报告期内主要参股公司的情况，详见“第十节财务报告-十、在其他主体中的权益”相关内容。 23 比亚迪股份有限公司2024 年半年度报告全文 九、公司控制的结构化主体情况 □适用 不适用 十、公司面临的风险和应对措施 （一）宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在",
+        "checked_claim": "宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在不确定性，如果宏观经济衰 退或增速减缓，影响到居民可支配收入水平，行业可能会受到一定程度的冲击，进而影响集团主要业务的发展，集团 经营将面临宏观经济波动带来的风险。 （二）行业发展风险 目前新能源汽车已成为全球汽车产业发展的"
+      }
+    },
+    {
+      "name": "exported_risk_matches_checked_claim:ev_chunk_fbee787a6fed6a2ab20f9dbb0607ddf6",
+      "passed": false,
+      "actual": {
+        "quote": "主要控股参股公司情况说明 九、公司控制的结构化主体情况 □适用不适用 十、公司面临的风险和应对措施 （一）市场波动风险 风险分析：全球政治经济环境仍存在不确定性，且海外市场发展节奏阶段性放缓，伴随着国内外企 业产能逐步释放，国际市场竞争将会加剧。 应对策略：一是加强跟踪研究分析，强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，",
+        "checked_claim": "强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，完善售后体系，稳健拓展海外市场，有效防控 风险。 （二）原材料价格波动风险 风险分析：锂、钴作为动力电池的主要原材料，其价"
+      }
+    },
+    {
+      "name": "concrete_risk_excerpt",
+      "passed": true,
+      "actual": "1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等业务品种，锁定汇兑成本"
+    },
+    {
+      "name": "concrete_risk_excerpt",
+      "passed": true,
+      "actual": "1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易"
+    },
+    {
+      "name": "concrete_risk_excerpt",
+      "passed": true,
+      "actual": "宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在不确定性，如果宏观经济衰 退或增速减缓，影响到居民可支配收入水平，行业可能会受到一定程度的冲击，进而影响集团主要业务的发展，集团 经营将面临宏观经济波动带来的风险。 （二）行业发展风险 目前新能源汽车已成为全球汽车产业发展的"
+    },
+    {
+      "name": "concrete_risk_excerpt",
+      "passed": true,
+      "actual": "强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，完善售后体系，稳健拓展海外市场，有效防控 风险。 （二）原材料价格波动风险 风险分析：锂、钴作为动力电池的主要原材料，其价"
+    },
+    {
+      "name": "distinct_risks",
+      "passed": true,
+      "actual": [
+        "1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等业务品种，锁定汇兑成本",
+        "1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易",
+        "宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在不确定性，如果宏观经济衰 退或增速减缓，影响到居民可支配收入水平，行业可能会受到一定程度的冲击，进而影响集团主要业务的发展，集团 经营将面临宏观经济波动带来的风险。 （二）行业发展风险 目前新能源汽车已成为全球汽车产业发展的",
+        "强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，完善售后体系，稳健拓展海外市场，有效防控 风险。 （二）原材料价格波动风险 风险分析：锂、钴作为动力电池的主要原材料，其价"
+      ]
+    },
+    {
+      "name": "run_manifest_unchanged_by_audit",
+      "passed": true,
+      "actual": "1a775c679aa1c713b9f28252cff0235aff67951e2bc5091701fc66901f91329f"
+    }
+  ],
+  "details": {
+    "run_id": "battery_r8_verify_002",
+    "report_id": "report_27dd453db89e64f82a20",
+    "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+    "profile": "verification",
+    "sources": 25,
+    "chunks": 16078,
+    "metrics": 0,
+    "claims": 20,
+    "claim_types": {
+      "text_fact": 16,
+      "risk": 4
+    },
+    "displayed_text_evidence": 8,
+    "all_cited_unique_chunks": 19,
+    "cited_pdf_pages": 28,
+    "risks": [
+      "1、汇率波动风险 公司产品出口销售以及部分材料、设备进口采购，如果人民币汇率发生波动，将对公司经营造成一定影响。 应对措施：针对此风险，公司制定了《外汇套期保值业务管理制度》，通过开展外汇套期保值业务包括但不限于远期 结售汇、外汇套期、货币套期、外汇互换、外汇期货、外汇期权业务及其他外汇衍生产品等业务品种，锁定汇兑成本",
+      "1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现违约，不 能按照约定支付公司套期保值盈利而无法对冲公司实际的损失。 二、公司进行套期保值的准备工作及风险控制措施 公司已制定《证券投资及衍生品交易",
+      "宏观经济波动风险 本集团主营业务受国内外经济环境变化的影响较为直接，国内外宏观经济及融资环境存在不确定性，如果宏观经济衰 退或增速减缓，影响到居民可支配收入水平，行业可能会受到一定程度的冲击，进而影响集团主要业务的发展，集团 经营将面临宏观经济波动带来的风险。 （二）行业发展风险 目前新能源汽车已成为全球汽车产业发展的",
+      "强化海外市场风险管理，针对不同区域采取不同的开拓策略； 二是积极探索新的应用场景，围绕客户需求，加速新兴技术应用，强化宣传与推广，不断提升公司的品 牌影响力；三是精准规划发展节奏，创新商业合作模式，完善售后体系，稳健拓展海外市场，有效防控 风险。 （二）原材料价格波动风险 风险分析：锂、钴作为动力电池的主要原材料，其价"
+    ],
+    "exports": [
+      {
+        "name": "report_27dd453db89e64f82a20.html",
+        "sha256": "8dc7ebfef38239da0844aae27dbf40fa672958d21e13be933b87c5b1c532837f",
+        "bytes": 53304
+      },
+      {
+        "name": "report_27dd453db89e64f82a20.md",
+        "sha256": "08608459da452c5606bd1f1d8758a72664f4c822d17254f123fbbb667997ec79",
+        "bytes": 25995
+      },
+      {
+        "name": "report_27dd453db89e64f82a20_card.md",
+        "sha256": "474240fdf8e3ef008605a29dda0ee1723e935e1bb838f7b6a5f590f04b57bbb6",
+        "bytes": 2442
+      }
+    ],
+    "statistics": {
+      "all_claims": {
+        "check_coverage": 1.0,
+        "checked_pass_rate": 1.0,
+        "claims": 20,
+        "evidence_link_coverage": 1.0,
+        "failed": 0,
+        "insufficient": 0,
+        "not_checked": 0,
+        "requires_review": 0
+      },
+      "key_number_claims": {
+        "check_coverage": null,
+        "checked_pass_rate": null,
+        "claims": 0,
+        "evidence_link_coverage": null,
+        "failed": 0,
+        "insufficient": 0,
+        "not_checked": 0,
+        "requires_review": 0
+      },
+      "sections": {
+        "company_comparison": "insufficient",
+        "competition": "insufficient",
+        "events_policy": "candidate_events",
+        "industry_chain": "insufficient",
+        "overview": "evidence_quotes",
+        "pending": "list",
+        "risks": "evidence_quotes"
+      }
+    },
+    "code_version": "sha256:73b7351379026ac7fc668c244760edc0025a058ad3ffb79515b3a2c17de012fc"
+  },
+  "passed": false
+}

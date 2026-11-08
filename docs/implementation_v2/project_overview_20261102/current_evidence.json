@@ -1,0 +1,319 @@
+{
+  "checked_at": "2026-11-02T11:52:41.769526+08:00",
+  "scope": "read_only_code_and_snapshot_integrity_not_new_regression_or_human_acceptance",
+  "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "code_matches_latest_verified": true,
+  "snapshot_digest": "75e8b38ab43fb2564e442108b714aa550a82220d7fc8927b24164fb5d2642da4",
+  "run_context": {
+    "run_id": "battery_offline_verify_001",
+    "schema_version": "2.0.0",
+    "industry_id": "battery",
+    "company_ids": [
+      "CATL",
+      "BYD",
+      "CALB",
+      "EVE",
+      "GOTION"
+    ],
+    "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+    "timezone": "Asia/Shanghai",
+    "report_periods": [
+      "2023",
+      "2024",
+      "2025H1"
+    ],
+    "comparison_scope": "consolidated_group",
+    "build_mode": "offline",
+    "document_manifest_hash": "9bb54e312ee4ec75fb9e26bc2b33272e1d1d26fe32d8c30bea58e4d9187fbce6",
+    "financial_data_hash": "40219a260219020582e916157173a53ee7879ed72b780c70a07a3f2a40dd5e81",
+    "dictionary_hash": "7275511188e6d87be6e690266312bee604475d3776868ae34ee3b5899bcae6b3",
+    "reviewed_relations_hash": "ed7e6741c077c0e84c5f70ce122293d54d67fe0180ed855cdb2435e639d4a5d2",
+    "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+    "parser_version": "real-local-v2.2-html-scope",
+    "chunker_version": "source-locator-v2.1",
+    "embedding_model_id": "BAAI/bge-small-zh-v1.5",
+    "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "embedding_files_hash": "cb886ab10fe3e65e53a33195f0905b08aa49eb1779fb8bc30c9d26557b6e3983",
+    "retrieval_config": {
+      "bm25": 0.35,
+      "embedding": {
+        "batch_size": 64,
+        "max_seq_length": 512,
+        "query_instruction": "为这个句子生成表示以用于检索相关文章："
+      },
+      "entity_match": 0.15,
+      "semantic": 0.35,
+      "source_quality": 0.1,
+      "time_relevance": 0.05
+    },
+    "prompt_version": "qa-evidence-bound-v1",
+    "report_template_version": "battery-report-template-v2-policy",
+    "configured_model": null,
+    "created_at": "2026-10-29T19:22:14.956233+08:00",
+    "run_status": "completed",
+    "acceptance_profile": "verification",
+    "acceptance_config_hash": "42a623f17a6267aa9fb705a3860912df8b422b65722ef20278f0b068a1df7725",
+    "supplemental_inputs_hash": "ad279746de0b8131bc055baa7f9e4033f55b19c60958441c000d294d98a78f3f"
+  },
+  "artifact_count": 66,
+  "stages": [
+    {
+      "stage": "ingest",
+      "status": "succeeded"
+    },
+    {
+      "stage": "parse",
+      "status": "succeeded"
+    },
+    {
+      "stage": "extract",
+      "status": "succeeded"
+    },
+    {
+      "stage": "review",
+      "status": "succeeded"
+    },
+    {
+      "stage": "graph",
+      "status": "succeeded"
+    },
+    {
+      "stage": "finance",
+      "status": "succeeded"
+    },
+    {
+      "stage": "index",
+      "status": "succeeded"
+    },
+    {
+      "stage": "qa",
+      "status": "succeeded"
+    },
+    {
+      "stage": "report",
+      "status": "succeeded"
+    },
+    {
+      "stage": "validate",
+      "status": "succeeded"
+    }
+  ],
+  "acceptance_passed": true,
+  "counts": {
+    "sources": 33,
+    "source_types": {
+      "annual_report": 10,
+      "interim_disclosure": 15,
+      "policy": 8
+    },
+    "chunks": 16127,
+    "sentences": 46330,
+    "graph_nodes": 67,
+    "graph_edges": 110,
+    "relation_statuses": {
+      "candidate": 110
+    },
+    "relation_types": {
+      "COOPERATES_WITH": 19,
+      "HAS_RISK": 15,
+      "INVESTS_IN": 1,
+      "LOCATED_IN": 14,
+      "PRODUCES": 32,
+      "SERVES": 23,
+      "COMPETES_WITH": 6
+    },
+    "inferred_relations": 6,
+    "events": 65,
+    "metric_facts": 0,
+    "mapping_occurrences": 12732
+  },
+  "report": {
+    "report_id": "report_d84dc8353d1ef2e7af55",
+    "state": "draft",
+    "acceptance_profile": "verification"
+  },
+  "extraction_status": "not_evaluated_no_human_labels",
+  "extraction_summary_keys": [
+    "candidate_evidence_coverage",
+    "core_relation_evidence_coverage",
+    "corpus_sha256",
+    "labeled_sentences",
+    "metrics",
+    "quality_completeness",
+    "records",
+    "run_id",
+    "sample_count",
+    "sampling",
+    "status",
+    "strata"
+  ],
+  "historical_profile_audits": {
+    "minimal": {
+      "passed": false,
+      "gaps": [
+        "frozen_profile_binding",
+        "minimum_common_metrics",
+        "minimum_reviewed_relations",
+        "key_financial_check_coverage",
+        "key_financial_check_pass_rate",
+        "report_approved",
+        "human_browser_review",
+        "human_review_no_unresolved_critical_errors"
+      ]
+    },
+    "full": {
+      "passed": false,
+      "gaps": [
+        "frozen_profile_binding",
+        "minimum_sources",
+        "minimum_common_metrics",
+        "minimum_reviewed_relations",
+        "key_financial_check_coverage",
+        "key_financial_check_pass_rate",
+        "report_approved",
+        "minimum_evaluation_queries",
+        "recall_at_5",
+        "mrr_at_5",
+        "human_browser_review",
+        "human_review_no_unresolved_critical_errors",
+        "minimum_independent_report_reviewers",
+        "extraction_human_evaluated",
+        "extraction_quality_measured"
+      ]
+    }
+  },
+  "historical_batch_result": {
+    "passed": true,
+    "main_run": "battery_offline_verify_001",
+    "clean_run": "offline_clean_verify_001",
+    "profile": "verification",
+    "cutoff_confirmed": false,
+    "online_executed": false,
+    "overall_final_acceptance_completed": false,
+    "source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+    "finished_at": "2026-10-29T20:32:02.988785+08:00"
+  },
+  "historical_handoff_verification": {
+    "passed": true,
+    "checks": [
+      {
+        "check": "relation_ids_complete",
+        "passed": true
+      },
+      {
+        "check": "relations_canonical_and_undecided",
+        "passed": true
+      },
+      {
+        "check": "source_bindings_and_dates",
+        "passed": true
+      },
+      {
+        "check": "mapping_sample_only_known_unresolved",
+        "passed": true
+      },
+      {
+        "check": "event_queue_known_and_undecided",
+        "passed": true
+      },
+      {
+        "check": "seventy_unique_requested_slots",
+        "passed": true
+      },
+      {
+        "check": "requests_within_cutoff_not_asserted_values",
+        "passed": true
+      },
+      {
+        "check": "copied_financial_input_still_empty",
+        "passed": true
+      },
+      {
+        "check": "copied_review_inputs_still_empty",
+        "passed": true
+      },
+      {
+        "check": "original_build_inputs_unchanged",
+        "passed": true
+      },
+      {
+        "check": "still_verification_unconfirmed",
+        "passed": true
+      },
+      {
+        "check": "new_workspace_readonly_cli",
+        "passed": true
+      },
+      {
+        "check": "snapshot_preserved",
+        "passed": true
+      },
+      {
+        "check": "source_preserved",
+        "passed": true
+      },
+      {
+        "check": "lock_and_thresholds_unchanged",
+        "passed": true
+      },
+      {
+        "check": "document_links_valid",
+        "passed": true
+      }
+    ],
+    "missing_links": [],
+    "readonly_cli": {
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/review_industry_relations.py",
+        "list",
+        "--config",
+        "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\human_handoff_20261030\\review_workspace_config.json",
+        "--run-id",
+        "battery_offline_verify_001",
+        "--status",
+        "candidate"
+      ],
+      "exit_code": 0,
+      "seconds": 29.531,
+      "listed_relations": 110
+    },
+    "actual_human_decisions_created": 0,
+    "actual_gold_created": 0,
+    "new_metric_facts": 0,
+    "production_source_modified": false,
+    "full_regression_rerun": false,
+    "network_executed": false
+  },
+  "documents_referenced": [
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_详细方案.md",
+      "sha256": "4daaa166ad83587e32c3fa13c286017e7cd2e1fae765954d1f6d1a743af727cc"
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_开发实施方案.md",
+      "sha256": "e5a1f783f3ad18eabf29af849f7049bab8ba507c70b29d0ba02f2260d1cb6ce1"
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_完善修复与验收完整方案_V2.md",
+      "sha256": "d2b3c71972ce86eb583bc6d240818f280b08541c32cf585a7a256cd31352700d"
+    },
+    {
+      "path": "docs/方向一_R1-R10未完成事项与后续执行方案_20261028.md",
+      "sha256": "bb98f893eaa2340ae7e4a79ebce74d85c32ea563b85e7bc8411e4ca0eca3779f"
+    },
+    {
+      "path": "docs/方向一_无需人工剩余开发核对_20261029.md",
+      "sha256": "85ba7ecc1b2b82fdef63ca941fb87faccf2e298584c1956826b2ff6c371985f4"
+    },
+    {
+      "path": "docs/implementation_v2/README.md",
+      "sha256": "56fdddb48a296280c09fa6151bfdfa614d979e8565c20700274f7aa6309f1181"
+    }
+  ],
+  "network_executed": false,
+  "regression_rerun": false,
+  "production_modified": false
+}

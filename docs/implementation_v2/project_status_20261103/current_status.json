@@ -1,0 +1,90 @@
+{
+  "checked_at": "2026-11-03T20:25:29.818387+08:00",
+  "scope": "read_only_source_identity_and_selected_artifact_hashes_not_full_regression",
+  "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "source_matches_run": true,
+  "run_id": "battery_offline_verify_001",
+  "profile": "verification",
+  "run_status": "completed",
+  "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+  "cutoff_confirmation": "not_confirmed_per_user_decision",
+  "sources": 33,
+  "source_types": {
+    "annual_report": 10,
+    "interim_disclosure": 15,
+    "policy": 8
+  },
+  "chunks": 16127,
+  "nodes": 67,
+  "edges": 110,
+  "relations": 110,
+  "human_approved_relations": 0,
+  "events": 65,
+  "metric_facts": 0,
+  "verified_metric_facts": 0,
+  "report_id": "report_d84dc8353d1ef2e7af55",
+  "report_state": "draft",
+  "acceptance_passed_for_frozen_profile": true,
+  "stages": [
+    {
+      "stage": "ingest",
+      "status": "succeeded"
+    },
+    {
+      "stage": "parse",
+      "status": "succeeded"
+    },
+    {
+      "stage": "extract",
+      "status": "succeeded"
+    },
+    {
+      "stage": "review",
+      "status": "succeeded"
+    },
+    {
+      "stage": "graph",
+      "status": "succeeded"
+    },
+    {
+      "stage": "finance",
+      "status": "succeeded"
+    },
+    {
+      "stage": "index",
+      "status": "succeeded"
+    },
+    {
+      "stage": "qa",
+      "status": "succeeded"
+    },
+    {
+      "stage": "report",
+      "status": "succeeded"
+    },
+    {
+      "stage": "validate",
+      "status": "succeeded"
+    }
+  ],
+  "artifact_count": 66,
+  "checked_artifacts": [
+    "processed/sources.json",
+    "processed/chunks.json",
+    "processed/relations.json",
+    "processed/events.json",
+    "processed/metrics.json",
+    "graphs/graph.json",
+    "reports/report.json",
+    "evaluation/acceptance.json",
+    "logs/build_010.json"
+  ],
+  "new_reranker_provider_exists": false,
+  "new_evidence_bundle_module_exists": false,
+  "new_enhanced_report_module_exists": false,
+  "regression_rerun": false,
+  "cloud_called": false,
+  "models_downloaded": false,
+  "human_reviews_created": false,
+  "business_code_changed": false
+}

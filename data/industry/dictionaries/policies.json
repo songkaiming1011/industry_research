@@ -1,0 +1,43 @@
+{
+  "nev_plan": {
+    "id": "nev_plan",
+    "name": "新能源汽车产业发展规划",
+    "aliases": [
+      "新能源汽车规划",
+      "NEV规划"
+    ],
+    "type": "policy",
+    "issue_date": "2020-11-02"
+  },
+  "battery_recycling": {
+    "id": "battery_recycling",
+    "name": "动力电池回收利用管理办法",
+    "aliases": [
+      "电池回收管理",
+      "回收利用办法"
+    ],
+    "type": "policy",
+    "issue_date": "2022-08-01"
+  },
+  "carbon_peak": {
+    "id": "carbon_peak",
+    "name": "工业领域碳达峰实施方案",
+    "aliases": [
+      "碳达峰方案",
+      "工业碳达峰"
+    ],
+    "type": "policy",
+    "issue_date": "2023-02-15"
+  },
+  "battery_safety": {
+    "id": "battery_safety",
+    "name": "GB 38031-2020 电动汽车用动力蓄电池安全要求",
+    "aliases": [
+      "GB38031",
+      "电池安全标准",
+      "安全要求"
+    ],
+    "type": "policy",
+    "issue_date": "2020-05-12"
+  }
+}

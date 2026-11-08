@@ -1,0 +1,677 @@
+[
+ {
+  "record": "article_scope01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_html_article_scope.py",
+   "tests/industry/test_r2_parsing.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 3.735
+ },
+ {
+  "record": "article_scope02.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_html_article_scope.py",
+   "tests/industry/test_r2_parsing.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 3.563
+ },
+ {
+  "record": "article_scope03.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_html_article_scope.py",
+   "tests/industry/test_r2_parsing.py",
+   "tests/industry/test_followup_metric_cells.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 4,
+  "elapsed_seconds": 1.297
+ },
+ {
+  "record": "article_scope04.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_html_article_scope.py",
+   "tests/industry/test_r2_parsing.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 5.531
+ },
+ {
+  "record": "closeout02_question_replay.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/replay_industry_questions.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--questions",
+   "config/industry/retrieval_acceptance_questions_v1.json",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\closeout02_question_replay_outputs"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 36.719
+ },
+ {
+  "record": "closeout02_recorder_probe.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/probe_command_recording.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.047
+ },
+ {
+  "record": "closeout03_clean_pipeline.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/industry_pipeline.py",
+   "build",
+   "--config",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\closeout03_clean_research.json",
+   "--run-id",
+   "core_clean_verify_002"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1458.125
+ },
+ {
+  "record": "closeout03_clean_setup.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\rebuild_clean_closeout02.py",
+   "--destination",
+   "closeout03_clean_data",
+   "--config-output",
+   "closeout03_clean_research.json",
+   "--input-evidence",
+   "closeout03_clean_inputs.json",
+   "--run-id",
+   "core_clean_verify_002",
+   "--build-label",
+   "closeout03_clean_pipeline"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1461.875
+ },
+ {
+  "record": "closeout03_compare.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\compare_rebuild.py",
+   "--main-run",
+   "battery_core_verify_002",
+   "--clean-root",
+   "closeout03_clean_data",
+   "--clean-run",
+   "core_clean_verify_002",
+   "--output",
+   "closeout03_comparison.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 54.703
+ },
+ {
+  "record": "closeout03_credential_check.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\check_credentials_retry02.py",
+   "--run-id",
+   "battery_core_verify_002",
+   "--output",
+   "closeout03_credential_scan.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 81.11
+ },
+ {
+  "record": "closeout03_native_probe.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\probe_no_console_recording.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.047
+ },
+ {
+  "record": "closeout03_performance.command.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/benchmark_industry.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--samples",
+   "20",
+   "--cold-samples",
+   "3",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\closeout03_performance_samples.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 133.672
+ },
+ {
+  "record": "core_integration01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_question_experiment.py",
+   "tests/industry/test_core_experiment_accept.py",
+   "tests/industry/test_core_structured_scope.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 21.312
+ },
+ {
+  "record": "core_regression01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry",
+   "-m",
+   "not online",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 298.969
+ },
+ {
+  "record": "durable_clean_pipeline.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/industry_pipeline.py",
+   "build",
+   "--config",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\durable_clean_research.json",
+   "--run-id",
+   "core_clean_verify_001"
+  ],
+  "exit_code": 1073807364,
+  "elapsed_seconds": 2475.046
+ },
+ {
+  "record": "durable_clean_setup.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\rebuild_clean.py",
+   "--destination",
+   "durable_clean_data",
+   "--config-output",
+   "durable_clean_research.json",
+   "--input-evidence",
+   "durable_clean_inputs.json",
+   "--run-id",
+   "core_clean_verify_001",
+   "--build-label",
+   "durable_clean_pipeline"
+  ],
+  "exit_code": 1073807364,
+  "elapsed_seconds": 2486.36
+ },
+ {
+  "record": "durable_report_build.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/industry_pipeline.py",
+   "stage",
+   "--stage",
+   "report",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_001"
+  ],
+  "exit_code": 1073807364,
+  "elapsed_seconds": 2486.313
+ },
+ {
+  "record": "final_isolated_regression.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/verify_industry_r0.py",
+   "--output",
+   "docs/implementation_v2/core_closure_20261028/exit_verification_final"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 391.906
+ },
+ {
+  "record": "final_replay_previous_corpus.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/replay_industry_questions.py",
+   "--config",
+   "config/industry/battery_r6_verification.json",
+   "--run-id",
+   "battery_followup_verify_006",
+   "--questions",
+   "config/industry/retrieval_acceptance_questions_v1.json",
+   "--output",
+   "docs/implementation_v2/core_closure_20261028/real_replay_final_previous_corpus"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 107.031
+ },
+ {
+  "record": "future_cutoff_rejection01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/replay_industry_questions.py",
+   "--config",
+   "config/industry/battery_r6_verification.json",
+   "--run-id",
+   "battery_followup_verify_006",
+   "--questions",
+   "docs/implementation_v2/core_closure_20261028/negative_future_cutoff_questions.json",
+   "--output",
+   "docs/implementation_v2/core_closure_20261028/rejected_future_cutoff_output"
+  ],
+  "exit_code": 2,
+  "elapsed_seconds": 69.86
+ },
+ {
+  "record": "model_origin_check.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/network/verify_model_origin.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.64
+ },
+ {
+  "record": "offline_policy_candidates.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/discover_policy_candidates.py"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 8.547
+ },
+ {
+  "record": "offline_policy_candidates02.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/discover_policy_candidates.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 11.265
+ },
+ {
+  "record": "qa_growth01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_qa_growth.py",
+   "tests/industry/test_r7_qa.py",
+   "tests/industry/test_r8_report.py",
+   "-m",
+   "not online",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 11.906
+ },
+ {
+  "record": "qa_growth02.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_qa_growth.py",
+   "tests/industry/test_r7_qa.py",
+   "tests/industry/test_r8_report.py",
+   "-m",
+   "not online",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 12.25
+ },
+ {
+  "record": "qa_growth03.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_qa_growth.py",
+   "tests/industry/test_r7_qa.py",
+   "tests/industry/test_r8_report.py",
+   "-m",
+   "not online",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 14.109
+ },
+ {
+  "record": "real_question_replay_before.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/replay_industry_questions.py",
+   "--run-id",
+   "battery_followup_verify_006",
+   "--questions",
+   "config/industry/retrieval_acceptance_questions_v1.json",
+   "--output",
+   "docs/implementation_v2/core_closure_20261028/real_replay_before"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 79.656
+ },
+ {
+  "record": "register_official_policies01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/network/register_policies.py"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 1.218
+ },
+ {
+  "record": "register_official_policies02.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/network/register_policies.py"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 2.484
+ },
+ {
+  "record": "register_official_policies03.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/network/register_policies.py"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 2.359
+ },
+ {
+  "record": "register_official_policies04.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "docs/implementation_v2/core_closure_20261028/network/register_policies.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1.953
+ },
+ {
+  "record": "retry02_accept.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/industry_pipeline.py",
+   "accept",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--validation-inputs",
+   "data/industry/evaluation/human_work_core002_20261028/validation_manifest.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 164.062
+ },
+ {
+  "record": "retry02_audit_full.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/validate_industry_run.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--profile",
+   "full",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_audit_full_gaps.json"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 36.485
+ },
+ {
+  "record": "retry02_audit_minimal.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/validate_industry_run.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--profile",
+   "minimal",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_audit_minimal_gaps.json"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 36.094
+ },
+ {
+  "record": "retry02_delivery_check.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\check_delivery.py",
+   "--run-id",
+   "battery_core_verify_002",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_delivery_checks.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 60.188
+ },
+ {
+  "record": "retry02_report_build.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/industry_pipeline.py",
+   "stage",
+   "--stage",
+   "report",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1674.532
+ },
+ {
+  "record": "retry02_ui.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\probe_dashboard.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--output",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_ui_outputs"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 85.172
+ },
+ {
+  "record": "retry02_worklist.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/prepare_industry_reviews.py",
+   "--config",
+   "config/industry/battery_core_verification.json",
+   "--run-id",
+   "battery_core_verify_002",
+   "--output",
+   "evaluation/human_work_core002_20261028"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 46.031
+ },
+ {
+  "record": "scoped_questions01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_question_experiment.py",
+   "tests/industry/test_followup_acceptance_inputs.py",
+   "tests/industry/test_r10_acceptance.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 2,
+  "elapsed_seconds": 3.89
+ },
+ {
+  "record": "scoped_questions02.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_question_experiment.py",
+   "tests/industry/test_followup_acceptance_inputs.py",
+   "tests/industry/test_r10_acceptance.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 107.172
+ },
+ {
+  "record": "structured_scope01.json",
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "-m",
+   "pytest",
+   "tests/industry/test_core_structured_scope.py",
+   "tests/industry/test_core_question_experiment.py",
+   "tests/industry/test_r6_retrieval.py",
+   "-q",
+   "-p",
+   "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 25.61
+ }
+]

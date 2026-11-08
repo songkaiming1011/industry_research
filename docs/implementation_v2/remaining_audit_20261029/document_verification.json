@@ -1,0 +1,9 @@
+{
+  "local_link_count": 14,
+  "missing_links": [],
+  "previous_delivery_documents_changed": [],
+  "production_source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+  "production_source_unchanged": true,
+  "new_audit_document_sha256": "9dff6a0d51639a1f33495b1f7cf0340651a3d45372f3b3c4a6bca41aabbd9fb3",
+  "scope": "document and source verification; no business code changes or full regression rerun"
+}

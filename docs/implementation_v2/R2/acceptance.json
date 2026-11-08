@@ -1,0 +1,40 @@
+{
+  "stage": "R2",
+  "scheme": "V2.0",
+  "status": "partial",
+  "exit_gate_passed": false,
+  "code_regression_passed": true,
+  "research_run_id": null,
+  "code_version": "sha256:44f34162dcd9ab9a44d35ebdf4a06b989c32c37e99aaa8c119ccc62990308083",
+  "offline_tests": {
+    "tests": 184,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "r2_specific_tests": 22,
+  "online": {
+    "executed": false,
+    "count": 3,
+    "test_ids": [
+      "tests/test_tushare.py::test_tushare_connection",
+      "tests/test_week7_day1-2.py::test_text_data_collection",
+      "tests/test_week7_day3-4.py::test_rag_system"
+    ]
+  },
+  "actual_verified_originals": 0,
+  "actual_verified_core_financial_values": 0,
+  "actual_human_reviews": 0,
+  "minimum_m1_sources": 20,
+  "minimum_m1_companies": 5,
+  "minimum_m1_common_metrics": 6,
+  "missing_inputs": [
+    "locally usable actual originals or accessible issuer/exchange disclosure URLs",
+    "verifiable publication dates and source locators",
+    "actual financial cell/unit/period/scope checks"
+  ],
+  "historical_audit_files_unchanged": 16,
+  "baseline_data_and_audit_files_unchanged": 48,
+  "next_action": "Continue R2 after actual sources are available; R3-R10 have not started",
+  "full_system_acceptance": "not_completed"
+}

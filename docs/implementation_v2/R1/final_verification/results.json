@@ -1,0 +1,152 @@
+{
+  "stage": "R0",
+  "baseline": false,
+  "network": "disabled",
+  "isolated_copy": true,
+  "checks": [
+    {
+      "check": "pip_check",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.688,
+      "log": "pip_check.log"
+    },
+    {
+      "check": "runtime_imports",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "import importlib, importlib.metadata, json, pathlib, sys; assert sys.prefix != sys.base_prefix, 'Use the isolated industry environment'; modules=['streamlit','plotly','networkx','pyarrow','pymupdf','bs4','lxml','markdown','sentence_transformers','faiss','openai','cvxpy','backtrader','tushare','akshare']; [importlib.import_module(name) for name in modules]; pathlib.Path('r0-environment.json').write_text(json.dumps({'python':sys.version,'prefix':sys.prefix,'base_prefix':sys.base_prefix,'modules_imported':modules,'packages':sorted([{'name':d.metadata['Name'],'version':d.version} for d in importlib.metadata.distributions()],key=lambda d:d['name'].lower())},indent=2),encoding='utf-8'); print('Isolated runtime imports passed')"
+      ],
+      "exit_code": 0,
+      "seconds": 13.234,
+      "log": "runtime_imports.log"
+    },
+    {
+      "check": "collection",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "--collect-only",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 4.938,
+      "log": "collection.log"
+    },
+    {
+      "check": "pit",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "tests/test_pit_data.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 2.468,
+      "log": "pit.log"
+    },
+    {
+      "check": "integration",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "tests/integration_test.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.063,
+      "log": "integration.log"
+    },
+    {
+      "check": "online_inventory",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "--collect-only",
+        "-m",
+        "online",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 4.641,
+      "log": "online_inventory.log"
+    },
+    {
+      "check": "offline_pytest",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "-m",
+        "not online",
+        "-q",
+        "--junitxml=r0-pytest.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 73.984,
+      "log": "offline_pytest.log"
+    },
+    {
+      "check": "legacy_smoke",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/test_system.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.812,
+      "log": "legacy_smoke.log"
+    },
+    {
+      "check": "homepage",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "from streamlit.testing.v1 import AppTest; a=AppTest.from_file('app.py', default_timeout=45).run(); assert not a.exception, [e.message for e in a.exception]; assert len(a.title)>0; print('Legacy homepage rendered:', a.title[0].value)"
+      ],
+      "exit_code": 0,
+      "seconds": 1.891,
+      "log": "homepage.log"
+    }
+  ],
+  "offline_test_summary": {
+    "tests": 162,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "online": {
+    "executed": false,
+    "count": 3,
+    "test_ids": [
+      "tests/test_tushare.py::test_tushare_connection",
+      "tests/test_week7_day1-2.py::test_text_data_collection",
+      "tests/test_week7_day3-4.py::test_rag_system"
+    ]
+  },
+  "passed": true
+}

@@ -1,0 +1,77 @@
+{
+ "run_id": "battery_followup_verify_006",
+ "question": {
+  "question_id": "acc_006",
+  "query": "宁德时代2024年研发投入与2023年相比如何变化？",
+  "intent": "comparison",
+  "company_ids": [
+   "CATL"
+  ],
+  "comparable_periods": [
+   "2023",
+   "2024"
+  ],
+  "label_status": "unlabeled",
+  "relevant_chunk_ids": []
+ },
+ "same_corpus": true,
+ "source_code_version": "sha256:63a5ba6a6bccdf7aa86d936faabd2d1702e4a35f658b9fbbc008f4b2883dd854",
+ "execution_code_version": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "before_missing_conditions": [
+  "比较至少需要两家公司"
+ ],
+ "after_missing_conditions": [],
+ "before_status": "missing_conditions",
+ "after_status": "insufficient",
+ "after_facts": [
+  {
+   "fact_id": "fact_rd_expense_2024",
+   "metric_code": "rd_expense",
+   "name": "研发费用",
+   "period": "2024",
+   "scope": "consolidated_group",
+   "transform": "level",
+   "rows": [
+    {
+     "company_id": "CATL",
+     "status": "insufficient",
+     "value": null,
+     "unit": null,
+     "currency": null,
+     "reason": "缺少 CATL rd_expense 2024 consolidated_group 的数值",
+     "formula_id": null,
+     "inputs_verified": false,
+     "expression": null,
+     "inputs": []
+    }
+   ],
+   "ranking": null,
+   "ranking_reason": "单公司展示，不作横向排名"
+  },
+  {
+   "fact_id": "fact_rd_expense_2023",
+   "metric_code": "rd_expense",
+   "name": "研发费用",
+   "period": "2023",
+   "scope": "consolidated_group",
+   "transform": "level",
+   "rows": [
+    {
+     "company_id": "CATL",
+     "status": "insufficient",
+     "value": null,
+     "unit": null,
+     "currency": null,
+     "reason": "缺少 CATL rd_expense 2023 consolidated_group 的数值",
+     "formula_id": null,
+     "inputs_verified": false,
+     "expression": null,
+     "inputs": []
+    }
+   ],
+   "ranking": null,
+   "ranking_reason": "单公司展示，不作横向排名"
+  }
+ ],
+ "human_judged": 0
+}

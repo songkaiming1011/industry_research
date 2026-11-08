@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-10-25T18:55:21.245897",
+  "total_tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "module": "Config System - LLM Config",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Factor Extraction - LLM Extractor",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Popularity Calculation - Popularity Factor",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "RAG System - Index Build",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Backtest System - Fix Functions",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Dashboard - Optimizer",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Backtest Engine - Integration Test",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Data Integrity - File Check",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Config Integrity - File Check",
+      "status": "PASS",
+      "error": null
+    },
+    {
+      "module": "Dashboard App - File Check",
+      "status": "PASS",
+      "error": null
+    }
+  ]
+}

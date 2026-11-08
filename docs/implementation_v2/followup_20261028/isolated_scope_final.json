@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/verify_industry_r0.py",
+    "--output",
+    "docs/implementation_v2/followup_20261028/exit_verification_final"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 234.782
+}

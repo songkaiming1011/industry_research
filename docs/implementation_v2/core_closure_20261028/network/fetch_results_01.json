@@ -1,0 +1,198 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "ndrc_storage_2021_page",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202107/t20210723_1291321_ext.html",
+      "result": {
+        "chunk_id": "57c766",
+        "wall_time_seconds": 0.9589159,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "200\r\nhttps://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202107/t20210723_1291321_ext.html\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "ndrc_storage_2021_pdf",
+      "url": "https://zfxxgk.ndrc.gov.cn/upload/images/202210/202210114475091.pdf",
+      "result": {
+        "chunk_id": "cb3632",
+        "wall_time_seconds": 1.2898066,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "200\r\nhttps://zfxxgk.ndrc.gov.cn/upload/images/202210/202210114475091.pdf\r\napplication/pdf"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "miit_lithium_2024_page",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2024/art_dfe849c6837c4a50bf3e3c30d1697710.html",
+      "result": {
+        "chunk_id": "062628",
+        "wall_time_seconds": 0.5846698,
+        "exit_code": 1,
+        "original_token_count": 44,
+        "output": "curl: (22) The requested URL returned error: 403\r\n403\r\nhttps://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2024/art_dfe849c6837c4a50bf3e3c30d1697710.html\r\ntext/html; charset=utf-8"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "miit_lithium_2024_pdf",
+      "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20246/1b2c425b31524352a0ea0571b51f1d9b.pdf",
+      "result": {
+        "chunk_id": "f0af55",
+        "wall_time_seconds": 0.5248356,
+        "exit_code": 1,
+        "original_token_count": 47,
+        "output": "curl: (22) The requested URL returned error: 403\r\n403\r\nhttps://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20246/1b2c425b31524352a0ea0571b51f1d9b.pdf\r\ntext/html; charset=utf-8"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "battery_standard_2025_meta",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3AB693FAFF5D9716DF61C61D6FD2187A",
+      "result": {
+        "chunk_id": "d59012",
+        "wall_time_seconds": 0.4950424,
+        "exit_code": 0,
+        "original_token_count": 29,
+        "output": "200\r\nhttps://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3AB693FAFF5D9716DF61C61D6FD2187A\r\ntext/html;charset=utf-8"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "nea_dispatch_2024_page",
+      "url": "https://zfxxgk.nea.gov.cn/2024-04/02/c_1310771072.htm",
+      "result": {
+        "chunk_id": "21229e",
+        "wall_time_seconds": 0.4786452,
+        "exit_code": 0,
+        "original_token_count": 18,
+        "output": "200\r\nhttps://zfxxgk.nea.gov.cn/2024-04/02/c_1310771072.htm\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mee_carbon_2024_page",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/t20240604_1074986.html",
+      "result": {
+        "chunk_id": "2c2a40",
+        "wall_time_seconds": 1.8061464,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "200\r\nhttps://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/t20240604_1074986.html\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mee_carbon_2024_pdf",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/W020240604697785022042.pdf",
+      "result": {
+        "chunk_id": "8bbbfe",
+        "wall_time_seconds": 1.6802774999999999,
+        "exit_code": 0,
+        "original_token_count": 25,
+        "output": "200\r\nhttps://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/W020240604697785022042.pdf\r\napplication/pdf"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "nea_energy_2024_page",
+      "url": "https://zfxxgk.nea.gov.cn/2024-03/18/c_1310768578.htm",
+      "result": {
+        "chunk_id": "fe41fd",
+        "wall_time_seconds": 0.4204102,
+        "exit_code": 0,
+        "original_token_count": 18,
+        "output": "200\r\nhttps://zfxxgk.nea.gov.cn/2024-03/18/c_1310768578.htm\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "nea_energy_2024_doc",
+      "url": "https://zfxxgk.nea.gov.cn/1310768578_17110710280801n.doc",
+      "result": {
+        "chunk_id": "4472bf",
+        "wall_time_seconds": 0.5308173,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "200\r\nhttps://zfxxgk.nea.gov.cn/1310768578_17110710280801n.doc\r\napplication/msword"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mee_action_2024_page",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202405/t20240530_1074495.shtml",
+      "result": {
+        "chunk_id": "96a705",
+        "wall_time_seconds": 0.1609646,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "200\r\nhttps://www.mee.gov.cn/zcwj/gwywj/202405/t20240530_1074495.shtml\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "tax_nev_2023_page",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html",
+      "result": {
+        "chunk_id": "bee44a",
+        "wall_time_seconds": 0.2955536,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "200\r\nhttps://fgk.chinatax.gov.cn/zcfgk/c102416/c5207352/content.html\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "ndrc_storage_2022_page",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/t20220321_1319772.html",
+      "result": {
+        "chunk_id": "a6531a",
+        "wall_time_seconds": 0.3550429,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "200\r\nhttps://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/t20220321_1319772.html\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "ndrc_storage_2022_pdf",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/P020220321543703119995.pdf",
+      "result": {
+        "chunk_id": "a319ad",
+        "wall_time_seconds": 0.2886824,
+        "exit_code": 0,
+        "original_token_count": 23,
+        "output": "200\r\nhttps://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/P020220321543703119995.pdf\r\napplication/pdf"
+      }
+    }
+  }
+]

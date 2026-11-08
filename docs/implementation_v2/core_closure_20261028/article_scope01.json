@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/industry/test_core_html_article_scope.py",
+    "tests/industry/test_r2_parsing.py",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 3.735
+}

@@ -1,0 +1,32 @@
+{
+ "initialization_seconds": 1.2835979000010411,
+ "samples": [
+  {
+   "sample": 1,
+   "question": "宁德时代主要产品有哪些？",
+   "search_seconds": 0.003590799999074079,
+   "qa_seconds": 0.0053253999940352514,
+   "report_seconds": 0.22289630000159377,
+   "evidence_ids": [
+    "ev_chunk_5f39a79cbf23da4aa237e05229bf0233"
+   ],
+   "answer_status": "evidence_retrieved_unconfirmed",
+   "execution": {
+    "run_id": "r10_bench_fixture",
+    "requested_mode": "offline",
+    "effective_mode": "local_template",
+    "requested_model": null,
+    "effective_model": null,
+    "cache_hit": false,
+    "fallback_reason": null,
+    "generation": "local_template"
+   },
+   "report_id": "report_418decfc148e7ec8d516"
+  }
+ ],
+ "documents": 1,
+ "chunks": 1,
+ "run_id": "r10_bench_fixture",
+ "profile": "verification",
+ "model": "lexical_fallback"
+}

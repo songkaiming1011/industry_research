@@ -1,0 +1,66 @@
+[
+  {
+    "path": "docs/audit_20261022/generated_reports/audit_report.html",
+    "sha256": "d588b621dd1eafa13347e0003240e618f084700cbffda4f48875cab07e37a6d5"
+  },
+  {
+    "path": "docs/audit_20261022/generated_reports/audit_report.md",
+    "sha256": "5fb8d1f9aa4d754afbf11b8c358f7842f078259ce6f372c0fef7b1c1eebbb1c8"
+  },
+  {
+    "path": "docs/audit_20261022/generated_reports/audit_summary.md",
+    "sha256": "f4ce73f74423ed1ac93175d9e36af202f1abaeec784978029225f26a8521b72a"
+  },
+  {
+    "path": "docs/audit_20261022/legacy_integration.log",
+    "sha256": "a81bb19b01d0282a46176eec6e791c5edf6b9cd2b5b0036ec9c65cb784ede0cf"
+  },
+  {
+    "path": "docs/audit_20261022/legacy_pit_unit_tests.log",
+    "sha256": "13b7ded179de1bb406c9797f8551e3f74da3abaaa9460ce5df676588a4a4154b"
+  },
+  {
+    "path": "docs/audit_20261022/legacy_pytest_collection.log",
+    "sha256": "fdd40cab69e1bf1356d4d01182d7023a98fa042926439d7e4aab60af84aee980"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_1_build_industry_dataset.py.log",
+    "sha256": "0252a4ffd03249cb4049bf5bdc33ad1f6959d4934feb99c8edcb00ea69213d7b"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_2_build_document_chunks.py.log",
+    "sha256": "db4b93f054d918e764b30dae651ff8fda903969c4672b678167c3eb9604ccd08"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_3_extract_industry_relations.py.log",
+    "sha256": "008c4abad3ed89a793e46c80a94d84c582e03f09e16384e174ae37472d374272"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_4_build_knowledge_graph.py.log",
+    "sha256": "7cd8f1479d417a79bcd51aa680bd197b44838603eadffd6673ff8c378d686580"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_5_build_industry_retrieval_index.py.log",
+    "sha256": "e1e6c0fdf5c7ea4eecee90df2d7448dc8052ee82fff89556996cc0ffcef6a3f5"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_6_build_financial_analysis.py.log",
+    "sha256": "d41a07e58ef8223ec841a189fd9274ec359ad0ff3cc83350073d57aaaeb3d17e"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_7_build_research_qa.py.log",
+    "sha256": "98a6cb3b0265f3efb4102ccba83b05f1d590d0e7212ce5f9a49d89cddb49fdd4"
+  },
+  {
+    "path": "docs/audit_20261022/rebuild_8_build_report_system.py.log",
+    "sha256": "c3141edbdc54e667793c04628bda9346b5db8e427b9639229a1f369489dfabd7"
+  },
+  {
+    "path": "docs/audit_20261022/results.json",
+    "sha256": "341e75c248724653e14cbf68af032965df4fff396bc4338fd08d387bb29bd4ef"
+  },
+  {
+    "path": "docs/audit_20261022/retrieval_logs/retrieval_log_20261022.jsonl",
+    "sha256": "e4c8ac5e13a4e226fc0b0441609d489dde803c43fb436fff6d2e24829d3b7b48"
+  }
+]

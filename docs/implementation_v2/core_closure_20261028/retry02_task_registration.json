@@ -1,0 +1,19 @@
+{
+    "interactive":  true,
+    "registered_at":  "2026-10-28T23:52:34.7683642+08:00",
+    "execution_limit_hours":  3,
+    "child_console":  "CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP; stdin DEVNULL",
+    "clean_run":  "core_clean_verify_002",
+    "main_run":  "battery_core_verify_002",
+    "logon_type":  "Interactive",
+    "task_name":  "IndustryV2_CoreClosure_20261028_Retry02_ConsoleFree",
+    "trigger":  "once",
+    "builds":  "sequential",
+    "previous_task":  {
+                          "last_run":  "2026-10-28T22:58:34.0000000+08:00",
+                          "last_result":  2147943467,
+                          "state":  "Ready"
+                      },
+    "online_executed":  false,
+    "privilege":  "current user / Limited"
+}

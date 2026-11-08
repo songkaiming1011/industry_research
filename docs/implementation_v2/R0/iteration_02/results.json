@@ -1,0 +1,93 @@
+{
+  "stage": "R0",
+  "baseline": false,
+  "network": "disabled",
+  "isolated_copy": true,
+  "checks": [
+    {
+      "check": "collection",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "--collect-only",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 4.64,
+      "log": "collection.log"
+    },
+    {
+      "check": "pit",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "tests/test_pit_data.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 2.438,
+      "log": "pit.log"
+    },
+    {
+      "check": "integration",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "tests/integration_test.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.625,
+      "log": "integration.log"
+    },
+    {
+      "check": "offline_pytest",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "-m",
+        "not online",
+        "-q",
+        "--junitxml=r0-pytest.xml"
+      ],
+      "exit_code": 1,
+      "seconds": 15.719,
+      "log": "offline_pytest.log"
+    },
+    {
+      "check": "legacy_smoke",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/test_system.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.156,
+      "log": "legacy_smoke.log"
+    },
+    {
+      "check": "homepage",
+      "command": [
+        "D:\\py\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "from streamlit.testing.v1 import AppTest; a=AppTest.from_file('app.py', default_timeout=45).run(); assert not a.exception, [e.message for e in a.exception]; assert len(a.title)>0; print('Legacy homepage rendered:', a.title[0].value)"
+      ],
+      "exit_code": 0,
+      "seconds": 1.469,
+      "log": "homepage.log"
+    }
+  ],
+  "passed": false
+}

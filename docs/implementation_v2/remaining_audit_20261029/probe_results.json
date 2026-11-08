@@ -1,0 +1,376 @@
+{
+  "mode": "offline_read_only_audit",
+  "source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+  "probes": {
+    "optional_rebuild_inputs": {
+      "provenance_kind": "synthetic_fixture",
+      "reported_status": "prepared",
+      "copied_hashes_match": true,
+      "missing_declared_or_referenced_inputs": [
+        "annotations/synthetic_fixture_financial_reviews.json",
+        "annotations/synthetic_fixture_validation_inputs.json",
+        "labels/synthetic_fixture_acceptance.json"
+      ],
+      "downstream_frozen_input_check": {
+        "accepted": false,
+        "error_code": "integrity_failure",
+        "exit_code": 1
+      },
+      "gap_reproduced": true
+    },
+    "comparison_difference": {
+      "provenance_kind": "synthetic_fixture",
+      "question": "宁德时代2023年营业收入与2022年相比增加多少？",
+      "expected_difference_CNY": "1000000000",
+      "actual_transforms": [
+        "level",
+        "level"
+      ],
+      "derived_difference_claim_present": false,
+      "answer": {
+        "run_id": "r6_fixture",
+        "question": "宁德时代2023年营业收入与2022年相比增加多少？",
+        "intent": "comparison",
+        "matched_intents": [
+          "comparison",
+          "metric"
+        ],
+        "answer": "营业收入（2023，consolidated_group）：\n- CATL：11000000000 CNY\n  不排名：单公司展示，不作横向排名\n营业收入（2022，consolidated_group）：\n- CATL：10000000000 CNY\n  不排名：单公司展示，不作横向排名",
+        "claims": [
+          {
+            "claim_id": "claim_aed55c468aead4e2",
+            "run_id": "r6_fixture",
+            "claim_type": "metric",
+            "text": "CATL 2023 营业收入 = 11000000000 CNY",
+            "subject_ids": [
+              "CATL"
+            ],
+            "metric_code": "revenue",
+            "stated_value": "11000000000",
+            "unit": "CNY",
+            "currency": "CNY",
+            "period": "2023",
+            "scope": "consolidated_group",
+            "evidence_ids": [],
+            "formula_id": "reported_value",
+            "input_fact_ids": [
+              "fx_8"
+            ],
+            "check_status": "passed",
+            "check_items": [
+              {
+                "check": "metric_recomputed",
+                "status": "passed",
+                "detail": "reported_value"
+              },
+              {
+                "check": "metric_value",
+                "status": "passed"
+              },
+              {
+                "check": "free_numbers",
+                "status": "passed"
+              }
+            ],
+            "issues": [],
+            "support_level": "machine_checked"
+          },
+          {
+            "claim_id": "claim_0cf126fa363bcd8c",
+            "run_id": "r6_fixture",
+            "claim_type": "metric",
+            "text": "CATL 2022 营业收入 = 10000000000 CNY",
+            "subject_ids": [
+              "CATL"
+            ],
+            "metric_code": "revenue",
+            "stated_value": "10000000000",
+            "unit": "CNY",
+            "currency": "CNY",
+            "period": "2022",
+            "scope": "consolidated_group",
+            "evidence_ids": [],
+            "formula_id": "reported_value",
+            "input_fact_ids": [
+              "fx_7"
+            ],
+            "check_status": "passed",
+            "check_items": [
+              {
+                "check": "metric_recomputed",
+                "status": "passed",
+                "detail": "reported_value"
+              },
+              {
+                "check": "metric_value",
+                "status": "passed"
+              },
+              {
+                "check": "free_numbers",
+                "status": "passed"
+              }
+            ],
+            "issues": [],
+            "support_level": "machine_checked"
+          }
+        ],
+        "evidence": [],
+        "facts": [
+          {
+            "fact_id": "fact_revenue_2023",
+            "metric_code": "revenue",
+            "name": "营业收入",
+            "period": "2023",
+            "scope": "consolidated_group",
+            "transform": "level",
+            "rows": [
+              {
+                "company_id": "CATL",
+                "status": "computed",
+                "value": "11000000000",
+                "unit": "CNY",
+                "currency": "CNY",
+                "reason": null,
+                "formula_id": "reported_value",
+                "inputs_verified": true,
+                "expression": "revenue",
+                "inputs": [
+                  {
+                    "metric_id": "fx_8",
+                    "metric_code": "revenue",
+                    "period": "2023",
+                    "value": "11000000000",
+                    "unit": "CNY",
+                    "currency": "CNY",
+                    "value_raw": "110",
+                    "unit_raw": "亿元",
+                    "statement_scope": "consolidated_group",
+                    "business_segment": "group",
+                    "source_document_id": "fixture_doc",
+                    "source_document_version": "v1",
+                    "source_locator": {
+                      "type": "csv",
+                      "row_start": 2,
+                      "column": "value"
+                    },
+                    "quality_status": "verified",
+                    "derivation": "reported"
+                  }
+                ]
+              }
+            ],
+            "ranking": null,
+            "ranking_reason": "单公司展示，不作横向排名"
+          },
+          {
+            "fact_id": "fact_revenue_2022",
+            "metric_code": "revenue",
+            "name": "营业收入",
+            "period": "2022",
+            "scope": "consolidated_group",
+            "transform": "level",
+            "rows": [
+              {
+                "company_id": "CATL",
+                "status": "computed",
+                "value": "10000000000",
+                "unit": "CNY",
+                "currency": "CNY",
+                "reason": null,
+                "formula_id": "reported_value",
+                "inputs_verified": true,
+                "expression": "revenue",
+                "inputs": [
+                  {
+                    "metric_id": "fx_7",
+                    "metric_code": "revenue",
+                    "period": "2022",
+                    "value": "10000000000",
+                    "unit": "CNY",
+                    "currency": "CNY",
+                    "value_raw": "100",
+                    "unit_raw": "亿元",
+                    "statement_scope": "consolidated_group",
+                    "business_segment": "group",
+                    "source_document_id": "fixture_doc",
+                    "source_document_version": "v1",
+                    "source_locator": {
+                      "type": "csv",
+                      "row_start": 2,
+                      "column": "value"
+                    },
+                    "quality_status": "verified",
+                    "derivation": "reported"
+                  }
+                ]
+              }
+            ],
+            "ranking": null,
+            "ranking_reason": "单公司展示，不作横向排名"
+          }
+        ],
+        "answer_status": "answered_checked",
+        "uncertainties": [],
+        "missing_conditions": [],
+        "follow_up_questions": [],
+        "execution": {
+          "run_id": "r6_fixture",
+          "requested_mode": "offline",
+          "effective_mode": "local_template",
+          "requested_model": null,
+          "effective_model": null,
+          "cache_hit": false,
+          "fallback_reason": null,
+          "generation": "local_template"
+        },
+        "check_summary": {
+          "claims": 2,
+          "evidence_link_coverage": 1.0,
+          "check_coverage": 1.0,
+          "checked_pass_rate": 1.0,
+          "not_checked": 0,
+          "insufficient": 0,
+          "failed": 0,
+          "requires_review": 0
+        },
+        "timings_ms": {
+          "retrieval": 6.3,
+          "local_answer": 1.2,
+          "total": 7.6
+        },
+        "retrieval_log": {
+          "engine_version": "hybrid-retrieval-v1",
+          "run_id": "r6_fixture",
+          "query": "2023年营业收入与2022年相比增加多少？",
+          "provider": "lexical_fallback",
+          "is_semantic": false,
+          "components": [
+            "bm25",
+            "semantic",
+            "entity_match",
+            "source_quality",
+            "time_relevance"
+          ],
+          "weights": {
+            "bm25": 0.35,
+            "semantic": 0.35,
+            "entity_match": 0.15,
+            "source_quality": 0.1,
+            "time_relevance": 0.05
+          },
+          "normalization": {
+            "bm25": "divide_by_max_in_filtered_relevant_pool; all-zero -> 0; single/all-equal -> 1",
+            "semantic": "cosine clipped to [0,1], not pool-relative"
+          },
+          "relevance_gate": {
+            "bm25_raw_gt": 0,
+            "semantic_cosine_gte": 0.1,
+            "strong_semantic_gte": 0.35,
+            "strong_coverage_gte": 0.6,
+            "threshold_status": "provisional_untuned"
+          },
+          "query_tokens": [
+            "2022",
+            "2023",
+            "业收",
+            "增加",
+            "年相",
+            "年营",
+            "收入",
+            "营业"
+          ],
+          "filters": {
+            "cutoff": "2024-12-31T23:59:59.999999+08:00",
+            "company_ids": [
+              "CATL"
+            ],
+            "company_constraint_source": "request",
+            "source_types": [],
+            "relation_review_statuses": [
+              "auto_accepted",
+              "human_approved"
+            ],
+            "metric_quality_status": "verified"
+          },
+          "understanding": {
+            "entities": {},
+            "research_companies": [],
+            "alias_expansion": [],
+            "unresolved": [],
+            "topic_text": "2023年营业收入与2022年相比增加多少？",
+            "years": [
+              2022,
+              2023
+            ]
+          },
+          "filtered_chunks": 3,
+          "candidate_pool": 3,
+          "relevant_candidates": 1,
+          "returned": [
+            "c_catl_revenue"
+          ],
+          "evidence_status": "weak_matches_only",
+          "elapsed_ms": 3.989
+        },
+        "versions": {
+          "qa": "research-qa-v2.1-growth",
+          "validator": "claim-validator-v1.1-growth",
+          "prompt": "qa-evidence-bound-v1",
+          "local_template": "qa-local-template-v2-growth"
+        }
+      }
+    }
+  },
+  "real_snapshot": {
+    "run_id": "battery_core_verify_002",
+    "status": "completed",
+    "profile": "verification",
+    "digest": "45cf2e3b5dbf3ad64c39bd5fd804c5a65ab4d8416c479b571d39f5282b4df6f9",
+    "source_version": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+    "policy_documents": 8,
+    "policy_document_event_evidence": 0,
+    "affects_candidates": 0,
+    "event_types": {
+      "financing_mna": 24,
+      "litigation_penalty": 9,
+      "capacity_expansion": 12,
+      "new_product": 2,
+      "customer_cooperation": 7,
+      "policy_release": 2
+    },
+    "extraction_sample_count": 262,
+    "extraction_strata": {
+      "ambiguous": {
+        "labeled": 0,
+        "sampled": 13
+      },
+      "candidate": {
+        "labeled": 0,
+        "sampled": 212
+      },
+      "negated": {
+        "labeled": 0,
+        "sampled": 12
+      },
+      "normal": {
+        "labeled": 0,
+        "sampled": 13
+      },
+      "planned": {
+        "labeled": 0,
+        "sampled": 12
+      }
+    },
+    "extraction_human_labeled": 0,
+    "extraction_sampling": "round_robin_normal_ambiguous_negated_planned_plus_all_candidate_sentences",
+    "financial_facts": 0
+  },
+  "old_delivery_index": {
+    "run_id": "demo_run_002",
+    "source_assets": 25,
+    "note": "Historical user-selected demo, unchanged; newer verification snapshot needs a separate index."
+  },
+  "production_source_unchanged": true,
+  "main_snapshot_unchanged_since_closeout": true,
+  "elapsed_seconds": 25.125
+}

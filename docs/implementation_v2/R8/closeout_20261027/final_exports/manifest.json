@@ -1,0 +1,24 @@
+{
+  "run_id": "battery_r8_verify_003",
+  "report_id": "report_56619c16d55a44977996",
+  "files": [
+    {
+      "file": "report_56619c16d55a44977996.html",
+      "sha256": "f1e38f3e3443a7634094115b4b465687a8654e38dcdb4919d6dc0f9fafbd6593",
+      "bytes": 52406,
+      "source_artifact": "data/industry/runs/.staging/battery_r8_verify_003/reports/exports/report_56619c16d55a44977996.html.json"
+    },
+    {
+      "file": "report_56619c16d55a44977996.md",
+      "sha256": "c36c034a7a5a530f92052ae1f264446569c94a306a7978eaacbd402f9208873b",
+      "bytes": 25095,
+      "source_artifact": "data/industry/runs/.staging/battery_r8_verify_003/reports/exports/report_56619c16d55a44977996.md.json"
+    },
+    {
+      "file": "report_56619c16d55a44977996_card.md",
+      "sha256": "b1aa6384acc15cd2d5402a93fa44e30e5dcf50dc0ad00f4996cc098ee3905d7f",
+      "bytes": 2444,
+      "source_artifact": "data/industry/runs/.staging/battery_r8_verify_003/reports/exports/report_56619c16d55a44977996_card.md.json"
+    }
+  ]
+}

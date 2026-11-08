@@ -1,0 +1,78 @@
+{
+  "test_name": "Week 1-2 端到端集成测试",
+  "test_date": "2026-10-22 21:50:38",
+  "tests": {
+    "trading_calendar": {
+      "status": "PASS",
+      "message": "交易日历测试通过，2024年共243个交易日"
+    },
+    "pit_aligner": {
+      "status": "PASS",
+      "message": "点时对齐器测试通过，无未来数据泄漏"
+    },
+    "data_validator": {
+      "status": "PASS",
+      "message": "数据验证状态: PASS",
+      "details": {
+        "total_rows": 2,
+        "checks_count": 5
+      }
+    },
+    "factor_registry": {
+      "status": "PASS",
+      "message": "因子注册表测试通过，共21个因子",
+      "details": {
+        "total_factors": 21,
+        "categories": 6
+      }
+    },
+    "value_factors": {
+      "status": "PASS",
+      "message": "价值因子计算通过，缺失率0.00%",
+      "details": {
+        "rows": 6,
+        "missing_rate": 0.0,
+        "factors": [
+          "pe_ratio",
+          "pb_ratio",
+          "ps_ratio",
+          "pcf_ratio"
+        ]
+      }
+    },
+    "momentum_factors": {
+      "status": "PASS",
+      "message": "动量因子计算通过，有效率54.55%",
+      "details": {
+        "rows": 88,
+        "valid_rate": 0.5454545454545454,
+        "factors": [
+          "return_20d",
+          "return_60d",
+          "return_120d"
+        ]
+      }
+    },
+    "technical_factors": {
+      "status": "PASS",
+      "message": "技术因子计算通过，有效率66.67%",
+      "details": {
+        "rows": 60,
+        "valid_rate": 0.6666666666666666,
+        "factors": [
+          "volatility_20d",
+          "volatility_60d",
+          "turnover_rate_20d",
+          "amount_20d"
+        ]
+      }
+    }
+  },
+  "summary": {
+    "total_tests": 7,
+    "passed": 7,
+    "failed": 0,
+    "warnings": 0,
+    "success_rate": 1.0
+  }
+}

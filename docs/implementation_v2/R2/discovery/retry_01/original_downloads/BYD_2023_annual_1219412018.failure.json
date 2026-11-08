@@ -1,0 +1,1 @@
+{"attempted_at":"2026-10-22T22:33:34.855968+08:00","exit_code":7,"stderr":"curl: (7) Failed to connect to static.cninfo.com.cn:443 after 19 ms: Could not connect to server\n","url":"https://static.cninfo.com.cn/finalpage/2024-03-27/1219412018.PDF"}

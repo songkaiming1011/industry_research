@@ -1,0 +1,76 @@
+
+{
+  "status": "retry_obtained_verified_originals",
+  "registered_sources": 25,
+  "recorded_from": "Retry directory contains official CNInfo/HKEX disclosure responses, downloaded issuer PDFs, cover identity checks, page counts and byte hashes.",
+  "attempts": [
+    {
+      "tool": "web__run",
+      "queries": [
+        "CATL 2023 annual report 2024 cninfo pdf",
+        "CALB 2023 annual report hkex 2024 pdf",
+        "BYD 2023 annual results annual report 2024 pdf"
+      ],
+      "tool_error": "Fatal error: http 404 Not Found: Some(\"404 page not found\")",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://www.bing.com/search?q=CATL+2023+annual+report+pdf",
+      "exit_code": 0,
+      "saved_file": "catl_search.html",
+      "content_check": "Actual results are unrelated QQ mail links; no filing obtained",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://www.catl.com/en/",
+      "exit_code": 22,
+      "http_status": 403,
+      "message": "The requested URL returned error: 403",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0426/2024042603921.pdf",
+      "candidate_status": "unverified discovery candidate, not a claimed filing",
+      "exit_code": 22,
+      "http_status": 404,
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://www.google.com/search?q=CALB+2023+annual+report+pdf",
+      "exit_code": 28,
+      "message": "Connection timed out after 10007 milliseconds",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://www.bing.com/search?q=%E5%AE%81%E5%BE%B7%E6%97%B6%E4%BB%A32023%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A+pdf",
+      "exit_code": 0,
+      "saved_file": "catl_chinese_search.html",
+      "content_check": "Actual results concern Ningde city/travel and a company profile, not the requested annual filing; no dated original obtained",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe",
+      "url": "https://html.duckduckgo.com/html/?q=CATL+2023+annual+report+pdf",
+      "exit_code": 28,
+      "message": "Connection timed out after 10012 milliseconds",
+      "accepted_as_source": false
+    },
+    {
+      "tool": "curl.exe + collect_battery_sources.py",
+      "directory": "retry_01",
+      "official_channels": ["CNInfo", "HKEXnews"],
+      "discovered_documents": 25,
+      "downloaded_verified_originals": 25,
+      "coverage": {"CATL": 5, "BYD": 5, "CALB": 5, "EVE": 5, "GOTION": 5},
+      "periods": ["2023 annual", "2024 annual", "2023 half_year", "2024 half_year", "2025 half_year/interim"],
+      "verification": "Each selected disclosure matched official response metadata, issuer identity and reporting year/period in the first PDF pages; local SHA-256 and physical page count recorded.",
+      "source_manifests": ["annual_acquisition.json", "remaining_acquisition.json", "../../../../data/industry/manifests/battery_sources_v1.json"],
+      "accepted_as_source": true
+    }
+  ]
+}

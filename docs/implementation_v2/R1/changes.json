@@ -1,0 +1,164 @@
+{
+  "stage": "R1",
+  "baseline_source_manifest": "docs/implementation_v2/R0/source_manifest.json",
+  "code_version": "sha256:aa15c5f73dd76e20c5ae5c761252b1ec6da69089af85d80804b99e5a848a3098",
+  "changes": [
+    {
+      "path": "app/industry_dashboard.py",
+      "operation": "modified",
+      "before_sha256": "3e48a291c00d896e36b991478d60cd34a593438f0be3f8d1add566dc3a3ed0cc",
+      "after_sha256": "b310c4cad12c8c11b37127a615e8adc8cb7d752055294ba76cb6f998427a5af1"
+    },
+    {
+      "path": "config/industry/acceptance_v2.json",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "f38f67962c86c556eed3c9740211c49d2d178e56601f2926e209a101b4276b4f"
+    },
+    {
+      "path": "config/industry/battery_research.json",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "8d3f73224746533ce537c40405828d172f541f826865810ec9e586df59655dae"
+    },
+    {
+      "path": "industry_core/__init__.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "b8f284a7d65854b2faa4f9101630dad0696dd8c841f975d4dfe41d9edcf40c42"
+    },
+    {
+      "path": "industry_core/cli.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "47a2f021e4cc79ef21c2d7b5b62e9f0f8bda72c082c4099a22fb4dea9475e6de"
+    },
+    {
+      "path": "industry_core/date_policy.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "658d6bee8015a5317efbb10be9870d1ce00efdb1b6c7265dc2b38058b36b7c3b"
+    },
+    {
+      "path": "industry_core/errors.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "50e2aaddc446bee53d0886e1b4fc7e84810640614218033d8e71d35d19ef4353"
+    },
+    {
+      "path": "industry_core/legacy_adapter.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "c62a6894a58913966f288817ee54aca9c09662da0a8aa856221827c989bb139a"
+    },
+    {
+      "path": "industry_core/pipeline.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "5d6872aa8797fe4779e5383f33fec597c07ba921744789685790d3005fc326b1"
+    },
+    {
+      "path": "industry_core/run_context.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "2fdfee149f4535841d62850fe495ebbdf584bfb80e91ccdfc747da88b0385acb"
+    },
+    {
+      "path": "industry_core/schemas.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "49ccfbe0d31e5501bba10607d4e178c7813fdcc1e9f8172ccfb6a95fdb8fade9"
+    },
+    {
+      "path": "industry_core/snapshot_store.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "6d6e88c7b134edf6b6ce52366697f0ffeaf0733a31d5dcc430fb80fd48a1bdbb"
+    },
+    {
+      "path": "industry_core/state_policy.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "543678eb3a2f9cb8328176dbc96d6617a0d17e250284116c2ef9872e53edbc7c"
+    },
+    {
+      "path": "scripts/build_document_chunks.py",
+      "operation": "modified",
+      "before_sha256": "690eaeb7eb39caf8067caf4d593f3c5de7cdd3410317ba484d8ad23e3d378ee8",
+      "after_sha256": "f948171209a6af583d64fbec806af5047dc6d31455e1cd674b77d493c786b789"
+    },
+    {
+      "path": "scripts/build_financial_analysis.py",
+      "operation": "modified",
+      "before_sha256": "21e5101d753f14ed3ef322166bf7e78a59705df49887043d5f03cc677d5dcb87",
+      "after_sha256": "81f55d523e423175d287f06db8897d734e37ea3419e5c2562501a90e8bba8338"
+    },
+    {
+      "path": "scripts/build_industry_dataset.py",
+      "operation": "modified",
+      "before_sha256": "e0a5d83e5009732a271da05452b9e9ce722e3c6d969e0770f2d456a133f73a6b",
+      "after_sha256": "42bb57e0b05429460e250ff6194dbc0b14e3c9032b404b6c026cc4a067c1736e"
+    },
+    {
+      "path": "scripts/build_industry_retrieval_index.py",
+      "operation": "modified",
+      "before_sha256": "6ffd1d5368ea69b148e0c92f39c4b39e16a943a0239e7445bfce7bb060d062e1",
+      "after_sha256": "2f8dbf9ebb257caa34da9aca3274b49b40e0df4ef2cce495690dd7ff070988c5"
+    },
+    {
+      "path": "scripts/build_knowledge_graph.py",
+      "operation": "modified",
+      "before_sha256": "8fa2b02719a6a0fa9bad203f066e7a124ae09d5451f219dafbeb40779c7155e4",
+      "after_sha256": "187c3559057834f9f5f693ab93d40b2cf1c0c21f85b8c12cbb38c812e5372478"
+    },
+    {
+      "path": "scripts/build_report_system.py",
+      "operation": "modified",
+      "before_sha256": "52185fdf1b071568de3ac1924352308273a285650d302788314ab6309de3a313",
+      "after_sha256": "e3a12188cf0bb55556a27ca8d237ea27cebc8218e781b4d397352d4764e01b7c"
+    },
+    {
+      "path": "scripts/build_research_qa.py",
+      "operation": "modified",
+      "before_sha256": "0b5f184e703b70938ce1068573fcd9f9b538cd1a976f76f7a0fbb980938ffb26",
+      "after_sha256": "2ce5a3e43a43c89850dd6b0a6302f24b74f0ebc04ab93b0d13f855edfc265c08"
+    },
+    {
+      "path": "scripts/extract_industry_relations.py",
+      "operation": "modified",
+      "before_sha256": "32ab0140e11304bcdd74cdd0a6221c226a9d6d0a4cadf10e478b51099be3a416",
+      "after_sha256": "89b4f2ed717cb311c772831e95fae2bb0ed8ef094ea4a8afbeee8b62834e2a9f"
+    },
+    {
+      "path": "scripts/industry_pipeline.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "737173ca26ddda1b716944bf1fac4dc1f4687d42a8b801df536ab5a72aa49cff"
+    },
+    {
+      "path": "scripts/validate_industry_run.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "f7889ecf75cf37fe7cd240f53e603b7ab080844ac146e9efc59ec2746734cead"
+    },
+    {
+      "path": "scripts/verify_industry_r0.py",
+      "operation": "modified",
+      "before_sha256": "a9b506e16ea71d121c81be33796c77ac27d8b6ec0ae25db46d63ac87e9831e75",
+      "after_sha256": "f18845dc286fd84bd8fe81c0bb105f534dc419a3d7c1526d2ca56061a7beb585"
+    },
+    {
+      "path": "tests/industry/test_r1_context.py",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "f614736bd9ac3f07fd00c9dedb48787a7aaf506bc1102b360ca416ff0d57304e"
+    },
+    {
+      "path": "tests/integration_test_report.json",
+      "operation": "added",
+      "before_sha256": null,
+      "after_sha256": "378817f8c56472d16b951239e33d57f19a54c2c6c54372b61498d4e6127518d9"
+    }
+  ],
+  "documentation_directory": "docs/implementation_v2/R1"
+}

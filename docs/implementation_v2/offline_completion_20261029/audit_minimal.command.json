@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\offline_entry.py",
+    "scripts/validate_industry_run.py",
+    "--config",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\verification_config.json",
+    "--run-id",
+    "battery_offline_verify_001",
+    "--profile",
+    "minimal",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\audit_minimal.json"
+  ],
+  "exit_code": 1,
+  "seconds": 50.593,
+  "source_before": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "source_after": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "source_unchanged": true,
+  "finished_at": "2026-10-29T20:19:30.070424+08:00",
+  "log": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\audit_minimal.log"
+}

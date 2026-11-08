@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/R9/probe_dashboard.py",
+    "--run-id",
+    "demo_run_002",
+    "--output",
+    "docs/implementation_v2/R10/final_demo_ui"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 175.844
+}

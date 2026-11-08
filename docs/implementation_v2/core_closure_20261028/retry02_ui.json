@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\probe_dashboard.py",
+    "--config",
+    "config/industry/battery_core_verification.json",
+    "--run-id",
+    "battery_core_verify_002",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\retry02_ui_outputs"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 85.172
+}

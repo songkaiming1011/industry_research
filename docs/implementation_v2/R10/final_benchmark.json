@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/benchmark_industry.py",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--run-id",
+    "demo_run_002",
+    "--samples",
+    "20",
+    "--cold-samples",
+    "3",
+    "--output",
+    "docs/implementation_v2/R10/benchmark_final.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 251.781
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/followup_20261028/probe_real_cloud.py",
+    "--run-id",
+    "demo_run_002",
+    "--model",
+    "qwen-plus",
+    "--output",
+    "docs/implementation_v2/followup_20261028/not_created_cloud.json"
+  ],
+  "exit_code": 2,
+  "elapsed_seconds": 0.172
+}

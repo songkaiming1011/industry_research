@@ -1,0 +1,131 @@
+{
+ "experiment_id": "qa_experiment_54c05f29b79068eb83bc4ba4",
+ "run_id": "battery_followup_verify_006",
+ "status": "not_evaluated_no_matched_no_answer_judgements",
+ "questions": 20,
+ "judged_questions": 0,
+ "no_answer_judged_count": 0,
+ "no_answer_false_answer_rate": null,
+ "records": [
+  {
+   "question_id": "acc_001",
+   "answer_sha256": "597e3a871fd064ffde754c3e56f95fd9fb5636dd296f5340dc07a0946786490c",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_002",
+   "answer_sha256": "1dd8146dad95bdb41789c5197199ade0b1dad4b54c10a60a855b446e4f5a7dfa",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_003",
+   "answer_sha256": "eb1b8de71e12a2e001e109badf037fbcfe48c63a50667b8873410a17da5b04dd",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_004",
+   "answer_sha256": "6a408a00433f11d70bef72071e06be1df7a22268ad390d1d070aab652b8899eb",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_005",
+   "answer_sha256": "414354998b386efc1d0665f339b3be457fb253391e30514f3ef154565b9788d1",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_006",
+   "answer_sha256": "6107b8d0588dfa310c88a7f761d35946b12cd244d9743c07e6c2e5a8de9feb08",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_007",
+   "answer_sha256": "9c01941b3908a1179778983ef4b974b1082bfeb7e585446f44b51d41a786aec4",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_008",
+   "answer_sha256": "19dd53f575dca291ab126a9b6a0fa84f58063b053a8c984fcb647e5711547eb1",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_009",
+   "answer_sha256": "5dcded4aa4bf0ffe854871a10d7234add76bb6dc22edb0b68727c829e797fee9",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_010",
+   "answer_sha256": "6d67b3065b5567e0f3125f4dd668616d8a194591f2572844a3fadae3794d54d7",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_011",
+   "answer_sha256": "91468590da3dd4acfd7ddb9b98a472b147847413fa2387b485858a0c07617db3",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_012",
+   "answer_sha256": "69cb7f6738dfd38ff7877f198267673b4b256b2276fe3da04a05b3e8d2a1c877",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_013",
+   "answer_sha256": "509fbd07c0bbfd733020000a516991c61f191aeb7f4b8c4bb92d7457d4966416",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_014",
+   "answer_sha256": "30550452525ea08547b52a45a9bf269998287e19306e2055e3bec5919508154d",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_015",
+   "answer_sha256": "722b306e251aaa781b8fa64fb22074620615783a7f77be6d7d5944b70808bf16",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_016",
+   "answer_sha256": "3096e3dc3daf6022ea6721a0686283d5e37a44aff8c7a42107e7c6b92ed47775",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_017",
+   "answer_sha256": "287070e1161fb7cf935261e70dafcc60add2f5f05472f6fd0ec1847cda84e6a3",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_018",
+   "answer_sha256": "d8872b3649381b5e61fbd77b28d82be05406195f409c3dfdab58a630389dcd07",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_019",
+   "answer_sha256": "ea73b18de21e98e66ac3cf4834c480904ce342b7d2c4527c7a1b1defaba35209",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  },
+  {
+   "question_id": "acc_020",
+   "answer_sha256": "feef48e656814f775ca3a75221ad99f51be9b0d0700ae3c6c2aa36c6987d4d16",
+   "human_judgement": null,
+   "human_no_answer_label": false
+  }
+ ]
+}

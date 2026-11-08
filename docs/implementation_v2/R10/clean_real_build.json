@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/industry_pipeline.py",
+    "build",
+    "--config",
+    "docs/implementation_v2/R10/clean_research.json",
+    "--run-id",
+    "r10_clean_real_001",
+    "--profile",
+    "verification",
+    "--mode",
+    "offline"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 16545.734
+}

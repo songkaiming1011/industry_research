@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/industry/test_core_structured_scope.py",
+    "tests/industry/test_core_question_experiment.py",
+    "tests/industry/test_r6_retrieval.py",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 25.61
+}

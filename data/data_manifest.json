@@ -1,0 +1,274 @@
+{
+  "manifest_version": "2.0",
+  "created_at": "2024-10-20T10:00:00",
+  "project_name": "多模态事件驱动股票组合系统",
+  "description": "数据清单追踪所有数据文件的来源、版本、质量指标",
+
+  "datasets": {
+    "market_daily": {
+      "file_path": "data/raw/market_daily.parquet",
+      "description": "市场日线行情数据",
+      "source": "tushare",
+      "data_type": "timeseries",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 18,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "missing_rate": 0.0,
+        "duplicate_rate": 0.0
+      },
+      "content_hash": "",
+      "dependencies": [],
+      "critical_fields": ["security_id", "trade_date", "close", "adj_factor"],
+      "status": "pending"
+    },
+
+    "fundamentals": {
+      "file_path": "data/raw/fundamentals.parquet",
+      "description": "财务基本面数据",
+      "source": "tushare",
+      "data_type": "panel",
+      "update_frequency": "quarterly",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 16,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "missing_rate": 0.0,
+        "duplicate_rate": 0.0,
+        "announcement_alignment": 0.0
+      },
+      "content_hash": "",
+      "dependencies": ["market_daily"],
+      "critical_fields": ["security_id", "f_ann_date", "effective_at"],
+      "status": "pending"
+    },
+
+    "universe": {
+      "file_path": "data/raw/universe.parquet",
+      "description": "股票池与状态数据",
+      "source": "tushare",
+      "data_type": "timeseries",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 12,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "missing_rate": 0.0,
+        "duplicate_rate": 0.0
+      },
+      "content_hash": "",
+      "dependencies": [],
+      "critical_fields": ["security_id", "trade_date", "is_hs300", "industry_sw_l1"],
+      "status": "pending"
+    },
+
+    "documents": {
+      "file_path": "data/text/documents.parquet",
+      "description": "文本文档数据",
+      "source": "multiple",
+      "data_type": "documents",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 500,
+      "column_count": 12,
+      "file_size_mb": 0.11,
+      "time_range": {
+        "start_date": "2025-01-01",
+        "end_date": "2026-09-28"
+      },
+      "quality_metrics": {
+        "completeness": 1.0,
+        "missing_rate": 0.0,
+        "duplicate_rate": 0.0,
+        "text_quality_score": 0.85
+      },
+      "content_hash": "md5_placeholder",
+      "dependencies": [],
+      "critical_fields": ["document_id", "security_id", "content", "published_at"],
+      "status": "active"
+    },
+
+    "events": {
+      "file_path": "data/text/events.parquet",
+      "description": "金融事件数据",
+      "source": "extracted",
+      "data_type": "events",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 13,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "missing_rate": 0.0,
+        "duplicate_rate": 0.0,
+        "extraction_confidence": 0.0
+      },
+      "content_hash": "",
+      "dependencies": ["documents"],
+      "critical_fields": ["event_id", "security_id", "event_type", "evidence_span"],
+      "status": "pending"
+    },
+
+    "features": {
+      "file_path": "data/processed/features.parquet",
+      "description": "因子特征数据",
+      "source": "computed",
+      "data_type": "features",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 30,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "missing_rate": 0.0,
+        "feature_correlation_max": 0.0
+      },
+      "content_hash": "",
+      "dependencies": ["market_daily", "fundamentals", "events"],
+      "critical_fields": ["security_id", "trade_date", "factor_date", "data_as_of_date"],
+      "status": "pending"
+    },
+
+    "regimes": {
+      "file_path": "data/processed/regimes.parquet",
+      "description": "市场状态数据",
+      "source": "model",
+      "data_type": "timeseries",
+      "update_frequency": "daily",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 10,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "model_score": 0.0
+      },
+      "content_hash": "",
+      "dependencies": ["market_daily"],
+      "critical_fields": ["trade_date", "regime_state"],
+      "status": "pending"
+    },
+
+    "portfolio_runs": {
+      "file_path": "data/processed/portfolio_runs.parquet",
+      "description": "组合运行记录",
+      "source": "optimizer",
+      "data_type": "portfolio",
+      "update_frequency": "on_rebalance",
+      "schema_version": "v2.0",
+      "created_at": "2024-10-20T10:00:00",
+      "last_updated": "2024-10-20T10:00:00",
+      "row_count": 0,
+      "column_count": 12,
+      "file_size_mb": 0,
+      "time_range": {
+        "start_date": null,
+        "end_date": null
+      },
+      "quality_metrics": {
+        "completeness": 0.0,
+        "optimization_success_rate": 0.0
+      },
+      "content_hash": "",
+      "dependencies": ["features", "regimes"],
+      "critical_fields": ["run_id", "rebalance_date", "security_id", "weight"],
+      "status": "pending"
+    }
+  },
+
+  "data_quality_standards": {
+    "completeness_threshold": 0.95,
+    "missing_rate_threshold": 0.05,
+    "duplicate_rate_threshold": 0.01,
+    "time_alignment_tolerance_hours": 24
+  },
+
+  "validation_checks": {
+    "pit_data_leakage": {
+      "enabled": true,
+      "description": "检查是否存在未来数据泄漏"
+    },
+    "time_consistency": {
+      "enabled": true,
+      "description": "检查effective_at >= published_at"
+    },
+    "security_id_format": {
+      "enabled": true,
+      "description": "验证股票代码格式"
+    },
+    "duplicate_detection": {
+      "enabled": true,
+      "description": "检测重复记录"
+    }
+  },
+
+  "version_history": [
+    {
+      "version": "v2.0_20241020",
+      "date": "2024-10-20",
+      "changes": "引入点时数据规则，添加effective_at字段，重构数据架构",
+      "author": "dev_team"
+    },
+    {
+      "version": "v1.0_20240101",
+      "date": "2024-01-01",
+      "changes": "初始版本",
+      "author": "dev_team"
+    }
+  ],
+
+  "notes": [
+    "所有时间字段统一使用ISO 8601格式",
+    "文件大小单位为MB",
+    "质量指标范围为0-1",
+    "content_hash使用MD5算法",
+    "status可选值: pending, active, deprecated, archived"
+  ]
+}

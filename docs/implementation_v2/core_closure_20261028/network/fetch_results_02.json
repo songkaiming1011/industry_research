@@ -1,0 +1,44 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mofcom_energy_2024_page",
+      "url": "https://is.mofcom.gov.cn/jmxw/art/2024/art_ef804099f1934c93829f6827c375b6c7.html",
+      "result": {
+        "chunk_id": "663237",
+        "wall_time_seconds": 0.1553458,
+        "exit_code": 1,
+        "original_token_count": 41,
+        "output": "curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n000\r\nhttps://is.mofcom.gov.cn/jmxw/art/2024/art_ef804099f1934c93829f6827c375b6c7.html\r\n"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mof_tax_nev_2023_page",
+      "url": "https://yn.mof.gov.cn/tongzhitonggao/202308/t20230801_3899680.htm",
+      "result": {
+        "chunk_id": "575c6f",
+        "wall_time_seconds": 0.3131364,
+        "exit_code": 0,
+        "original_token_count": 21,
+        "output": "200\r\nhttps://yn.mof.gov.cn/tongzhitonggao/202308/t20230801_3899680.htm\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "mofcom_lithium_2024_page",
+      "url": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=101135",
+      "result": {
+        "chunk_id": "1cc459",
+        "wall_time_seconds": 0.5985535,
+        "exit_code": 0,
+        "original_token_count": 20,
+        "output": "200\r\nhttps://policy.mofcom.gov.cn/claw/clawContent.shtml?id=101135\r\ntext/html"
+      }
+    }
+  }
+]

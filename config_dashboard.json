@@ -1,0 +1,35 @@
+{
+  "mode": "demo",
+  "theme": "light",
+  "refresh_interval": 300,
+  "chart_settings": {
+    "height": 400,
+    "color_scheme": [
+      "#1f77b4",
+      "#ff7f0e",
+      "#2ca02c"
+    ],
+    "show_legend": true
+  },
+  "data_paths": {
+    "factors": "data/factors/text_factors_combined.csv",
+    "backtest": "data/backtest/results.csv",
+    "rag_index": "data/rag/simple_rag_index.pkl"
+  },
+  "demo_data_paths": {
+    "factors": "data/cache/demo_factors.csv",
+    "backtest": "data/cache/demo_backtest.csv",
+    "analysis": "data/cache/demo_analysis.csv"
+  },
+  "features": {
+    "enable_rag": true,
+    "enable_llm": false,
+    "enable_realtime": false,
+    "enable_export": true
+  },
+  "performance": {
+    "cache_enabled": true,
+    "lazy_loading": true,
+    "max_cache_size": 100
+  }
+}

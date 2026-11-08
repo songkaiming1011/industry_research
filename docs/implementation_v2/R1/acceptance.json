@@ -1,0 +1,30 @@
+{
+  "stage": "R1",
+  "scheme": "V2.0",
+  "schema_version": "2.0.0",
+  "status": "passed",
+  "research_run_id": null,
+  "code_version": "sha256:aa15c5f73dd76e20c5ae5c761252b1ec6da69089af85d80804b99e5a848a3098",
+  "baseline_code_version": "sha256:edec4bdfbc6b5e53757e2fdc27d2d8b8b15a5e453981a6fec3f67d76bc59e8af",
+  "offline_tests": {
+    "tests": 162,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "online": {
+    "executed": false,
+    "count": 3,
+    "test_ids": [
+      "tests/test_tushare.py::test_tushare_connection",
+      "tests/test_week7_day1-2.py::test_text_data_collection",
+      "tests/test_week7_day3-4.py::test_rag_system"
+    ]
+  },
+  "r1_specific_tests": 74,
+  "historical_audit_files_unchanged": 16,
+  "baseline_data_and_audit_files_unchanged": 48,
+  "formal_research_data": "not_prepared",
+  "full_system_acceptance": "not_completed",
+  "following_stage": "R2"
+}

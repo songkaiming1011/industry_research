@@ -1,0 +1,11 @@
+{
+  "schema_version": "2.0.0",
+  "acceptance_version": "V2.0-20261022",
+  "profiles": {
+    "verification": {"minimum_sources": 1, "minimum_companies": 1, "minimum_reviewed_relations": 0, "minimum_common_metrics": 0, "allow_synthetic": true, "require_semantic": false},
+    "minimal": {"minimum_sources": 20, "minimum_companies": 5, "minimum_reviewed_relations": 10, "minimum_common_metrics": 6, "allow_synthetic": false, "require_semantic": false},
+    "full": {"minimum_sources": 50, "minimum_companies": 5, "minimum_reviewed_relations": 30, "minimum_common_metrics": 6, "minimum_evaluation_queries": 20, "minimum_independent_report_reviewers": 2, "recall_at_5": 0.85, "mrr_at_5": 0.70, "allow_synthetic": false, "require_semantic": true}
+  },
+  "required_artifacts": ["processed/chunks.json", "processed/entities.json", "processed/relations.json", "processed/events.json", "processed/metrics.json", "indices/retrieval_config.json", "graphs/graph.json", "reports/report.json", "evaluation/acceptance.json"],
+  "mandatory_ratios": {"valid_source_hashes_and_locators": 1.0, "available_before_cutoff": 1.0, "key_financial_check_coverage": 1.0, "key_financial_check_pass_rate": 1.0, "known_forgery_rejection_rate": 1.0}
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/industry_pipeline.py",
+    "stage",
+    "--stage",
+    "report",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--run-id",
+    "battery_followup_verify_006"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1464.125
+}

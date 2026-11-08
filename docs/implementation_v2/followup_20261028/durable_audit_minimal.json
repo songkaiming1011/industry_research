@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/validate_industry_run.py",
+    "--run-id",
+    "battery_followup_verify_006",
+    "--profile",
+    "minimal",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\followup_20261028\\durable_audit_minimal_gaps.json"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 32.609
+}

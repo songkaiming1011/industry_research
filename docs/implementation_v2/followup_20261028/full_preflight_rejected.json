@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/industry_pipeline.py",
+    "preflight",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--profile",
+    "full"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 0.266
+}

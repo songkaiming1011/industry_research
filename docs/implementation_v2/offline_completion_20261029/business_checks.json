@@ -1,0 +1,471 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "frozen_source",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:completed_verification",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:ten_stages",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:acceptance",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:object_review_integrity",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:no_human_financial_values",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:no_mapping_or_event_decisions",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:extraction_corpus_binding",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:unlabeled",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:all_event_support_sampled",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:eight_policy_publication_supports",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:policy_dates_explicit",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:eight_policy_backgrounds",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:no_failed_report_claims",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:bm25:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:hybrid:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "battery_offline_verify_001:semantic:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:completed_verification",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:ten_stages",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:acceptance",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:object_review_integrity",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:no_human_financial_values",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:no_mapping_or_event_decisions",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:extraction_corpus_binding",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:unlabeled",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:all_event_support_sampled",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:eight_policy_publication_supports",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:policy_dates_explicit",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:eight_policy_backgrounds",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:no_failed_report_claims",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:bm25:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:hybrid:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "offline_clean_verify_001:semantic:new_metrics_na_without_gold",
+   "passed": true
+  },
+  {
+   "check": "deterministic:processed/sources.json",
+   "passed": true,
+   "main_sha256": "2ebf80bc605b0e024a23787009db6ce9febc403382e99c63ab389ba630547308",
+   "clean_sha256": "2ebf80bc605b0e024a23787009db6ce9febc403382e99c63ab389ba630547308"
+  },
+  {
+   "check": "deterministic:processed/chunks.json",
+   "passed": true,
+   "main_sha256": "7a19b24e762d346abad7dcf72d27092ab1e1a5f876c25b0d63f1fdadd76b94c0",
+   "clean_sha256": "7a19b24e762d346abad7dcf72d27092ab1e1a5f876c25b0d63f1fdadd76b94c0"
+  },
+  {
+   "check": "deterministic:processed/entities.json",
+   "passed": true,
+   "main_sha256": "fda8ddf587aa2faa88157ef1735c0890901f8b3fe5418c2bd3626a7a5a434cb5",
+   "clean_sha256": "fda8ddf587aa2faa88157ef1735c0890901f8b3fe5418c2bd3626a7a5a434cb5"
+  },
+  {
+   "check": "deterministic:processed/relations.json",
+   "passed": true,
+   "main_sha256": "14b9e02ae7b12a44adbf24897911d15fe97d115d481197b1448cf16786e83047",
+   "clean_sha256": "14b9e02ae7b12a44adbf24897911d15fe97d115d481197b1448cf16786e83047"
+  },
+  {
+   "check": "deterministic:processed/relation_evidence.json",
+   "passed": true,
+   "main_sha256": "aa05a2ffdbd1a0ffb30d71c5ca82f4ffc0e4cb42b43672652e94bdef6cbfa234",
+   "clean_sha256": "aa05a2ffdbd1a0ffb30d71c5ca82f4ffc0e4cb42b43672652e94bdef6cbfa234"
+  },
+  {
+   "check": "deterministic:processed/events.json",
+   "passed": true,
+   "main_sha256": "f3acffcb0ccde6ea03f268dfe80eab606459432eb097d54bedd1d547f550764c",
+   "clean_sha256": "f3acffcb0ccde6ea03f268dfe80eab606459432eb097d54bedd1d547f550764c"
+  },
+  {
+   "check": "deterministic:processed/event_evidence.json",
+   "passed": true,
+   "main_sha256": "045b18a47906e6045d124bf8e24a39a70da1633792395bc20587487c9a664b09",
+   "clean_sha256": "045b18a47906e6045d124bf8e24a39a70da1633792395bc20587487c9a664b09"
+  },
+  {
+   "check": "deterministic:processed/metrics.json",
+   "passed": true,
+   "main_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "clean_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "check": "deterministic:processed/financial_reviews.json",
+   "passed": true,
+   "main_sha256": "7fd13f30b249325aa694a8f69a8a21dab935424ff72f85d921ab7d27897346c5",
+   "clean_sha256": "7fd13f30b249325aa694a8f69a8a21dab935424ff72f85d921ab7d27897346c5"
+  },
+  {
+   "check": "deterministic:processed/financial_comparisons.json",
+   "passed": true,
+   "main_sha256": "17d0786e3179a6525be7be6189ec6b4f89ada3d08f09818899afe2090bc2346c",
+   "clean_sha256": "17d0786e3179a6525be7be6189ec6b4f89ada3d08f09818899afe2090bc2346c"
+  },
+  {
+   "check": "deterministic:processed/research_scores.json",
+   "passed": true,
+   "main_sha256": "7ffe036577b0381b60f26308b7db099f9e6e871c97b9d67ca1001a0d4ec7e1c2",
+   "clean_sha256": "7ffe036577b0381b60f26308b7db099f9e6e871c97b9d67ca1001a0d4ec7e1c2"
+  },
+  {
+   "check": "deterministic:processed/entity_mapping_candidates.json",
+   "passed": true,
+   "main_sha256": "ed2ab3098b6117168eb6b0ab68fe015e138b1b179045b6d13495aa69906be76c",
+   "clean_sha256": "ed2ab3098b6117168eb6b0ab68fe015e138b1b179045b6d13495aa69906be76c"
+  },
+  {
+   "check": "deterministic:processed/entity_mapping_reviews.json",
+   "passed": true,
+   "main_sha256": "d36dbde8075a6171fa2e2a2c77c52817e47249b3b22230251ac7c689f32aaa6f",
+   "clean_sha256": "d36dbde8075a6171fa2e2a2c77c52817e47249b3b22230251ac7c689f32aaa6f"
+  },
+  {
+   "check": "deterministic:processed/event_review_candidates.json",
+   "passed": true,
+   "main_sha256": "b99536ffff627a7f5b78b7d879b520bfcfd439831d6ba2c05ca560ee728d42e0",
+   "clean_sha256": "b99536ffff627a7f5b78b7d879b520bfcfd439831d6ba2c05ca560ee728d42e0"
+  },
+  {
+   "check": "deterministic:processed/reviewed_events.json",
+   "passed": true,
+   "main_sha256": "f3acffcb0ccde6ea03f268dfe80eab606459432eb097d54bedd1d547f550764c",
+   "clean_sha256": "f3acffcb0ccde6ea03f268dfe80eab606459432eb097d54bedd1d547f550764c"
+  },
+  {
+   "check": "deterministic:processed/event_review_application.json",
+   "passed": true,
+   "main_sha256": "39b7f396c3988b8f7e437b0098976e64774bb6774d7e9ff91468becd0f41b2ac",
+   "clean_sha256": "39b7f396c3988b8f7e437b0098976e64774bb6774d7e9ff91468becd0f41b2ac"
+  },
+  {
+   "check": "deterministic:graphs/graph.json",
+   "passed": true,
+   "main_sha256": "2fcd9a726b8787c44d309e2b3cb2d92ac3ab81106cedefe3a4701ab966e5f7a5",
+   "clean_sha256": "2fcd9a726b8787c44d309e2b3cb2d92ac3ab81106cedefe3a4701ab966e5f7a5"
+  },
+  {
+   "check": "deterministic:indices/chunk_entities.json",
+   "passed": true,
+   "main_sha256": "b022e76dc90b5ef6aa2eb00227135008336cef8acdf5c2b45117b555c39fcf2e",
+   "clean_sha256": "b022e76dc90b5ef6aa2eb00227135008336cef8acdf5c2b45117b555c39fcf2e"
+  },
+  {
+   "check": "deterministic:indices/retrieval_config.json",
+   "passed": true,
+   "main_sha256": "923eb1a3538d0eea16f9f0640e41bd1245682b69f40ca47ae8f2e542cc14d884",
+   "clean_sha256": "923eb1a3538d0eea16f9f0640e41bd1245682b69f40ca47ae8f2e542cc14d884"
+  },
+  {
+   "check": "deterministic:qa/answers.json",
+   "passed": true,
+   "main_sha256": "a859b93ca6fc37dbaa5e4019427097f7bbbc3c3723715fd932566880a77cc272",
+   "clean_sha256": "a859b93ca6fc37dbaa5e4019427097f7bbbc3c3723715fd932566880a77cc272"
+  },
+  {
+   "check": "deterministic:reports/report.json",
+   "passed": true,
+   "main_sha256": "c24c212c09bb5dcffd683714ab7cc97db489c29c652ff589370049f853cf7206",
+   "clean_sha256": "c24c212c09bb5dcffd683714ab7cc97db489c29c652ff589370049f853cf7206"
+  },
+  {
+   "check": "embedding_vectors_equal",
+   "passed": true
+  },
+  {
+   "check": "deterministic:extraction_business",
+   "passed": true
+  },
+  {
+   "check": "twenty_scoped_predictions_equal",
+   "passed": true
+  },
+  {
+   "check": "question_packets_bound_to_current_run_and_source",
+   "passed": true
+  },
+  {
+   "check": "zero_human_answer_judgements",
+   "passed": true
+  },
+  {
+   "check": "clean_input_copy_honest",
+   "passed": true
+  },
+  {
+   "check": "clean_copied_optional:financial_reviews",
+   "passed": true
+  },
+  {
+   "check": "clean_copied_optional:evaluation_inputs",
+   "passed": true
+  },
+  {
+   "check": "clean_copied_referenced:acceptance_questions",
+   "passed": true
+  },
+  {
+   "check": "clean_copied_referenced:development_questions",
+   "passed": true
+  },
+  {
+   "check": "accepted_overlap_suppliers_insufficient",
+   "passed": true
+  },
+  {
+   "check": "accepted_overlap_customers_insufficient",
+   "passed": true
+  },
+  {
+   "check": "old_snapshot_unchanged:demo_run_001",
+   "passed": true
+  },
+  {
+   "check": "old_snapshot_unchanged:demo_run_002",
+   "passed": true
+  },
+  {
+   "check": "old_snapshot_unchanged:battery_core_verify_002",
+   "passed": true
+  },
+  {
+   "check": "protected_file:requirements-industry.lock.txt",
+   "passed": true
+  },
+  {
+   "check": "protected_file:config/industry/acceptance_v2.json",
+   "passed": true
+  },
+  {
+   "check": "minimal_actually_fails",
+   "passed": true
+  },
+  {
+   "check": "full_actually_fails",
+   "passed": true
+  }
+ ],
+ "source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "normalization": "Run/report IDs, generation timestamps and measured timings excluded. Extraction corpus envelope hash is verified against each own run separately; all sample text, predictions, metrics, counts and strata compared. Other business values retained.",
+ "overlaps": {
+  "suppliers": {
+   "company_ids": [
+    "CATL",
+    "BYD"
+   ],
+   "kind": "suppliers",
+   "counterparties": [],
+   "status": "insufficient",
+   "filters": {
+    "available_by": "2025-08-30T23:59:59.999999+08:00"
+   },
+   "note": "共同对象是结构线索，不据此自动认定竞争或批准关系"
+  },
+  "customers": {
+   "company_ids": [
+    "CATL",
+    "BYD"
+   ],
+   "kind": "customers",
+   "counterparties": [],
+   "status": "insufficient",
+   "filters": {
+    "available_by": "2025-08-30T23:59:59.999999+08:00"
+   },
+   "note": "共同对象是结构线索，不据此自动认定竞争或批准关系"
+  }
+ },
+ "main": {
+  "run_id": "battery_offline_verify_001",
+  "schema_version": "2.0.0",
+  "industry_id": "battery",
+  "company_ids": [
+   "CATL",
+   "BYD",
+   "CALB",
+   "EVE",
+   "GOTION"
+  ],
+  "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+  "timezone": "Asia/Shanghai",
+  "report_periods": [
+   "2023",
+   "2024",
+   "2025H1"
+  ],
+  "comparison_scope": "consolidated_group",
+  "build_mode": "offline",
+  "document_manifest_hash": "9bb54e312ee4ec75fb9e26bc2b33272e1d1d26fe32d8c30bea58e4d9187fbce6",
+  "financial_data_hash": "40219a260219020582e916157173a53ee7879ed72b780c70a07a3f2a40dd5e81",
+  "dictionary_hash": "7275511188e6d87be6e690266312bee604475d3776868ae34ee3b5899bcae6b3",
+  "reviewed_relations_hash": "ed7e6741c077c0e84c5f70ce122293d54d67fe0180ed855cdb2435e639d4a5d2",
+  "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "parser_version": "real-local-v2.2-html-scope",
+  "chunker_version": "source-locator-v2.1",
+  "embedding_model_id": "BAAI/bge-small-zh-v1.5",
+  "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "embedding_files_hash": "cb886ab10fe3e65e53a33195f0905b08aa49eb1779fb8bc30c9d26557b6e3983",
+  "retrieval_config": {
+   "bm25": 0.35,
+   "embedding": {
+    "batch_size": 64,
+    "max_seq_length": 512,
+    "query_instruction": "为这个句子生成表示以用于检索相关文章："
+   },
+   "entity_match": 0.15,
+   "semantic": 0.35,
+   "source_quality": 0.1,
+   "time_relevance": 0.05
+  },
+  "prompt_version": "qa-evidence-bound-v1",
+  "report_template_version": "battery-report-template-v2-policy",
+  "configured_model": null,
+  "created_at": "2026-10-29T19:22:14.956233+08:00",
+  "run_status": "completed",
+  "acceptance_profile": "verification",
+  "acceptance_config_hash": "42a623f17a6267aa9fb705a3860912df8b422b65722ef20278f0b068a1df7725",
+  "supplemental_inputs_hash": "ad279746de0b8131bc055baa7f9e4033f55b19c60958441c000d294d98a78f3f"
+ },
+ "clean": {
+  "run_id": "offline_clean_verify_001",
+  "schema_version": "2.0.0",
+  "industry_id": "battery",
+  "company_ids": [
+   "CATL",
+   "BYD",
+   "CALB",
+   "EVE",
+   "GOTION"
+  ],
+  "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+  "timezone": "Asia/Shanghai",
+  "report_periods": [
+   "2023",
+   "2024",
+   "2025H1"
+  ],
+  "comparison_scope": "consolidated_group",
+  "build_mode": "offline",
+  "document_manifest_hash": "9bb54e312ee4ec75fb9e26bc2b33272e1d1d26fe32d8c30bea58e4d9187fbce6",
+  "financial_data_hash": "40219a260219020582e916157173a53ee7879ed72b780c70a07a3f2a40dd5e81",
+  "dictionary_hash": "7275511188e6d87be6e690266312bee604475d3776868ae34ee3b5899bcae6b3",
+  "reviewed_relations_hash": "ed7e6741c077c0e84c5f70ce122293d54d67fe0180ed855cdb2435e639d4a5d2",
+  "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "parser_version": "real-local-v2.2-html-scope",
+  "chunker_version": "source-locator-v2.1",
+  "embedding_model_id": "BAAI/bge-small-zh-v1.5",
+  "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+  "embedding_files_hash": "cb886ab10fe3e65e53a33195f0905b08aa49eb1779fb8bc30c9d26557b6e3983",
+  "retrieval_config": {
+   "bm25": 0.35,
+   "embedding": {
+    "batch_size": 64,
+    "max_seq_length": 512,
+    "query_instruction": "为这个句子生成表示以用于检索相关文章："
+   },
+   "entity_match": 0.15,
+   "semantic": 0.35,
+   "source_quality": 0.1,
+   "time_relevance": 0.05
+  },
+  "prompt_version": "qa-evidence-bound-v1",
+  "report_template_version": "battery-report-template-v2-policy",
+  "configured_model": null,
+  "created_at": "2026-10-29T19:49:46.629598+08:00",
+  "run_status": "completed",
+  "acceptance_profile": "verification",
+  "acceptance_config_hash": "42a623f17a6267aa9fb705a3860912df8b422b65722ef20278f0b068a1df7725",
+  "supplemental_inputs_hash": "6173afbcc9e55e481ff013547b0d31f68f34e0e8b1000db141512c3e2a2eb147"
+ }
+}

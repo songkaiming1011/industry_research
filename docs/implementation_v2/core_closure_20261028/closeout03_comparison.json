@@ -1,0 +1,145 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "same_frozen_code",
+   "passed": true
+  },
+  {
+   "check": "completed_verification",
+   "passed": true
+  },
+  {
+   "check": "battery_core_verify_002:canonical_acceptance",
+   "passed": true
+  },
+  {
+   "check": "battery_core_verify_002:ten_successful_stages",
+   "passed": true
+  },
+  {
+   "check": "core_clean_verify_002:canonical_acceptance",
+   "passed": true
+  },
+  {
+   "check": "core_clean_verify_002:ten_successful_stages",
+   "passed": true
+  },
+  {
+   "check": "deterministic:processed/sources.json",
+   "passed": true,
+   "normalized_sha256_a": "2ebf80bc605b0e024a23787009db6ce9febc403382e99c63ab389ba630547308",
+   "normalized_sha256_b": "2ebf80bc605b0e024a23787009db6ce9febc403382e99c63ab389ba630547308"
+  },
+  {
+   "check": "deterministic:processed/chunks.json",
+   "passed": true,
+   "normalized_sha256_a": "7a19b24e762d346abad7dcf72d27092ab1e1a5f876c25b0d63f1fdadd76b94c0",
+   "normalized_sha256_b": "7a19b24e762d346abad7dcf72d27092ab1e1a5f876c25b0d63f1fdadd76b94c0"
+  },
+  {
+   "check": "deterministic:processed/entities.json",
+   "passed": true,
+   "normalized_sha256_a": "fda8ddf587aa2faa88157ef1735c0890901f8b3fe5418c2bd3626a7a5a434cb5",
+   "normalized_sha256_b": "fda8ddf587aa2faa88157ef1735c0890901f8b3fe5418c2bd3626a7a5a434cb5"
+  },
+  {
+   "check": "deterministic:processed/relations.json",
+   "passed": true,
+   "normalized_sha256_a": "14b9e02ae7b12a44adbf24897911d15fe97d115d481197b1448cf16786e83047",
+   "normalized_sha256_b": "14b9e02ae7b12a44adbf24897911d15fe97d115d481197b1448cf16786e83047"
+  },
+  {
+   "check": "deterministic:processed/relation_evidence.json",
+   "passed": true,
+   "normalized_sha256_a": "aa05a2ffdbd1a0ffb30d71c5ca82f4ffc0e4cb42b43672652e94bdef6cbfa234",
+   "normalized_sha256_b": "aa05a2ffdbd1a0ffb30d71c5ca82f4ffc0e4cb42b43672652e94bdef6cbfa234"
+  },
+  {
+   "check": "deterministic:processed/events.json",
+   "passed": true,
+   "normalized_sha256_a": "a5e9cef715436df0ed87518ffe642f122cf3cb71ac94bf77fc7fbc82b79e2f64",
+   "normalized_sha256_b": "a5e9cef715436df0ed87518ffe642f122cf3cb71ac94bf77fc7fbc82b79e2f64"
+  },
+  {
+   "check": "deterministic:processed/event_evidence.json",
+   "passed": true,
+   "normalized_sha256_a": "bd0602dc9bbe20010bee5399b2c0866cee30c53a307c3ab55da3f6ee180238ec",
+   "normalized_sha256_b": "bd0602dc9bbe20010bee5399b2c0866cee30c53a307c3ab55da3f6ee180238ec"
+  },
+  {
+   "check": "deterministic:processed/metrics.json",
+   "passed": true,
+   "normalized_sha256_a": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "normalized_sha256_b": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "check": "deterministic:processed/financial_reviews.json",
+   "passed": true,
+   "normalized_sha256_a": "7fd13f30b249325aa694a8f69a8a21dab935424ff72f85d921ab7d27897346c5",
+   "normalized_sha256_b": "7fd13f30b249325aa694a8f69a8a21dab935424ff72f85d921ab7d27897346c5"
+  },
+  {
+   "check": "deterministic:processed/financial_comparisons.json",
+   "passed": true,
+   "normalized_sha256_a": "e222e7f0525593657560995a3ca940af1075175b576faceaf7a328dd230149ed",
+   "normalized_sha256_b": "e222e7f0525593657560995a3ca940af1075175b576faceaf7a328dd230149ed"
+  },
+  {
+   "check": "deterministic:processed/research_scores.json",
+   "passed": true,
+   "normalized_sha256_a": "7ffe036577b0381b60f26308b7db099f9e6e871c97b9d67ca1001a0d4ec7e1c2",
+   "normalized_sha256_b": "7ffe036577b0381b60f26308b7db099f9e6e871c97b9d67ca1001a0d4ec7e1c2"
+  },
+  {
+   "check": "deterministic:graphs/graph.json",
+   "passed": true,
+   "normalized_sha256_a": "2fcd9a726b8787c44d309e2b3cb2d92ac3ab81106cedefe3a4701ab966e5f7a5",
+   "normalized_sha256_b": "2fcd9a726b8787c44d309e2b3cb2d92ac3ab81106cedefe3a4701ab966e5f7a5"
+  },
+  {
+   "check": "deterministic:indices/chunk_entities.json",
+   "passed": true,
+   "normalized_sha256_a": "b022e76dc90b5ef6aa2eb00227135008336cef8acdf5c2b45117b555c39fcf2e",
+   "normalized_sha256_b": "b022e76dc90b5ef6aa2eb00227135008336cef8acdf5c2b45117b555c39fcf2e"
+  },
+  {
+   "check": "deterministic:indices/retrieval_config.json",
+   "passed": true,
+   "normalized_sha256_a": "923eb1a3538d0eea16f9f0640e41bd1245682b69f40ca47ae8f2e542cc14d884",
+   "normalized_sha256_b": "923eb1a3538d0eea16f9f0640e41bd1245682b69f40ca47ae8f2e542cc14d884"
+  },
+  {
+   "check": "deterministic:qa/answers.json",
+   "passed": true,
+   "normalized_sha256_a": "3771d2df0270a1985aa89a7d0a0fc005c582e9e808538de1da99b8e738b13190",
+   "normalized_sha256_b": "3771d2df0270a1985aa89a7d0a0fc005c582e9e808538de1da99b8e738b13190"
+  },
+  {
+   "check": "deterministic:reports/report.json",
+   "passed": true,
+   "normalized_sha256_a": "b3c50aaec4bd9d6500e87b6c8d6475d3908c91226ab3bd7f3cb8a2c8dab714a6",
+   "normalized_sha256_b": "b3c50aaec4bd9d6500e87b6c8d6475d3908c91226ab3bd7f3cb8a2c8dab714a6"
+  },
+  {
+   "check": "same_embedding_vectors",
+   "passed": true
+  },
+  {
+   "check": "same_scoped_question_predictions",
+   "passed": true
+  },
+  {
+   "check": "question_packets_bound_to_each_run",
+   "passed": true
+  },
+  {
+   "check": "no_question_judgements_fabricated",
+   "passed": true
+  }
+ ],
+ "code_version": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "normalization": "Only run/report IDs, report generation timestamp and measured timing fields excluded; business values, evidence and formulas retained.",
+ "fresh_install_this_round": false,
+ "environment": "Previously installed locked .venv-industry-r10, versions rechecked, new empty run output"
+}

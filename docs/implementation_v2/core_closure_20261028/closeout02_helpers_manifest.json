@@ -1,0 +1,20 @@
+{
+ "files": [
+  {
+   "path": "run_closeout02.py",
+   "sha256": "4ce583e7c021b759afb62f06cd206e2fee780904b7221b9dfe1124b5cbcebebd"
+  },
+  {
+   "path": "run_checks_closeout02.py",
+   "sha256": "59996e0de2e8366f1f680a6795c367f5605e24a9036a5a6055987a3eab9534e6"
+  },
+  {
+   "path": "rebuild_clean_closeout02.py",
+   "sha256": "2188411fa6914c9183e77e63b703052b90e2c9a3f07c57951a9686b553637a0d"
+  },
+  {
+   "path": "register_closeout02_task.ps1",
+   "sha256": "14269025514a6b7028afb26f1c3da47ecb3ff9fc5a4eb8918831cc6ff887aaa9"
+  }
+ ]
+}

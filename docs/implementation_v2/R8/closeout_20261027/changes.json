@@ -1,0 +1,27 @@
+{
+  "scope": "R8 closeout only",
+  "files": [
+    {
+      "path": "industry_reporting/qa_engine.py",
+      "before_sha256": "8643142d86d9cd0e5bcca5b28ce3c7c8576c8ba97765674474bbd6de2d089463",
+      "after_sha256": "191d12fbdee9bcfa7c5e6a3f75fe68d158a92e7f790e61c3e0da3d7543cf9971"
+    },
+    {
+      "path": "industry_reporting/report_builder.py",
+      "before_sha256": "1aea5f1334273deeb42ed42f2ec6c3ecd14d2399162f19ffe013975c484dcb70",
+      "after_sha256": "2f7ce278e64309e27f99ff8d5b85d42b194424ac7e7e1337f5768bee406abc54"
+    },
+    {
+      "path": "industry_reporting/report_render.py",
+      "before_sha256": "7e187351310cf7ad4b0839667edcc5080767fdc1d22bd69bf0cd70dd86f3799b",
+      "after_sha256": "024d51c7c94da5eb444009ffbff34c627b724d1e0385bd24b9048b11e5061dd2"
+    },
+    {
+      "path": "tests/industry/test_r8_report.py",
+      "before_sha256": "d2629d991a90afac725b1ac2ae04b47f5f76fa2e32c17a6988656415d8a4ace4",
+      "after_sha256": "abc3cc9c0073ead47d1d1f4ac6229f895223444099bf556c403d877a5c091b1e"
+    }
+  ],
+  "dependency_lock_modified": false,
+  "acceptance_threshold_modified": false
+}

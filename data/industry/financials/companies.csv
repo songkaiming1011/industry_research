@@ -1,0 +1,6 @@
+﻿company_id,company_name,stock_code,aliases,industry_id,company_type,description,source_count
+CATL,宁德时代,300750,"[""宁德时代"", ""CATL"", ""时代新能源"", ""Contemporary Amperex""]",battery,上市公司,全球动力电池龙头企业，主要产品为磷酸铁锂电池和三元锂电池,0
+BYD,比亚迪,002594,"[""比亚迪"", ""BYD"", ""Build Your Dreams""]",battery,上市公司,新能源汽车和电池制造商，垂直整合的产业链布局,0
+CALB,中创新航,03931.HK,"[""中创新航"", ""CALB"", ""中航锂电""]",battery,上市公司,动力电池制造商，三元和磷酸铁锂产品线齐全,0
+EVE,亿纬锂能,300014,"[""亿纬锂能"", ""EVE Energy"", ""亿纬""]",battery,上市公司,锂电池制造商，消费电池和动力电池双业务,0
+GOTION,国轩高科,002074,"[""国轩高科"", ""Gotion High-tech"", ""国轩""]",battery,上市公司,动力电池制造商，磷酸铁锂电池为主要产品,0

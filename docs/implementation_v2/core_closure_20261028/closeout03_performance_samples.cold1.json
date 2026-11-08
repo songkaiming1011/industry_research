@@ -1,0 +1,36 @@
+{
+ "initialization_seconds": 30.650376599999618,
+ "samples": [
+  {
+   "sample": 1,
+   "question": "宁德时代主要产品有哪些？",
+   "search_seconds": 0.09049270000014076,
+   "qa_seconds": 0.04531799999949726,
+   "report_seconds": 0.80137459999969,
+   "evidence_ids": [
+    "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+    "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+    "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+    "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+    "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+   ],
+   "answer_status": "evidence_retrieved_unconfirmed",
+   "execution": {
+    "run_id": "battery_core_verify_002",
+    "requested_mode": "offline",
+    "effective_mode": "local_template",
+    "requested_model": null,
+    "effective_model": null,
+    "cache_hit": false,
+    "fallback_reason": null,
+    "generation": "local_template"
+   },
+   "report_id": "report_ad84891a9184042f993c"
+  }
+ ],
+ "documents": 33,
+ "chunks": 16127,
+ "run_id": "battery_core_verify_002",
+ "profile": "verification",
+ "model": "BAAI/bge-small-zh-v1.5"
+}

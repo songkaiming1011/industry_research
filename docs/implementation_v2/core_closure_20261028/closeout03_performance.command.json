@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/benchmark_industry.py",
+    "--config",
+    "config/industry/battery_core_verification.json",
+    "--run-id",
+    "battery_core_verify_002",
+    "--samples",
+    "20",
+    "--cold-samples",
+    "3",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\closeout03_performance_samples.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 133.672
+}

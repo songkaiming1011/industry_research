@@ -1,0 +1,16 @@
+﻿{
+    "document":  "docs/方向一_项目全景与搭档接力说明_20261102.md",
+    "document_sha256":  "98ee307a3ae31bd23e34d142563f503a2d2e12a7e7b46e6c60ba7cd97b4a6c18",
+    "lines":  683,
+    "characters":  29904,
+    "local_links_checked":  33,
+    "broken_links":  [
+
+                     ],
+    "code_fences":  14,
+    "paired_code_fences":  true,
+    "passed":  true,
+    "business_code_modified":  false,
+    "regression_rerun":  false,
+    "network_executed":  false
+}

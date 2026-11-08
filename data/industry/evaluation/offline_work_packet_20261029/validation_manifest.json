@@ -1,0 +1,22 @@
+{
+ "schema_version": "2.0.0",
+ "input_set_version": "offline_work_packet_20261029",
+ "inputs": {
+  "extraction_labels": {
+   "path": "evaluation/offline_work_packet_20261029/extraction_labels.json",
+   "sha256": "66bd159f7e3a75da22bf759f00448490c577ead30245e8015df8e4a332b0cd5c"
+  },
+  "answer_reviews": {
+   "path": "evaluation/offline_work_packet_20261029/answer_reviews.json",
+   "sha256": "3b78d49e518419c1712a5178b5c9b4ddfbaf799aad95b509767b2f2ee2a43c46"
+  },
+  "report_reviews": {
+   "path": "evaluation/offline_work_packet_20261029/report_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  },
+  "browser_reviews": {
+   "path": "evaluation/offline_work_packet_20261029/browser_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  }
+ }
+}

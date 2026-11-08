@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/industry_pipeline.py",
+    "build",
+    "--config",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\durable_clean_research.json",
+    "--run-id",
+    "core_clean_verify_001"
+  ],
+  "exit_code": 1073807364,
+  "elapsed_seconds": 2475.046
+}

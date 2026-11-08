@@ -1,0 +1,14 @@
+{
+  "observations": [
+    {
+      "path": "docs/implementation_v2/R8/preview/report_09de51d9e715e85c9265_card.md",
+      "run_id": "battery_r8_verify_001",
+      "contains_heading_excerpt": true,
+      "risk_lines": [
+        "- **风险**：主要控股参股公司情况说明 亿纬动力、亿纬亚洲的上述财务数据是来源于其合并报表，已合并其子公司的财务数据。 九、公司控制的结构化主体情况 □适用不适用 十、公司面临的风险和应对措施…[^5]",
+        "- **风险**：风险：1、市场风险：期货、远期合约及其他衍生产品行情变动幅度较大，可能产生价格波动风险，造成 套期保值损失；2、系统风险：全球性经济影响导致金融系统风险；3、违约风险：由于对手出现…[^6]"
+      ]
+    }
+  ],
+  "conclusion": "Prior preview is not evidence that final exported risks are corrected. Inspect final run exports separately."
+}

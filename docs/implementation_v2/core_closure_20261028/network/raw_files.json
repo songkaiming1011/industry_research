@@ -1,0 +1,95 @@
+{
+ "files": [
+  {
+   "path": "raw/battery_standard_2025_download.html",
+   "bytes": 24702,
+   "sha256": "210bb18d1189ca45afae1f592b337fe37af7b0fdc39befab7ae36c6578619c00"
+  },
+  {
+   "path": "raw/battery_standard_2025_meta.html",
+   "bytes": 24702,
+   "sha256": "210bb18d1189ca45afae1f592b337fe37af7b0fdc39befab7ae36c6578619c00"
+  },
+  {
+   "path": "raw/hlbe_lithium_2024_page.html",
+   "bytes": 17469,
+   "sha256": "0bd18cbb3be761ac81da146215a543c460a69fa9e61adbe163ca3afbb6ebd305"
+  },
+  {
+   "path": "raw/hlbe_lithium_2024_pdf.pdf",
+   "bytes": 237921,
+   "sha256": "5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0"
+  },
+  {
+   "path": "raw/mee_action_2024_page.html",
+   "bytes": 65875,
+   "sha256": "62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2"
+  },
+  {
+   "path": "raw/mee_carbon_2024_page.html",
+   "bytes": 48953,
+   "sha256": "2be89dd0dd020fdc9bbc99e16116e44384e1bb962b9ef71b690fe725dbc881dc"
+  },
+  {
+   "path": "raw/mee_carbon_2024_pdf.pdf",
+   "bytes": 675776,
+   "sha256": "8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a"
+  },
+  {
+   "path": "raw/mof_tax_nev_2023_page.html",
+   "bytes": 16478,
+   "sha256": "e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4"
+  },
+  {
+   "path": "raw/mofcom_energy_2024_page.html",
+   "bytes": 24411,
+   "sha256": "1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32"
+  },
+  {
+   "path": "raw/mofcom_lithium_2024_page.html",
+   "bytes": 11422,
+   "sha256": "d6742ce512da32d83937f373ffdfbf22ae2b75a1281426d7f2300744d0f8e701"
+  },
+  {
+   "path": "raw/ndrc_storage_2021_page.html",
+   "bytes": 18314,
+   "sha256": "0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb"
+  },
+  {
+   "path": "raw/ndrc_storage_2021_pdf.pdf",
+   "bytes": 237101,
+   "sha256": "7bed8be1f9c891dfd996df22f5b6714f519c8cbe4b0e9b1ce9f16ba57001781e"
+  },
+  {
+   "path": "raw/ndrc_storage_2022_page.html",
+   "bytes": 7367,
+   "sha256": "aec9b8848daeaa5cbf007b49bbf5db892cbfe01d99ee643ca3fce576a5971fe9"
+  },
+  {
+   "path": "raw/ndrc_storage_2022_pdf.pdf",
+   "bytes": 479750,
+   "sha256": "a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee"
+  },
+  {
+   "path": "raw/nea_dispatch_2024_page.html",
+   "bytes": 13052,
+   "sha256": "f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c"
+  },
+  {
+   "path": "raw/nea_energy_2024_doc.doc",
+   "bytes": 56320,
+   "sha256": "efe9112242dd46ca76329ec7c603672146dea17c78f596d0ecb8f6aa24ca3668"
+  },
+  {
+   "path": "raw/nea_energy_2024_page.html",
+   "bytes": 6572,
+   "sha256": "81fdaf200fb9b02776c5d2a73734ce2123d293845ace0d392d5edbdd09eac496"
+  },
+  {
+   "path": "raw/tax_nev_2023_page.html",
+   "bytes": 41992,
+   "sha256": "59334b76a6a7e82aa4a30e21f056c7d24fb6e8290efac83f14fb765319b1a624"
+  }
+ ],
+ "note": "Archive files are not independent-source or full-text acquisition counts."
+}

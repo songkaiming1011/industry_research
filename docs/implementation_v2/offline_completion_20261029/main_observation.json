@@ -1,0 +1,43 @@
+{
+ "scope": "published main observation; independent rebuild still pending",
+ "run_id": "battery_offline_verify_001",
+ "mapping_occurrences": 12732,
+ "extraction_samples": 396,
+ "strata": {
+  "ambiguous": {
+   "labeled": 0,
+   "sampled": 13
+  },
+  "candidate": {
+   "labeled": 0,
+   "sampled": 212
+  },
+  "event_candidate": {
+   "labeled": 0,
+   "sampled": 134
+  },
+  "negated": {
+   "labeled": 0,
+   "sampled": 12
+  },
+  "normal": {
+   "labeled": 0,
+   "sampled": 13
+  },
+  "planned": {
+   "labeled": 0,
+   "sampled": 12
+  }
+ },
+ "labeled_sentences": 0,
+ "metrics": 0,
+ "report_state": "draft",
+ "report_id": "report_d84dc8353d1ef2e7af55",
+ "policy_backgrounds": 8,
+ "knowledge_review_integrity": {
+  "detail": null,
+  "status": "passed",
+  "threshold": 1,
+  "value": 1
+ }
+}

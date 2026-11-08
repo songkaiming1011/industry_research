@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/industry/test_r8_report.py",
+    "-m",
+    "not online",
+    "-q",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "exit_code": 0
+}

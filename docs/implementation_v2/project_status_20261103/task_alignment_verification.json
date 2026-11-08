@@ -1,0 +1,22 @@
+﻿{
+    "overview":  "docs/方向一_项目进展与功能架构说明_20261103.md",
+    "overview_sha256":  "b316733bb22296f474977396ac32813eeada9e6be71a3aa11e95cd352b5d3457",
+    "assignments":  "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md",
+    "assignments_sha256":  "94dc41298a55526e0ce0fc851cf5c7c8d53f47090bd0884810d0c33492a12321",
+    "assignment_task_count":  30,
+    "mapped_unique_tasks":  30,
+    "missing_tasks":  [
+
+                      ],
+    "unknown_tasks":  [
+
+                      ],
+    "local_links_checked":  12,
+    "broken_links":  [
+
+                     ],
+    "priority_and_milestone_numbering_disambiguated":  true,
+    "assignments_modified":  false,
+    "production_code_modified":  false,
+    "passed":  true
+}

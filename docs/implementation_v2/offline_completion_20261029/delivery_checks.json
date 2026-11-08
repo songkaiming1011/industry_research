@@ -1,0 +1,340 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "no_previous_source_deleted",
+   "passed": true
+  },
+  {
+   "check": "unchanged:config/industry/acceptance_v2.json",
+   "passed": true
+  },
+  {
+   "check": "unchanged:requirements-industry.lock.txt",
+   "passed": true
+  },
+  {
+   "check": "old_multifactor_source_unchanged",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/generated_reports/audit_report.html",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/generated_reports/audit_report.md",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/generated_reports/audit_summary.md",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/legacy_integration.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/legacy_pit_unit_tests.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/legacy_pytest_collection.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_1_build_industry_dataset.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_2_build_document_chunks.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_3_extract_industry_relations.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_4_build_knowledge_graph.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_5_build_industry_retrieval_index.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_6_build_financial_analysis.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_7_build_research_qa.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/rebuild_8_build_report_system.py.log",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/results.json",
+   "passed": true
+  },
+  {
+   "check": "audit:docs/audit_20261022/retrieval_logs/retrieval_log_20261022.jsonl",
+   "passed": true
+  },
+  {
+   "check": "previous_snapshot_integrity:demo_run_001",
+   "passed": true
+  },
+  {
+   "check": "previous_snapshot_integrity:demo_run_002",
+   "passed": true
+  },
+  {
+   "check": "source_frozen",
+   "passed": true
+  },
+  {
+   "check": "completed_verification_only",
+   "passed": true
+  },
+  {
+   "check": "acceptance_passed",
+   "passed": true
+  },
+  {
+   "check": "frozen_validation_inputs",
+   "passed": true
+  },
+  {
+   "check": "ten_successful_stages",
+   "passed": true
+  },
+  {
+   "check": "export:report_d84dc8353d1ef2e7af55.html",
+   "passed": true
+  },
+  {
+   "check": "export:report_d84dc8353d1ef2e7af55.md",
+   "passed": true
+  },
+  {
+   "check": "export:report_d84dc8353d1ef2e7af55_card.md",
+   "passed": true
+  },
+  {
+   "check": "original_hash:BYD_2023_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:BYD_2024_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CALB_2023_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CALB_2024_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CATL_2023_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CATL_2024_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:EVE_2023_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:EVE_2024_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:GOTION_2023_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:GOTION_2024_annual",
+   "passed": true
+  },
+  {
+   "check": "original_hash:BYD_2023_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:BYD_2024_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:BYD_2025_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CALB_2023_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CALB_2024_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CALB_2025_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CATL_2023_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CATL_2024_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:CATL_2025_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:EVE_2023_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:EVE_2024_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:EVE_2025_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:GOTION_2023_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:GOTION_2024_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:GOTION_2025_half_year",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_STORAGE_GUIDANCE_2021",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_LITHIUM_RULES_2024",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_STORAGE_DISPATCH_2024",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_CARBON_FOOTPRINT_2024",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_ENERGY_GUIDANCE_2024",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_ENERGY_CARBON_ACTION_2024",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_NEV_PURCHASE_TAX_2023",
+   "passed": true
+  },
+  {
+   "check": "original_hash:POL_STORAGE_PLAN_2022",
+   "passed": true
+  },
+  {
+   "check": "cutoff",
+   "passed": true
+  },
+  {
+   "check": "report_run",
+   "passed": true
+  }
+ ],
+ "code_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "changed_source": [
+  "industry_core/dashboard_service.py",
+  "industry_core/run_validator.py",
+  "industry_evaluation/extraction.py",
+  "industry_evaluation/retrieval.py",
+  "industry_evaluation/runner.py",
+  "industry_finance/calculations.py",
+  "industry_reporting/claim_validator.py",
+  "industry_reporting/qa_engine.py",
+  "industry_reporting/report_builder.py",
+  "industry_reporting/report_render.py",
+  "industry_reporting/stages.py",
+  "ingestion/document_processor.py",
+  "ingestion/real_parsers.py",
+  "ingestion/versions.py",
+  "knowledge/entity_linker.py",
+  "knowledge/event_extractor.py",
+  "knowledge/graph_queries.py",
+  "knowledge/relation_extractor.py",
+  "knowledge/source_context.py",
+  "knowledge/stages.py",
+  "retrieval/search_engine.py",
+  "retrieval/stages.py",
+  "scripts/prepare_industry_rebuild.py",
+  "scripts/prepare_industry_reviews.py"
+ ],
+ "added_source": [
+  "config/industry/battery_core_verification.json",
+  "industry_core/local_inputs.py",
+  "industry_evaluation/qa_experiment.py",
+  "industry_evaluation/quality_targets.py",
+  "industry_evaluation/work_packets.py",
+  "knowledge/object_reviews.py",
+  "scripts/export_industry_delivery.py",
+  "scripts/replay_industry_questions.py",
+  "scripts/review_industry_objects.py",
+  "tests/industry/test_core_experiment_accept.py",
+  "tests/industry/test_core_html_article_scope.py",
+  "tests/industry/test_core_qa_growth.py",
+  "tests/industry/test_core_question_experiment.py",
+  "tests/industry/test_core_structured_scope.py",
+  "tests/industry/test_offline_completion.py",
+  "tests/industry/test_offline_packets_and_queries.py"
+ ],
+ "run_id": "battery_offline_verify_001",
+ "profile": "verification",
+ "cutoff_confirmation": "user_declined_confirmation_verification_only",
+ "sources": 33,
+ "chunks": 16127,
+ "relations": 110,
+ "human_approved_relations": 0,
+ "events": 65,
+ "metrics": 0,
+ "verified_metrics": 0,
+ "exports": {
+  "report_d84dc8353d1ef2e7af55.html": {
+   "bytes": 64943,
+   "sha256": "1b70db29bef99a476e928cda626cc1b66c4e89a81ecafa0b378b09e47822c3a0"
+  },
+  "report_d84dc8353d1ef2e7af55.md": {
+   "bytes": 32479,
+   "sha256": "029b70696f119dfbc1df724e8e07a795d160a676ad92109037d97f2478b56fb9"
+  },
+  "report_d84dc8353d1ef2e7af55_card.md": {
+   "bytes": 2532,
+   "sha256": "647284767c90bc2e2a3d5eb823dfaf312b6ef955a30341a219c1bbded9f5dca2"
+  }
+ },
+ "human_summary": {
+  "independent_report_reviewers": 0,
+  "mean_report_rating": null,
+  "unresolved_critical_errors": []
+ },
+ "online": "not_run"
+}

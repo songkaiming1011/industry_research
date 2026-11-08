@@ -1,0 +1,50 @@
+{
+ "passed": true,
+ "local_links_checked": 76,
+ "missing_links": [],
+ "document_key_pattern_findings": [],
+ "supporting_document_hashes_match": true,
+ "export_hashes_match": true,
+ "old_snapshots_preserved": true,
+ "lock_and_thresholds_unchanged": true,
+ "source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "documents": [
+  {
+   "path": "docs/implementation_v2/offline_completion_20261029/八项离线补充实施与验收报告.md",
+   "sha256": "b6d643e07b0be8c561bb556c43ddc1b3bb3ba0e5c6c002d0db05422407fdb6c1",
+   "bytes": 12989
+  },
+  {
+   "path": "docs/implementation_v2/offline_completion_20261029/操作与核对指南.md",
+   "sha256": "ff6a2f4e8d0be15aa2123fda0523184efc15e478ab1ce81e9dc3882bcf26f0f9",
+   "bytes": 4751
+  },
+  {
+   "path": "docs/implementation_v2/offline_completion_20261029/运行恢复指南.md",
+   "sha256": "143f34b890d19c90219096025d77d8579b6d94b1eaea8830c7cab004ad837fce",
+   "bytes": 2088
+  },
+  {
+   "path": "docs/implementation_v2/offline_completion_20261029/后续输入与阈值版本提案.md",
+   "sha256": "8faaa19f10b244100869d04ec17ea909d71c9f53af19cdff1e39b3fca14621e7",
+   "bytes": 3197
+  },
+  {
+   "path": "docs/implementation_v2/README.md",
+   "sha256": "649036893e9fdd640e55620125e09ad1a01263b0710e9cc1ccab1ae3a945a0da",
+   "bytes": 10440
+  },
+  {
+   "path": "docs/方向一_R1-R10未完成事项与后续执行方案_20261028.md",
+   "sha256": "bb98f893eaa2340ae7e4a79ebce74d85c32ea563b85e7bc8411e4ca0eca3779f",
+   "bytes": 41293
+  },
+  {
+   "path": "docs/方向一_无需人工剩余开发核对_20261029.md",
+   "sha256": "85ba7ecc1b2b82fdef63ca941fb87faccf2e298584c1956826b2ff6c371985f4",
+   "bytes": 18826
+  }
+ ],
+ "delivery_index_sha256": "e7c4b0d89a45ca5f6468333b40e9b0bc4bacc6ba73dadaa5a7f83f16a1a01b06",
+ "scope": "final documentation verification after completed batch; no repeated full regression"
+}

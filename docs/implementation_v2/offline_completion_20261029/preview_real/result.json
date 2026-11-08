@@ -1,0 +1,36 @@
+{
+ "scope": "new_code_preview_of_old_snapshot_not_full_rebuild",
+ "run_id": "battery_core_verify_002",
+ "snapshot_source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "execution_source": "sha256:579cc35bc63990af99edf29d8062f6066dff787edc91182a3bd517f7326a4573",
+ "events": 65,
+ "independent_policy_evidence": 8,
+ "explicit_policy_effect_candidates": 0,
+ "failed_claims": 0,
+ "policy_background_documents": 8,
+ "snapshot_unchanged": true,
+ "report_id": "report_590ea0c1ccbff689e57f",
+ "profile": "verification",
+ "export_manifest": {
+  "report_id": "report_590ea0c1ccbff689e57f",
+  "run_id": "battery_core_verify_002",
+  "render_version": "report-render-v2-profile",
+  "files": {
+   "report_590ea0c1ccbff689e57f.md": {
+    "media_type": "text/markdown",
+    "sha256": "56f63a7820d77b7871019d6425c1d7e8ca0ca630c2054aaac1d3d9249a264be1",
+    "bytes": 32264
+   },
+   "report_590ea0c1ccbff689e57f.html": {
+    "media_type": "text/html",
+    "sha256": "c5a4c8695354dd04d1bb28b78b8feaebb7154acf080d6b302ea5574ffc6df5b1",
+    "bytes": 64688
+   },
+   "report_590ea0c1ccbff689e57f_card.md": {
+    "media_type": "text/markdown",
+    "sha256": "7e55310bde1677326bfb1a33133df4c5cbac1612034d56f3b673589954b450fa",
+    "bytes": 2529
+   }
+  }
+ }
+}

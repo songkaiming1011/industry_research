@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.0.0",
+  "question_set_version": "battery-qa-smoke-v1",
+  "note": "Fixed smoke questions covering each intent; not a labeled evaluation set.",
+  "questions": [
+    {"question_id": "qa_fact_01", "question": "宁德时代的主要产品有哪些？"},
+    {"question_id": "qa_fact_02", "question": "亿纬锂能研发人员数量"},
+    {"question_id": "qa_metric_01", "question": "宁德时代2024年营业收入是多少？"},
+    {"question_id": "qa_comparison_01", "question": "比亚迪和宁德时代2024年毛利率对比"},
+    {"question_id": "qa_comparison_02", "question": "宁德时代和国轩高科的资产负债率比较"},
+    {"question_id": "qa_relation_01", "question": "宁德时代的主要客户有哪些？"},
+    {"question_id": "qa_relation_02", "question": "中创新航的竞争对手是谁？"},
+    {"question_id": "qa_risk_01", "question": "动力电池行业有哪些风险？"},
+    {"question_id": "qa_risk_02", "question": "亿纬锂能面临哪些原材料价格风险？"},
+    {"question_id": "qa_no_answer_01", "question": "火星基地储能项目中标情况"},
+    {"question_id": "qa_future_01", "question": "宁德时代2026年第一季度营业收入"},
+    {"question_id": "qa_missing_01", "question": "毛利率对比"}
+  ]
+}

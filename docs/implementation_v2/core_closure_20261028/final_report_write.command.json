@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/core_closure_20261028/write_closeout03_report.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 21.109
+}

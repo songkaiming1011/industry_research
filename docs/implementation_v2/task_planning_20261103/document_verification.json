@@ -1,0 +1,17 @@
+﻿{
+    "document":  "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md",
+    "sha256":  "94dc41298a55526e0ce0fc851cf5c7c8d53f47090bd0884810d0c33492a12321",
+    "tasks_count":  30,
+    "tasks_complete_and_unique":  true,
+    "local_links_checked":  12,
+    "broken_links":  [
+
+                     ],
+    "paired_code_fences":  true,
+    "task_assignments_are_proposals":  true,
+    "design_only":  true,
+    "business_code_changed":  false,
+    "regression_rerun":  false,
+    "human_reviews_created":  false,
+    "downloads_or_cloud_calls":  false
+}

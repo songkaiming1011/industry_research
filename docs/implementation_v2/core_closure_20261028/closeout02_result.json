@@ -1,0 +1,13 @@
+{
+ "passed": false,
+ "error_type": "RuntimeError",
+ "main_run": "battery_core_verify_002",
+ "clean_run": "core_clean_verify_002",
+ "source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "profile": "verification",
+ "cutoff_confirmed": false,
+ "online_executed": false,
+ "human_evaluation_completed": false,
+ "finished_at": "2026-10-29T00:44:40.187861+08:00",
+ "main_snapshot_writes": false
+}

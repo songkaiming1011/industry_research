@@ -1,0 +1,14 @@
+{
+ "schema_version": "2.0.0",
+ "input_set_version": "offline_completion_unlabeled_v1",
+ "inputs": {
+  "acceptance_questions": {
+   "path": "labels/offline_completion_20261029/acceptance_questions.json",
+   "sha256": "5be07798f1bd4fd3779f04ac3e6410a23d10df47f2e5cbd61aef02aaafa25c2e"
+  },
+  "development_questions": {
+   "path": "labels/offline_completion_20261029/development_questions.json",
+   "sha256": "1af28ee7f15984a59f39de7186ce0595d19bc85c631b913ee08dfcae92f95ad8"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+﻿{
+    "document":  "docs/方向一_项目全景与搭档接力说明_20261102.md",
+    "document_sha256":  "15c505707dd69b7d2d1239098011588ca8819bb9caf3231c7c97f735d952b709",
+    "prior_version":  "docs/implementation_v2/project_overview_20261102/项目全景_协作调整前.md",
+    "lines":  340,
+    "local_links_checked":  27,
+    "broken_links":  [
+
+                     ],
+    "paired_code_fences":  true,
+    "two_person_collaboration":  true,
+    "class_demo_section":  true,
+    "ppt_section":  true,
+    "acceptance_checklist":  true,
+    "production_modified":  false,
+    "tests_rerun":  false
+}

@@ -1,0 +1,129 @@
+{
+  "versions": {
+    "[\"BYD_2023_annual\", \"disclosure_1219412018\"]": {
+      "local_path": "sources/95/959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf",
+      "provenance_kind": "original",
+      "sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036"
+    },
+    "[\"BYD_2023_half_year\", \"disclosure_1217680503\"]": {
+      "local_path": "sources/5e/5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf",
+      "provenance_kind": "original",
+      "sha256": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04"
+    },
+    "[\"BYD_2024_annual\", \"disclosure_1222881496\"]": {
+      "local_path": "sources/e9/e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf",
+      "provenance_kind": "original",
+      "sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3"
+    },
+    "[\"BYD_2024_half_year\", \"disclosure_1221030552\"]": {
+      "local_path": "sources/76/769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf",
+      "provenance_kind": "original",
+      "sha256": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba"
+    },
+    "[\"BYD_2025_half_year\", \"disclosure_1224626653\"]": {
+      "local_path": "sources/c4/c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf",
+      "provenance_kind": "original",
+      "sha256": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea"
+    },
+    "[\"CALB_2023_annual\", \"disclosure_11193922\"]": {
+      "local_path": "sources/3d/3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a.pdf",
+      "provenance_kind": "original",
+      "sha256": "3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a"
+    },
+    "[\"CALB_2023_half_year\", \"disclosure_10911815\"]": {
+      "local_path": "sources/29/2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4.pdf",
+      "provenance_kind": "original",
+      "sha256": "2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4"
+    },
+    "[\"CALB_2024_annual\", \"disclosure_11654240\"]": {
+      "local_path": "sources/de/de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0.pdf",
+      "provenance_kind": "original",
+      "sha256": "de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0"
+    },
+    "[\"CALB_2024_half_year\", \"disclosure_11383752\"]": {
+      "local_path": "sources/a1/a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa.pdf",
+      "provenance_kind": "original",
+      "sha256": "a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa"
+    },
+    "[\"CALB_2025_half_year\", \"disclosure_11812965\"]": {
+      "local_path": "sources/83/83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08.pdf",
+      "provenance_kind": "original",
+      "sha256": "83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08"
+    },
+    "[\"CATL_2023_annual\", \"disclosure_1219313047\"]": {
+      "local_path": "sources/60/6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf",
+      "provenance_kind": "original",
+      "sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471"
+    },
+    "[\"CATL_2023_half_year\", \"disclosure_1217386504\"]": {
+      "local_path": "sources/cb/cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf",
+      "provenance_kind": "original",
+      "sha256": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2"
+    },
+    "[\"CATL_2024_annual\", \"disclosure_1222806982\"]": {
+      "local_path": "sources/b4/b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf",
+      "provenance_kind": "original",
+      "sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad"
+    },
+    "[\"CATL_2024_half_year\", \"disclosure_1220740372\"]": {
+      "local_path": "sources/2a/2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf",
+      "provenance_kind": "original",
+      "sha256": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1"
+    },
+    "[\"CATL_2025_half_year\", \"disclosure_1224342874\"]": {
+      "local_path": "sources/94/94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf",
+      "provenance_kind": "original",
+      "sha256": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f"
+    },
+    "[\"EVE_2023_annual\", \"disclosure_1219668064\"]": {
+      "local_path": "sources/95/959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e.pdf",
+      "provenance_kind": "original",
+      "sha256": "959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e"
+    },
+    "[\"EVE_2023_half_year\", \"disclosure_1218857919\"]": {
+      "local_path": "sources/7c/7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259.pdf",
+      "provenance_kind": "original",
+      "sha256": "7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259"
+    },
+    "[\"EVE_2024_annual\", \"disclosure_1223125812\"]": {
+      "local_path": "sources/06/06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa.pdf",
+      "provenance_kind": "original",
+      "sha256": "06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa"
+    },
+    "[\"EVE_2024_half_year\", \"disclosure_1221114672\"]": {
+      "local_path": "sources/28/28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652.pdf",
+      "provenance_kind": "original",
+      "sha256": "28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652"
+    },
+    "[\"EVE_2025_half_year\", \"disclosure_1224535979\"]": {
+      "local_path": "sources/c9/c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365.pdf",
+      "provenance_kind": "original",
+      "sha256": "c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365"
+    },
+    "[\"GOTION_2023_annual\", \"disclosure_1219700973\"]": {
+      "local_path": "sources/86/865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d.pdf",
+      "provenance_kind": "original",
+      "sha256": "865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d"
+    },
+    "[\"GOTION_2023_half_year\", \"disclosure_1217697559\"]": {
+      "local_path": "sources/d7/d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa.pdf",
+      "provenance_kind": "original",
+      "sha256": "d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa"
+    },
+    "[\"GOTION_2024_annual\", \"disclosure_1223284129\"]": {
+      "local_path": "sources/ca/cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba.pdf",
+      "provenance_kind": "original",
+      "sha256": "cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba"
+    },
+    "[\"GOTION_2024_half_year\", \"disclosure_1221032674\"]": {
+      "local_path": "sources/69/69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906.pdf",
+      "provenance_kind": "original",
+      "sha256": "69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906"
+    },
+    "[\"GOTION_2025_half_year\", \"disclosure_1224628140\"]": {
+      "local_path": "sources/5d/5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b.pdf",
+      "provenance_kind": "original",
+      "sha256": "5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b"
+    }
+  }
+}

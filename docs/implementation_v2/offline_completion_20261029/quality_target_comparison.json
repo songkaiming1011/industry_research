@@ -1,0 +1,23 @@
+{
+ "target_version": "v2_suggested_pending_user_approval",
+ "authority": "informational_proposal_not_frozen_acceptance",
+ "acceptance_config_modified": false,
+ "records": [
+  {
+   "metric": "direction_accuracy",
+   "numerator": 0,
+   "denominator": 0,
+   "value": null,
+   "proposed_threshold": 0.9,
+   "status": "not_evaluated"
+  },
+  {
+   "metric": "normalization_accuracy",
+   "numerator": 0,
+   "denominator": 0,
+   "value": null,
+   "proposed_threshold": 0.95,
+   "status": "not_evaluated"
+  }
+ ]
+}

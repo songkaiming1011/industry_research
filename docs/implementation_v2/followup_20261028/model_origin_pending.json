@@ -1,0 +1,113 @@
+{
+ "model_id": "BAAI/bge-small-zh-v1.5",
+ "revision": "7999e1d3359715c523056ef9478215996d62a620",
+ "recorded_source_endpoint": "https://hf-mirror.com",
+ "manifest_sha256": "428dd270c17ca426ab8934e86c36e338c462b333ecebf1c1764dc54f8fb11a8b",
+ "manifest_recorded_licenses": [
+  "mit"
+ ],
+ "local_files_match_mirror_record": true,
+ "original_host_verified": false,
+ "network_access_executed": false,
+ "files": [
+  {
+   "path": "1_Pooling/config.json",
+   "size": 190,
+   "local_sha256": "aaa8861589f80c961a03cc86c7eeaef7605c1676b9ab55329d33a304738769c6",
+   "mirror_recorded_sha256": "aaa8861589f80c961a03cc86c7eeaef7605c1676b9ab55329d33a304738769c6",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "README.md",
+   "size": 27670,
+   "local_sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+   "mirror_recorded_sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "config.json",
+   "size": 776,
+   "local_sha256": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+   "mirror_recorded_sha256": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "config_sentence_transformers.json",
+   "size": 124,
+   "local_sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+   "mirror_recorded_sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "model.safetensors",
+   "size": 95827648,
+   "local_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+   "mirror_recorded_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "modules.json",
+   "size": 349,
+   "local_sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+   "mirror_recorded_sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "sentence_bert_config.json",
+   "size": 52,
+   "local_sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+   "mirror_recorded_sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "special_tokens_map.json",
+   "size": 125,
+   "local_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+   "mirror_recorded_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "tokenizer.json",
+   "size": 439125,
+   "local_sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+   "mirror_recorded_sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "tokenizer_config.json",
+   "size": 367,
+   "local_sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+   "mirror_recorded_sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  },
+  {
+   "path": "vocab.txt",
+   "size": 109540,
+   "local_sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+   "mirror_recorded_sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+   "matches_mirror_record": true,
+   "original_verified_sha256": null,
+   "original_verification_status": "pending_network_authorization"
+  }
+ ]
+}

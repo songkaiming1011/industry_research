@@ -1,0 +1,14 @@
+{
+ "task_name": "IndustryV2_Followup_20261028_OneShot",
+ "trigger": "once",
+ "privilege": "current user / Limited",
+ "window": "hidden",
+ "execution_limit_hours": 3,
+ "observed_started_at": "2026-10-28T16:39:37+08:00",
+ "main_run": "battery_followup_verify_006",
+ "clean_run": "followup_clean_verify_002",
+ "runner": "docs/implementation_v2/followup_20261028/run_durable.py",
+ "milestones": "docs/implementation_v2/followup_20261028/durable_milestones.jsonl",
+ "result": "docs/implementation_v2/followup_20261028/durable_result.json",
+ "online_executed": false
+}

@@ -1,0 +1,47 @@
+{
+ "schema_version": "2.0.0",
+ "industry_id": "battery",
+ "company_ids": [
+  "CATL",
+  "BYD",
+  "CALB",
+  "EVE",
+  "GOTION"
+ ],
+ "data_root": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\closeout03_clean_data",
+ "research_cutoff": "2025-08-30",
+ "timezone": "Asia/Shanghai",
+ "report_periods": [
+  "2023",
+  "2024",
+  "2025H1"
+ ],
+ "comparison_scope": "consolidated_group",
+ "manifest": "manifests/battery_sources_core_v2.json",
+ "metrics": "financials/battery_metrics_v1.json",
+ "metric_catalog": "financials/metric_catalog_v1.json",
+ "reviewed_relations": "annotations/reviewed_relations_v1.json",
+ "dictionary": "dictionaries/battery_entities_core_v2.json",
+ "model_directory": "models/bge-small-zh-v1.5",
+ "embedding_model_id": "BAAI/bge-small-zh-v1.5",
+ "embedding_revision": "7999e1d3359715c523056ef9478215996d62a620",
+ "retrieval": {
+  "bm25": 0.35,
+  "semantic": 0.35,
+  "entity_match": 0.15,
+  "source_quality": 0.1,
+  "time_relevance": 0.05,
+  "embedding": {
+   "query_instruction": "为这个句子生成表示以用于检索相关文章：",
+   "batch_size": 64,
+   "max_seq_length": 512
+  }
+ },
+ "acceptance_profile": "verification",
+ "configured_model": null,
+ "build_mode": "offline",
+ "parser_version": "real-local-v2.2-html-scope",
+ "chunker_version": "source-locator-v2.1",
+ "prompt_version": "v2-pending-R7",
+ "report_template_version": "v2-pending-R8"
+}

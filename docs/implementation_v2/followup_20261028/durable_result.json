@@ -1,0 +1,19 @@
+{
+ "passed": true,
+ "error_type": null,
+ "main_run": "battery_followup_verify_006",
+ "clean_run": "followup_clean_verify_002",
+ "source": "sha256:63a5ba6a6bccdf7aa86d936faabd2d1702e4a35f658b9fbbc008f4b2883dd854",
+ "profile": "verification",
+ "cutoff_confirmed": false,
+ "online_executed": false,
+ "human_evaluation_completed": false,
+ "finished_at": "2026-10-28T17:15:19.176368+08:00",
+ "data": {
+  "sources": 25,
+  "chunks": 16078,
+  "relations": 110,
+  "events": 56,
+  "metrics": 0
+ }
+}

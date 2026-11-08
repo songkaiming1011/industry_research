@@ -1,0 +1,45 @@
+HTTP/1.1 301 Moved Permanently
+Server: Tengine
+Content-Type: text/html
+Content-Length: 162
+Connection: keep-alive
+Date: Thu, 22 Oct 2026 14:29:03 GMT
+Location: http://www.catl.com/404/
+Via: ens-cache23.l2cn8902[541,541,301-0,M], ens-cache2.l2cn8902[542,0], ens-cache7.cn8902[616,616,301-0,M], ens-cache14.cn8902[618,0]
+Ali-Swift-Global-Savetime: 1792679343
+X-Cache: MISS TCP_MISS dirn:-2:-2
+X-Swift-SaveTime: Thu, 22 Oct 2026 14:29:03 GMT
+X-Swift-CacheTime: 93312000
+Timing-Allow-Origin: *
+EagleId: 01c1bc2217926793429443306e
+
+HTTP/1.1 301 Moved Permanently
+Server: Tengine
+Date: Thu, 22 Oct 2026 14:29:03 GMT
+Content-Type: text/html
+Content-Length: 262
+Connection: keep-alive
+Location: https://www.catl.com/404/
+Via: ens-cache12.cn8902[,0]
+Timing-Allow-Origin: *
+EagleId: 01c1bc2017926793436618235e
+
+HTTP/1.1 200 OK
+Server: Tengine
+Content-Type: text/html
+Content-Length: 2609
+Connection: keep-alive
+Date: Thu, 22 Oct 2026 14:11:10 GMT
+Last-Modified: Thu, 22 Oct 2026 10:27:15 GMT
+Vary: Accept-Encoding
+ETag: "6ad9e503-a31"
+Accept-Ranges: bytes
+Via: ens-cache23.l2cn8902[0,5,200-0,H], ens-cache8.l2cn8902[13,0], ens-cache20.cn8902[82,82,200-0,M], ens-cache14.cn8902[84,0]
+Age: 1073
+Ali-Swift-Global-Savetime: 1792678270
+X-Cache: MISS TCP_REFRESH_MISS dirn:11:221238302
+X-Swift-SaveTime: Thu, 22 Oct 2026 14:29:03 GMT
+X-Swift-CacheTime: 93310927
+Timing-Allow-Origin: *
+EagleId: 01c1bc2217926793437173527e
+

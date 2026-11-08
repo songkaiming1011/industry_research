@@ -1,0 +1,14 @@
+{
+  "question_set_version": "synthetic_fixture_future_cutoff_rejection_v1",
+  "split": "acceptance",
+  "questions": [
+    {
+      "question_id": "synthetic_fixture_future_cutoff",
+      "query": "宁德时代主要产品有哪些？",
+      "company_ids": ["CATL"],
+      "cutoff": "2040-01-01",
+      "label_status": "unlabeled",
+      "relevant_chunk_ids": []
+    }
+  ]
+}

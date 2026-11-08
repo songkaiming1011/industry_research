@@ -1,0 +1,501 @@
+{
+  "manifest": "data/industry/manifests/battery_sources_core_v2.json",
+  "manifest_sha256": "9bb54e312ee4ec75fb9e26bc2b33272e1d1d26fe32d8c30bea58e4d9187fbce6",
+  "run_id": "battery_offline_verify_001",
+  "source_count": 33,
+  "by_type": {
+    "annual_report": 10,
+    "interim_disclosure": 15,
+    "policy": 8
+  },
+  "by_extension": {
+    ".pdf": 28,
+    ".html": 5
+  },
+  "all_files_exist_and_hashes_match": true,
+  "all_available_by_validation_cutoff": true,
+  "source_version": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "records": [
+    {
+      "document_id": "BYD_2023_annual",
+      "title": "2023年年度报告",
+      "company_ids": [
+        "BYD"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2024-03-27",
+      "document_version": "disclosure_1219412018",
+      "project_path": "data/industry/sources/95/959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\95\\959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf",
+      "sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "bytes": 9638124,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-27/1219412018.PDF"
+    },
+    {
+      "document_id": "BYD_2024_annual",
+      "title": "2024年年度报告",
+      "company_ids": [
+        "BYD"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2025-03-25",
+      "document_version": "disclosure_1222881496",
+      "project_path": "data/industry/sources/e9/e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\e9\\e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf",
+      "sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "bytes": 10092140,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-25/1222881496.PDF"
+    },
+    {
+      "document_id": "CALB_2023_annual",
+      "title": "2023年年度報告",
+      "company_ids": [
+        "CALB"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2024-04-30T20:00:00+08:00",
+      "document_version": "disclosure_11193922",
+      "project_path": "data/industry/sources/3d/3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\3d\\3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a.pdf",
+      "sha256": "3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a",
+      "bytes": 4754060,
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0430/2024043002845_c.pdf"
+    },
+    {
+      "document_id": "CALB_2024_annual",
+      "title": "2024年年度報告",
+      "company_ids": [
+        "CALB"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2025-04-29T22:38:00+08:00",
+      "document_version": "disclosure_11654240",
+      "project_path": "data/industry/sources/de/de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\de\\de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0.pdf",
+      "sha256": "de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0",
+      "bytes": 7219826,
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042905129_c.pdf"
+    },
+    {
+      "document_id": "CATL_2023_annual",
+      "title": "2023年年度报告",
+      "company_ids": [
+        "CATL"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2024-03-16",
+      "document_version": "disclosure_1219313047",
+      "project_path": "data/industry/sources/60/6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\60\\6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf",
+      "sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "bytes": 5986207,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF"
+    },
+    {
+      "document_id": "CATL_2024_annual",
+      "title": "2024年年度报告",
+      "company_ids": [
+        "CATL"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2025-03-15",
+      "document_version": "disclosure_1222806982",
+      "project_path": "data/industry/sources/b4/b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\b4\\b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf",
+      "sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "bytes": 2070073,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF"
+    },
+    {
+      "document_id": "EVE_2023_annual",
+      "title": "2023年年度报告",
+      "company_ids": [
+        "EVE"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2024-04-19",
+      "document_version": "disclosure_1219668064",
+      "project_path": "data/industry/sources/95/959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\95\\959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e.pdf",
+      "sha256": "959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e",
+      "bytes": 6280048,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-19/1219668064.PDF"
+    },
+    {
+      "document_id": "EVE_2024_annual",
+      "title": "2024年年度报告",
+      "company_ids": [
+        "EVE"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2025-04-18",
+      "document_version": "disclosure_1223125812",
+      "project_path": "data/industry/sources/06/06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\06\\06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa.pdf",
+      "sha256": "06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa",
+      "bytes": 5988065,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-18/1223125812.PDF"
+    },
+    {
+      "document_id": "GOTION_2023_annual",
+      "title": "2023年年度报告",
+      "company_ids": [
+        "GOTION"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2024-04-20",
+      "document_version": "disclosure_1219700973",
+      "project_path": "data/industry/sources/86/865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\86\\865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d.pdf",
+      "sha256": "865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d",
+      "bytes": 4063097,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-04-20/1219700973.PDF"
+    },
+    {
+      "document_id": "GOTION_2024_annual",
+      "title": "2024年年度报告",
+      "company_ids": [
+        "GOTION"
+      ],
+      "source_type": "annual_report",
+      "published_at": "2025-04-25",
+      "document_version": "disclosure_1223284129",
+      "project_path": "data/industry/sources/ca/cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\ca\\cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba.pdf",
+      "sha256": "cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba",
+      "bytes": 4257494,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-25/1223284129.PDF"
+    },
+    {
+      "document_id": "BYD_2023_half_year",
+      "title": "2023年半年度报告",
+      "company_ids": [
+        "BYD"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2023-08-29",
+      "document_version": "disclosure_1217680503",
+      "project_path": "data/industry/sources/5e/5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\5e\\5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf",
+      "sha256": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04",
+      "bytes": 9831860,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-29/1217680503.PDF"
+    },
+    {
+      "document_id": "BYD_2024_half_year",
+      "title": "2024年半年度报告",
+      "company_ids": [
+        "BYD"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2024-08-29",
+      "document_version": "disclosure_1221030552",
+      "project_path": "data/industry/sources/76/769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\76\\769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf",
+      "sha256": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba",
+      "bytes": 5750855,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221030552.PDF"
+    },
+    {
+      "document_id": "BYD_2025_half_year",
+      "title": "2025年半年度报告",
+      "company_ids": [
+        "BYD"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2025-08-30",
+      "document_version": "disclosure_1224626653",
+      "project_path": "data/industry/sources/c4/c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\c4\\c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf",
+      "sha256": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea",
+      "bytes": 1401617,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF"
+    },
+    {
+      "document_id": "CALB_2023_half_year",
+      "title": "2023年中期报告",
+      "company_ids": [
+        "CALB"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2023-09-27T16:30:00+08:00",
+      "document_version": "disclosure_10911815",
+      "project_path": "data/industry/sources/29/2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\29\\2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4.pdf",
+      "sha256": "2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4",
+      "bytes": 2621337,
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0927/2023092700390_c.pdf"
+    },
+    {
+      "document_id": "CALB_2024_half_year",
+      "title": "2024年中期報告",
+      "company_ids": [
+        "CALB"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2024-09-27T17:00:00+08:00",
+      "document_version": "disclosure_11383752",
+      "project_path": "data/industry/sources/a1/a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\a1\\a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa.pdf",
+      "sha256": "a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa",
+      "bytes": 4381168,
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0927/2024092701178_c.pdf"
+    },
+    {
+      "document_id": "CALB_2025_half_year",
+      "title": "截至2025年6月30日止六個月之中期業績公告",
+      "company_ids": [
+        "CALB"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2025-08-27T22:00:00+08:00",
+      "document_version": "disclosure_11812965",
+      "project_path": "data/industry/sources/83/83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\83\\83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08.pdf",
+      "sha256": "83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08",
+      "bytes": 500905,
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0827/2025082702012_c.pdf"
+    },
+    {
+      "document_id": "CATL_2023_half_year",
+      "title": "2023年半年度报告",
+      "company_ids": [
+        "CATL"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2023-07-26",
+      "document_version": "disclosure_1217386504",
+      "project_path": "data/industry/sources/cb/cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\cb\\cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf",
+      "sha256": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2",
+      "bytes": 4604279,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-07-26/1217386504.PDF"
+    },
+    {
+      "document_id": "CATL_2024_half_year",
+      "title": "2024年半年度报告",
+      "company_ids": [
+        "CATL"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2024-07-27",
+      "document_version": "disclosure_1220740372",
+      "project_path": "data/industry/sources/2a/2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\2a\\2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf",
+      "sha256": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1",
+      "bytes": 1684794,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-27/1220740372.PDF"
+    },
+    {
+      "document_id": "CATL_2025_half_year",
+      "title": "2025年半年度报告",
+      "company_ids": [
+        "CATL"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2025-07-31",
+      "document_version": "disclosure_1224342874",
+      "project_path": "data/industry/sources/94/94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\94\\94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf",
+      "sha256": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f",
+      "bytes": 1590151,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-31/1224342874.PDF"
+    },
+    {
+      "document_id": "EVE_2023_half_year",
+      "title": "2023年半年度报告",
+      "company_ids": [
+        "EVE"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2023-08-25",
+      "document_version": "disclosure_1218857919",
+      "project_path": "data/industry/sources/7c/7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\7c\\7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259.pdf",
+      "sha256": "7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259",
+      "bytes": 5179563,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-25/1218857919.PDF"
+    },
+    {
+      "document_id": "EVE_2024_half_year",
+      "title": "2024年半年度报告（更正后）",
+      "company_ids": [
+        "EVE"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2024-09-03",
+      "document_version": "disclosure_1221114672",
+      "project_path": "data/industry/sources/28/28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\28\\28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652.pdf",
+      "sha256": "28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652",
+      "bytes": 5248825,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-09-03/1221114672.PDF"
+    },
+    {
+      "document_id": "EVE_2025_half_year",
+      "title": "2025年半年度报告",
+      "company_ids": [
+        "EVE"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2025-08-22",
+      "document_version": "disclosure_1224535979",
+      "project_path": "data/industry/sources/c9/c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\c9\\c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365.pdf",
+      "sha256": "c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365",
+      "bytes": 1311866,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224535979.PDF"
+    },
+    {
+      "document_id": "GOTION_2023_half_year",
+      "title": "2023年半年度报告",
+      "company_ids": [
+        "GOTION"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2023-08-30",
+      "document_version": "disclosure_1217697559",
+      "project_path": "data/industry/sources/d7/d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\d7\\d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa.pdf",
+      "sha256": "d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa",
+      "bytes": 3511024,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-30/1217697559.PDF"
+    },
+    {
+      "document_id": "GOTION_2024_half_year",
+      "title": "2024年半年度报告",
+      "company_ids": [
+        "GOTION"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2024-08-29",
+      "document_version": "disclosure_1221032674",
+      "project_path": "data/industry/sources/69/69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\69\\69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906.pdf",
+      "sha256": "69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906",
+      "bytes": 3433771,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2024-08-29/1221032674.PDF"
+    },
+    {
+      "document_id": "GOTION_2025_half_year",
+      "title": "2025年半年度报告",
+      "company_ids": [
+        "GOTION"
+      ],
+      "source_type": "interim_disclosure",
+      "published_at": "2025-08-30",
+      "document_version": "disclosure_1224628140",
+      "project_path": "data/industry/sources/5d/5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\5d\\5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b.pdf",
+      "sha256": "5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b",
+      "bytes": 1154116,
+      "source_url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224628140.PDF"
+    },
+    {
+      "document_id": "POL_STORAGE_GUIDANCE_2021",
+      "title": "关于加快推动新型储能发展的指导意见",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2021-07-23",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/0c/0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb.html",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\0c\\0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb.html",
+      "sha256": "0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb",
+      "bytes": 18314,
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202107/t20210723_1291321_ext.html"
+    },
+    {
+      "document_id": "POL_LITHIUM_RULES_2024",
+      "title": "锂离子电池行业规范条件（2024年本）",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2024-06-19",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/5d/5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\5d\\5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0.pdf",
+      "sha256": "5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0",
+      "bytes": 237921,
+      "source_url": "https://gxj.hlbe.gov.cn/upload_hlbe/download?siteId=48&id=602780"
+    },
+    {
+      "document_id": "POL_STORAGE_DISPATCH_2024",
+      "title": "国家能源局关于促进新型储能并网和调度运用的通知",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2024-04-02",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/f7/f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c.html",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\f7\\f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c.html",
+      "sha256": "f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c",
+      "bytes": 13052,
+      "source_url": "https://zfxxgk.nea.gov.cn/2024-04/02/c_1310771072.htm"
+    },
+    {
+      "document_id": "POL_CARBON_FOOTPRINT_2024",
+      "title": "关于建立碳足迹管理体系的实施方案",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2024-06-04",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/8b/8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\8b\\8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a.pdf",
+      "sha256": "8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a",
+      "bytes": 675776,
+      "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/W020240604697785022042.pdf"
+    },
+    {
+      "document_id": "POL_ENERGY_GUIDANCE_2024",
+      "title": "国家能源局印发《2024年能源工作指导意见》",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2024-10-15",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/1c/1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32.html",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\1c\\1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32.html",
+      "sha256": "1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32",
+      "bytes": 24411,
+      "source_url": "https://is.mofcom.gov.cn/jmxw/art/2024/art_ef804099f1934c93829f6827c375b6c7.html"
+    },
+    {
+      "document_id": "POL_ENERGY_CARBON_ACTION_2024",
+      "title": "国务院关于印发《2024—2025年节能降碳行动方案》的通知",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2024-05-30",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/62/62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2.html",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\62\\62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2.html",
+      "sha256": "62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2",
+      "bytes": 65875,
+      "source_url": "https://www.mee.gov.cn/zcwj/gwywj/202405/t20240530_1074495.shtml"
+    },
+    {
+      "document_id": "POL_NEV_PURCHASE_TAX_2023",
+      "title": "关于延续和优化新能源汽车车辆购置税减免政策的公告",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2023-08-01",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/e7/e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4.html",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\e7\\e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4.html",
+      "sha256": "e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4",
+      "bytes": 16478,
+      "source_url": "https://yn.mof.gov.cn/tongzhitonggao/202308/t20230801_3899680.htm"
+    },
+    {
+      "document_id": "POL_STORAGE_PLAN_2022",
+      "title": "“十四五”新型储能发展实施方案",
+      "company_ids": [],
+      "source_type": "policy",
+      "published_at": "2022-03-21",
+      "document_version": "official_archive_20261028",
+      "project_path": "data/industry/sources/a9/a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee.pdf",
+      "absolute_path": "D:\\vscode\\Project\\stock_strategy\\data\\industry\\sources\\a9\\a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee.pdf",
+      "sha256": "a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee",
+      "bytes": 479750,
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/P020220321543703119995.pdf"
+    }
+  ],
+  "human_decisions_or_gold_created": 0,
+  "downloaded": false
+}

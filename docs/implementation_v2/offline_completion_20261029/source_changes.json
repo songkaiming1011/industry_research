@@ -1,0 +1,35 @@
+{
+ "baseline_source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "frozen_source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "changed": [
+  "industry_core/dashboard_service.py",
+  "industry_core/run_validator.py",
+  "industry_evaluation/extraction.py",
+  "industry_evaluation/retrieval.py",
+  "industry_finance/calculations.py",
+  "industry_reporting/claim_validator.py",
+  "industry_reporting/qa_engine.py",
+  "industry_reporting/report_builder.py",
+  "industry_reporting/report_render.py",
+  "industry_reporting/stages.py",
+  "knowledge/entity_linker.py",
+  "knowledge/event_extractor.py",
+  "knowledge/graph_queries.py",
+  "knowledge/relation_extractor.py",
+  "knowledge/source_context.py",
+  "knowledge/stages.py",
+  "scripts/prepare_industry_rebuild.py",
+  "scripts/prepare_industry_reviews.py"
+ ],
+ "added": [
+  "industry_core/local_inputs.py",
+  "industry_evaluation/quality_targets.py",
+  "industry_evaluation/work_packets.py",
+  "knowledge/object_reviews.py",
+  "scripts/export_industry_delivery.py",
+  "scripts/review_industry_objects.py",
+  "tests/industry/test_offline_completion.py",
+  "tests/industry/test_offline_packets_and_queries.py"
+ ],
+ "deleted": []
+}

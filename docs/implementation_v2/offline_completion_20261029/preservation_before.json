@@ -1,0 +1,11 @@
+{
+ "snapshots": {
+  "demo_run_001": "63774af522b2c8500579a1332216f792c776c4f2df7232f809cd5ced032378da",
+  "demo_run_002": "eec0e81a9df2c70a31d4235f601a31ac6d378bd73c83be1b3a1fa5b850bbd34f",
+  "battery_core_verify_002": "45cf2e3b5dbf3ad64c39bd5fd804c5a65ab4d8416c479b571d39f5282b4df6f9"
+ },
+ "protected_files": {
+  "requirements-industry.lock.txt": "fc1ed7270cebf5c77a4325c4505e61740bd5166c26042c437135ebb50f7f2adf",
+  "config/industry/acceptance_v2.json": "f38f67962c86c556eed3c9740211c49d2d178e56601f2926e209a101b4276b4f"
+ }
+}

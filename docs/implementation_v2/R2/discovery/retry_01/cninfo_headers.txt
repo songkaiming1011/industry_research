@@ -1,0 +1,19 @@
+HTTP/1.1 200 200
+Date: Thu, 22 Oct 2026 14:29:02 GMT
+Content-Type: application/json;charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: openresty
+Set-Cookie: JSESSIONID=E52BE17ABABD425C9C723D84B89E25E0; Path=/new; HttpOnly
+Set-Cookie: JSESSIONID=E52BE17ABABD425C9C723D84B89E25E0;Path=/new;HttpOnly
+Vary: Accept-Encoding
+Content-Security-Policy: default-src *;style-src 'self' 'unsafe-inline' *.cninfo.com.cn *.szse.cn ;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cninfo.com.cn *.szse.cn;img-src * *.cninfo.com.cn *.szse.cn data:;worker-src * *.cninfo.com.cn *.szse.cn blob:;font-src 'self' *.cninfo.com.cn *.szse.cn data:;
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: X-Requested-With
+Access-Control-Allow-Methods: GET, POST, OPTIONS
+X-CCDN-Origin-Time: 72
+via: CHN-HEshijiazhuang-AREACUCC12-CACHE61[88],CHN-HEshijiazhuang-AREACUCC12-CACHE41[85,TCP_MISS,86],CHN-TJ-GLOBAL6-CACHE19[75],CHN-TJ-GLOBAL6-CACHE119[72,TCP_MISS,74]
+x-hcs-proxy-type: 0
+X-CCDN-CacheTTL: 0
+X-CCDN-REQ-ID-46B1: 5281d8ef587436ea44e9a78f0500ca6d
+

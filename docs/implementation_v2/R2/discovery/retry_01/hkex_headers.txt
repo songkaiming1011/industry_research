@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Frame-Options: SAMEORIGIN, ALLOW-FROM https://sc.hkexnews.hk/
+Content-Security-Policy: frame-ancestors 'self' http://sc.hkexnews.hk; frame-src 'self' http://sc.hkexnews.hk;
+Access-Control-Allow-Origin: https://sc.hkexnews.hk
+Content-Type: text/html;charset=UTF-8
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=()
+X-Akamai-Transformed: 0 - 0 -
+Date: Thu, 22 Oct 2026 14:29:05 GMT
+Content-Length: 12473
+Connection: keep-alive
+Set-Cookie: JSESSIONID=IecSSq81g6qVndmHyx8w7vwTrJGAW79nzPgPwBxS.p106; path=/search;HttpOnly;Secure;SameSite=LAX
+Set-Cookie: TS0168982d=01043817a5aa133d3ab6d62e711037ba9a15ab70f96f3923cc8d76a4c1f6bfa748941a4e803b0fb506268f1a101fcbf28e3feaaa85; Path=/; Secure; HttpOnly
+Set-Cookie: TS014a5f8b=01043817a50c440cd4979ab7a67dea5309c058724f6f3923cc8d76a4c1f6bfa748941a4e801a53b8bf71d5ba02aa636b0804b9bec2f4a485a15ac6ce58d70795f80dcf5d74; path=/search; HttpOnly; Secure
+Set-Cookie: bm_s=YAAQzFPdWIoN1VmhAQAAnfsDZAZ143+mvmf3/1mwYwtrLDgRQ/4waICeYW76rCse1148OU2amMHhAv0fmdGt6VrPG5ocJO5z0P51JSr6OCRR9AdjxnOT26bE29iPmfLkCrSF/I7QH3uFiFO0kkeKfVp4a3aKQJYU4kMzKcdF5pXZV0aw/CN0vSQRAp2P0riGo3hJH0uXcvnXpyjb9mDhmo73lTopwsnTmH78uVrqOvf0xUUlOGKTi4Od6VjHSemYRYHDZkMetTC28HgI5zivThsl7jZ5U5oKeu/Y+sxKM76qUmSa2pvxqcjGn5oYAo0Hx/hX6AP/onotUrv4eB+bCQIcTjS5ESL6baDC+IzYMZyiktMlGfR/wDgpC1KuQm2RQvH2lEuRJi5eesjLdzFTnjO+gUDgMyx1DjgZCkvtTwYV23B8NiVNvqHzxIXuQszg4900h+29nTcFvX2pNateybLcfZe/5XIdN0WIjTNnFZkG9IkQPiVbEQ2hyxNKnQCMnXeAlXsOYgd9TS/93SygQX1XQZRd+9Re9cWQ0K0fCt14X9Vb+h2scjS140/C8Wv8JMvLJSL6tC7NeyYbwx37NiSW5d+xY6qrbxERgg==; Domain=.hkexnews.hk; Path=/; Expires=Sun, 22 Nov 2026 14:29:05 GMT; Max-Age=2678400; Secure; HttpOnly
+Set-Cookie: bm_so=F522BA95B1B47AF6CB453A36688896A22A79C95BD9D6E2791904B60090E1223B~YAAQzFPdWIsN1VmhAQAAnfsDZAlkmObiOfgjy9x7jm1BxQNtQ0voFtiJ0SsjYn5WsztTgj1CJvmU5sVP/3MvxYRWF5Hhnv8d6HGjC7nYqaY7GjX7QPMrE3Lec6sHZ5sGWvrlOY4yKIE5ScSF0YCwGp1/3jlLcgdumtIkcqry0G1F/jqZ/4SZeiffsTP7pDSvVvMGdUwFNwWWNn7r36BCBri76fwIIj505FR+Gpc9v7EfjNC3HKBsiu6Sf+9nJ78fiGRPyCC1I6sOt8jap1TrjMEm5CXp7e9ehrK2ses6EoDeHQzLK19IOh7fwAQjVw3NgHOiTvzG6+3foQJBWloAnzudAi2wJ/y039NhR9hlLLHbQUS9s3Nqnu95ZOIDyWS+6XsMmvKnNQhRDhYzU++NC8p+0CwCb6S8yBZG8tPzLCyYnIIALhur3B7a02+iVJh05IHw4PZkURh1KXnwnM3QQwdyToNJFmJhaeqm~3; Domain=.hkexnews.hk; Path=/; Expires=Fri, 23 Oct 2026 14:29:05 GMT; Max-Age=86400; Secure
+

@@ -1,0 +1,94 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "check": "relation_ids_complete",
+   "passed": true
+  },
+  {
+   "check": "relations_canonical_and_undecided",
+   "passed": true
+  },
+  {
+   "check": "source_bindings_and_dates",
+   "passed": true
+  },
+  {
+   "check": "mapping_sample_only_known_unresolved",
+   "passed": true
+  },
+  {
+   "check": "event_queue_known_and_undecided",
+   "passed": true
+  },
+  {
+   "check": "seventy_unique_requested_slots",
+   "passed": true
+  },
+  {
+   "check": "requests_within_cutoff_not_asserted_values",
+   "passed": true
+  },
+  {
+   "check": "copied_financial_input_still_empty",
+   "passed": true
+  },
+  {
+   "check": "copied_review_inputs_still_empty",
+   "passed": true
+  },
+  {
+   "check": "original_build_inputs_unchanged",
+   "passed": true
+  },
+  {
+   "check": "still_verification_unconfirmed",
+   "passed": true
+  },
+  {
+   "check": "new_workspace_readonly_cli",
+   "passed": true
+  },
+  {
+   "check": "snapshot_preserved",
+   "passed": true
+  },
+  {
+   "check": "source_preserved",
+   "passed": true
+  },
+  {
+   "check": "lock_and_thresholds_unchanged",
+   "passed": true
+  },
+  {
+   "check": "document_links_valid",
+   "passed": true
+  }
+ ],
+ "missing_links": [],
+ "readonly_cli": {
+  "command": [
+   "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+   "-X",
+   "utf8",
+   "scripts/review_industry_relations.py",
+   "list",
+   "--config",
+   "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\human_handoff_20261030\\review_workspace_config.json",
+   "--run-id",
+   "battery_offline_verify_001",
+   "--status",
+   "candidate"
+  ],
+  "exit_code": 0,
+  "seconds": 29.531,
+  "listed_relations": 110
+ },
+ "actual_human_decisions_created": 0,
+ "actual_gold_created": 0,
+ "new_metric_facts": 0,
+ "production_source_modified": false,
+ "full_regression_rerun": false,
+ "network_executed": false
+}

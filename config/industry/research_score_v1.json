@@ -1,0 +1,24 @@
+{
+  "schema_version": "2.0.0",
+  "score_version": "battery-research-score-v1",
+  "normalization": "min_max_within_company_group",
+  "minimum_effective_weight": 0.7,
+  "minimum_companies": 3,
+  "note": "Structural research score within one fixed company group; not an investment rating. Weights follow the detailed design (growth 25, profitability 20, innovation 20, cash flow 15, market position 10, risk control 10).",
+  "dimensions": [
+    {"dimension": "growth", "name": "成长", "weight": 0.25, "indicators": [
+      {"metric_code": "revenue", "transform": "yoy"},
+      {"metric_code": "net_profit_parent", "transform": "yoy"}]},
+    {"dimension": "profitability", "name": "盈利", "weight": 0.20, "indicators": [
+      {"metric_code": "gross_margin", "transform": "level"},
+      {"metric_code": "net_margin_parent", "transform": "level"}]},
+    {"dimension": "innovation", "name": "创新", "weight": 0.20, "indicators": [
+      {"metric_code": "rd_intensity", "transform": "level"}]},
+    {"dimension": "cash_flow", "name": "现金流", "weight": 0.15, "indicators": [
+      {"metric_code": "ocf_to_revenue", "transform": "level"}]},
+    {"dimension": "market_position", "name": "市场位置", "weight": 0.10, "indicators": [
+      {"metric_code": "power_battery_installation_share", "transform": "level", "scope": "segment:power_battery"}]},
+    {"dimension": "risk_control", "name": "风险控制", "weight": 0.10, "indicators": [
+      {"metric_code": "debt_to_asset_ratio", "transform": "level"}]}
+  ]
+}

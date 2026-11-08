@@ -1,0 +1,10 @@
+{
+  "schema_version": "2.0.0",
+  "input_set_version": "synthetic_fixture",
+  "inputs": {
+    "acceptance_questions": {
+      "path": "labels/synthetic_fixture_acceptance.json",
+      "sha256": "e77ebbc967f8ac354bdd64d0a5aafc516db7e2f33a9970dd9c4fbd418b1163fb"
+    }
+  }
+}

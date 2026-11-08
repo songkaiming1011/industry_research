@@ -1,0 +1,1292 @@
+[
+ {
+  "event_id": "event_011c1f47cb94d9211c2ee87f708f",
+  "event_type": "financing_mna",
+  "event_time": "2018-05-18",
+  "time_precision": "day",
+  "available_at": "2023-07-26T23:59:59.999999+08:00",
+  "subject_ids": [
+   "CATL"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_03a019a6aea297a2aab60c3d16b0",
+   "evidence_15167b7e17e337213ed395b3e8c9",
+   "evidence_b8ffda8e05d993f34f0b4891ef48",
+   "evidence_be913e99927bf573ae8a6d0df69b",
+   "evidence_cd2f4545262fc7c7a047ca29fc31"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_04180b8dbeade3df6a7deba0edb2",
+  "event_type": "financing_mna",
+  "event_time": "2021-12-15",
+  "time_precision": "day",
+  "available_at": "2025-04-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [
+   "ORG_VW_CHINA"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_61d056996c468b9b344acc9d051d"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_06ff3da41b48b92e91041add7a9a",
+  "event_type": "litigation_penalty",
+  "event_time": "2009-10-02",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_338cd36bff7cea530e98b5579017",
+   "evidence_468f5c9e1c40121dc0169a59064e",
+   "evidence_7720d0ad7a504cf8145c9aab90a3",
+   "evidence_7f2ebc346f3854ca17048b223672",
+   "evidence_8468bcb69fbdaa0937543019b1f0",
+   "evidence_a87d559042b78adf7b1c3f4676fb",
+   "evidence_ce09c1f6712c660f10fe3c42e8f0",
+   "evidence_d003e6334cdc7797a11ee58674fe",
+   "evidence_e380881e84b5da5ae79bfdc403c3",
+   "evidence_f7456b8c4967cfea071fa08f5b62"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_0a880293a4ac71b332a41b5afac9",
+  "event_type": "capacity_expansion",
+  "event_time": "2025-02-16",
+  "time_precision": "day",
+  "available_at": "2025-08-22T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "PRD_CONSUMER_BATTERY",
+   "PRD_ESS_BATTERY",
+   "PRD_POWER_BATTERY",
+   "REG_MY"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_8233dadf3acefe55ba7ee64cb553"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_0a8b4e6663aff8c546458530b30a",
+  "event_type": "financing_mna",
+  "event_time": "2020-05-28",
+  "time_precision": "day",
+  "available_at": "2023-08-30T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [
+   "ORG_VW_CHINA"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_571577a3a748de00d635008f930e",
+   "evidence_8100f34987402c05329cef7f5850",
+   "evidence_968421b6512cd8836011e66672d0",
+   "evidence_aeea5a6f9d6a5ff80d3aad26ec94",
+   "evidence_d531d584963e803f5f151f2b33de"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_0c28b326b90e1127780a918455f2",
+  "event_type": "policy_release",
+  "event_time": "2024-10-15",
+  "time_precision": "day",
+  "available_at": "2024-10-15T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_ENERGY_GUIDANCE_2024"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_6799e54a7e49a5ba5bafe2187b32"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_0d7b54194cae65145c603cea1c24",
+  "event_type": "financing_mna",
+  "event_time": "2025-03-24",
+  "time_precision": "day",
+  "available_at": "2025-08-22T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_91357f9e4adf5ae99acd33e1f776"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_10f3402e7707f7290102b031e802",
+  "event_type": "new_product",
+  "event_time": "2024-11-22",
+  "time_precision": "day",
+  "available_at": "2025-04-18T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_67013114981e2aad000fd6d44f3a"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_115ace526122eedd73859b8a2604",
+  "event_type": "financing_mna",
+  "event_time": "2024-12-11",
+  "time_precision": "day",
+  "available_at": "2025-04-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [
+   "ORG_VW_CHINA"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_b18766acf180251df3d70593b3a9"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_12b8b63f114bde828b620cf23757",
+  "event_type": "financing_mna",
+  "event_time": "2025-03-03",
+  "time_precision": "day",
+  "available_at": "2025-08-30T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_1a2b394d0665374d97dcf0176429"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_13020a2cdb84f428125aba53e68f",
+  "event_type": "financing_mna",
+  "event_time": "2021-05-17",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_abe662e978660081cb5bb4cc1337",
+   "evidence_bd0b58a26c5de18f690135fb8cce"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_178835628c718289b9967ea89d39",
+  "event_type": "litigation_penalty",
+  "event_time": "2022-07-20",
+  "time_precision": "day",
+  "available_at": "2024-04-20T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_0a59f830df2e8efbb5747eefe592",
+   "evidence_9298b7d2b44e432247f105fcbcba"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_19895fc9a4c1fc61a3278608c005",
+  "event_type": "capacity_expansion",
+  "event_time": "2020-12-28",
+  "time_precision": "day",
+  "available_at": "2024-09-03T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "PRD_POWER_BATTERY"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_758bae25e38009e4c12f272833f6"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_1c0be949678a39d6d498b2144cdc",
+  "event_type": "financing_mna",
+  "event_time": "2019-06-30",
+  "time_precision": "day",
+  "available_at": "2024-04-30T20:00:00+08:00",
+  "subject_ids": [
+   "CALB"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_00fb300957641011643c46c5c1c3"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_1e4c2bc5cbc5b1a45a64d634c12e",
+  "event_type": "capacity_expansion",
+  "event_time": "2022-02-16",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_491b352d8e6bd42504a4661a2e5e",
+   "evidence_49f3a78d740317ee77ba04df88cf",
+   "evidence_c5c63d29e7520e18b55c7e3e0a85"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_26fe2131242b6a814bade9a8d52d",
+  "event_type": "policy_release",
+  "event_time": "2024-06-04",
+  "time_precision": "day",
+  "available_at": "2024-06-04T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_CARBON_FOOTPRINT_2024"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_a7ff2ce795f57b6f18ab44fb8fdb"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_2a7ca66d22f20a19b3802109e96d",
+  "event_type": "policy_release",
+  "event_time": "2024-05-30",
+  "time_precision": "day",
+  "available_at": "2024-05-30T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_ENERGY_CARBON_ACTION_2024"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_cb67bd40a376fa7dec8a8ab7b038"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_3013d0432814e8eba27cfe5b3e70",
+  "event_type": "litigation_penalty",
+  "event_time": "2010-06-09",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_515d7b4644cb6904ba584c1c1b47",
+   "evidence_634944ab23e9c8e79006d364962c",
+   "evidence_6f364c77c166321dc2b4ce19457d",
+   "evidence_895f8ea9960bdbc1613477ef8253",
+   "evidence_f5061e57dd96bc50c3dde15e2550"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_31272d7210f07a547aa54b5f22ae",
+  "event_type": "financing_mna",
+  "event_time": "2023-12-01",
+  "time_precision": "day",
+  "available_at": "2024-04-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_94d8edaa78969a59da0929f2b150",
+   "evidence_e7746c98a456e96d523c118b86aa"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_31640544f5314aa1b7e686a82d2c",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-09-05",
+  "time_precision": "day",
+  "available_at": "2024-04-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "ORG_DAIMLER",
+   "REG_US"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_dc5497bd8abcbbe183785a446f51"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_368e78d254ef58694fc1d9db101e",
+  "event_type": "financing_mna",
+  "event_time": "2025-03-11",
+  "time_precision": "day",
+  "available_at": "2025-03-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_2e755ee8ac92e95e3b65704f181b",
+   "evidence_59d50f1129f6ca722ba163e0d3c9",
+   "evidence_9ae2b32e5a7f7a60ab3d2c8572b9",
+   "evidence_c595c4dbb5f7b0443f1af3d8c47b",
+   "evidence_da96a17f511d35f2a826b312de53",
+   "evidence_e245a03792ca3931e99e4fd47262"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_36bd54bf5c7dec25bf5998874bd9",
+  "event_type": "customer_cooperation",
+  "event_time": "2023-06-15",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "ORG_ABS",
+   "PRD_LFP"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_1a5f7f5e802cfa461a4c0b18f6b1",
+   "evidence_c630d3989f460c7e03d537527aca"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_39731fcfdfbc45218d62cdf14d75",
+  "event_type": "financing_mna",
+  "event_time": "2025-05-20",
+  "time_precision": "day",
+  "available_at": "2025-07-31T23:59:59.999999+08:00",
+  "subject_ids": [
+   "CATL"
+  ],
+  "affected_ids": [
+   "REG_HU"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_5703f5cd8a5614d23b42d3b05298"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_419f6d04131e4ea76681dd04baf2",
+  "event_type": "financing_mna",
+  "event_time": "2009-07-30",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_77c2c223b18fbe7dd82471199313"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_425637729954ee7d99ef6c76db56",
+  "event_type": "financing_mna",
+  "event_time": "2024-06-13",
+  "time_precision": "day",
+  "available_at": "2024-09-03T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_2dea8d4647ec686569778cf838bc"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_453bbfa375d4c8d5d7d38aa2cd46",
+  "event_type": "financing_mna",
+  "event_time": "2025-05-23",
+  "time_precision": "day",
+  "available_at": "2025-07-31T23:59:59.999999+08:00",
+  "subject_ids": [
+   "CATL"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_2b8bcf8d38be89aebefb942420db"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_49e8753d2ae7fc04f533a886c87a",
+  "event_type": "financing_mna",
+  "event_time": "2023-12-29",
+  "time_precision": "day",
+  "available_at": "2024-03-27T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [
+   "REG_HU"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_bdb8310e0f42f775e48a2331e670"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_4b97af25fed2b027dd22cf05c92d",
+  "event_type": "new_product",
+  "event_time": "2025-03-24",
+  "time_precision": "day",
+  "available_at": "2025-08-22T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_dbe664f43dc5a43d86123eddb6f1"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_59c295b9fbeecf006bebf7082360",
+  "event_type": "financing_mna",
+  "event_time": "2025-01-14",
+  "time_precision": "day",
+  "available_at": "2025-08-22T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_c75b5b9832a029c1851d4b547aec"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_603aa37c73a6d9da777c5128bd38",
+  "event_type": "litigation_penalty",
+  "event_time": "2007-06-11",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_3d4522adde82c21149b3f2f1fa90",
+   "evidence_546b80e8f0e80fe4c48c07ea8d91",
+   "evidence_58831a2ee05f2e1e15e3e37af49d",
+   "evidence_65058a6be2721082a15c627ddc16",
+   "evidence_72d9a2722871fe06dfb14064e14f",
+   "evidence_858a4549a8f2e69640c4de707cf0",
+   "evidence_9747fac6d1e9b34ed698c993c687",
+   "evidence_a151c7f8391d875eaa6de1ce4127",
+   "evidence_c78c51b36aa8afd6770439dc8d73"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_6b93ad07913d46e60cdcd9fd8a83",
+  "event_type": "policy_release",
+  "event_time": "2024-06-19",
+  "time_precision": "day",
+  "available_at": "2024-06-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_LITHIUM_RULES_2024"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_e6ed1a8fae0b3c4eba8b4c3f319e"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_6c2b30dd25e9a35930ffe11dd635",
+  "event_type": "customer_cooperation",
+  "event_time": "2014-11-06",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_3849ba5168f2d09924b5c3fec0d6"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_6e1e529fb8d2fe8fb3dcf24ec15d",
+  "event_type": "financing_mna",
+  "event_time": "2016-07-25",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_7d3a0ede3b8ee31a3a1c68bffcfa"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_70f8acd2a3de2144df78b9ed4037",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-10-24",
+  "time_precision": "day",
+  "available_at": "2024-04-20T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [
+   "REG_US"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_8c673ac11c5cecf6dc9b7001793b"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_71f7ff150bfee0ca54a715bc8b1e",
+  "event_type": "policy_release",
+  "event_time": "2020-12-03",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_af2593f86881f1d303608233cf72"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_784bda3894228b10568d55e5bd31",
+  "event_type": "policy_release",
+  "event_time": "2026-07-01",
+  "time_precision": "day",
+  "available_at": "2025-07-31T23:59:59.999999+08:00",
+  "subject_ids": [
+   "CATL"
+  ],
+  "affected_ids": [
+   "PRD_POWER_BATTERY"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_bc883606c831417747f150a332cf"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_7b9e7887c2fb27aea68038596cbd",
+  "event_type": "litigation_penalty",
+  "event_time": "2017-05-11",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_0ef9e5d3cc79d5308f20c7c66b20",
+   "evidence_53be00606ea296ed4af06249bb9f",
+   "evidence_c570dce589be0edc7e2d593aeab6",
+   "evidence_d2a072df6b6071b028eeba5a4e56",
+   "evidence_f71f7a56da93747ddb8a30606d36"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_7c3f26d0ea7ae169da66f4e3c5ad",
+  "event_type": "customer_cooperation",
+  "event_time": "2023-06-14",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "ORG_POWIN",
+   "PRD_LFP"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_899bc3fdae3259fc81d5bbfa0cba",
+   "evidence_f7bfa2b9e7ba24b085bdfe62490f"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_7c85d3a3de0cdcacf9b340f78c3b",
+  "event_type": "policy_release",
+  "event_time": "2023-08-01",
+  "time_precision": "day",
+  "available_at": "2023-08-01T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_NEV_PURCHASE_TAX_2023"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_95662b172512955bca3968a797f7"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_7cd385dd6245b0812a5902671e22",
+  "event_type": "earnings_change",
+  "event_time": "2023-06-30",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_58609af3137837c41be5d0f47673"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_8ed30d759d731a476e6a16ff6a55",
+  "event_type": "financing_mna",
+  "event_time": "2018-06-30",
+  "time_precision": "day",
+  "available_at": "2023-09-27T16:30:00+08:00",
+  "subject_ids": [
+   "CALB"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_17e2c1e87b6998dd3be9e0353bb2"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_8f27c5a78c174884c0383b134fb3",
+  "event_type": "customer_cooperation",
+  "event_time": "2021-08-31",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_411e419386a63df23c27d7c698e9",
+   "evidence_732a9a34da17a515926ac129c0f4",
+   "evidence_8860c014a9f0669b0160ccc6ade6"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_93582e89ed6b9b2778bf871ace76",
+  "event_type": "litigation_penalty",
+  "event_time": "2009-09-15",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_1ec7687db69740831143e1a0ddc0",
+   "evidence_5cc4500c221a95fe8272a069b46c",
+   "evidence_878d722b0942f1afafaf2edc72ee",
+   "evidence_ca05b84aae1b0a6cd37595a7f871",
+   "evidence_e54ad32219b47b526f9df78bf9e0"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_98452faa827236818f17700bfb37",
+  "event_type": "customer_cooperation",
+  "event_time": "2021-04-30",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_58e84d79fc820969c751bee80825",
+   "evidence_c19125fe92eee143ce9251f23264",
+   "evidence_d74409ca8b408acb5d715111e8ad"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_9a20078d42260534a3d307e4e13e",
+  "event_type": "financing_mna",
+  "event_time": "2023-08-26",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_453d0253b628e284aeb7da5f165e",
+   "evidence_52d72bf520c4c69883026bad0ee6",
+   "evidence_d2e82a207395d117783710d7f007"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_9b46b8eeaa64d3d4bfc72250b67a",
+  "event_type": "financing_mna",
+  "event_time": "2023-04-13",
+  "time_precision": "day",
+  "available_at": "2024-04-20T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_dd4a5bcec037e4072990749ad4cb"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_9d09880cb1481ed7a4c319db9d47",
+  "event_type": "policy_release",
+  "event_time": "2022-03-21",
+  "time_precision": "day",
+  "available_at": "2022-03-21T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_STORAGE_PLAN_2022"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_87eef5fab0aa7294377553d09498"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_a3fa3fe0cc8d00ca2488a953057e",
+  "event_type": "customer_cooperation",
+  "event_time": "2022-01-10",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_19731f20934c1901bdb0045637a1",
+   "evidence_b42c0510b6fb00153106531b1816",
+   "evidence_c1cb03d7d993d8b1f20056381df6"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_b8e59b9734a9dae55bc0f07b01f8",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-01-31",
+  "time_precision": "day",
+  "available_at": "2024-04-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_bb5c001ca88c8b696af78a28d096"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_b95292905e58a6d8c4fffd7fb3b8",
+  "event_type": "capacity_expansion",
+  "event_time": "2021-10-27",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "PRD_ESS_BATTERY"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_05223acbc3e63f48be2e51aa700d",
+   "evidence_3591f8987b8a2b2d6d4682e18fa6",
+   "evidence_d2d9302d8325ab857bc613f37b6a"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_bafb922230053296958b067ee792",
+  "event_type": "financing_mna",
+  "event_time": "2022-10-31",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_42c85a9d51dc8fc6c50c934da3d8",
+   "evidence_6e4441faac4486bd9e8c8a1a679d",
+   "evidence_d1bb79b29a7f256e5c61bb3ac84e"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_bdca0b4b906b651faf2c63b0faa3",
+  "event_type": "litigation_penalty",
+  "event_time": "2023-11-17",
+  "time_precision": "day",
+  "available_at": "2024-04-20T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_4b52d38177e4073dc5e5f61ded6c",
+   "evidence_76f618e6d9597f50954a1c4615e9",
+   "evidence_c8307616b4c4280f187169be1fe0"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_c7d1d806bdd79ad162a7b1fd05a9",
+  "event_type": "policy_release",
+  "event_time": "2021-07-23",
+  "time_precision": "day",
+  "available_at": "2021-07-23T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_STORAGE_GUIDANCE_2021"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_fa4dcdb32df78c1f17df4bc1b141"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_d05c6ac6b63db652d2bef48a9f4c",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-07-27",
+  "time_precision": "day",
+  "available_at": "2024-04-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "REG_TH"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_4613bc8b08d3eb8bee3890501e0c",
+   "evidence_5132674f97a379d0948ff5761b18"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_d31b8ba8233abb63a30c92590672",
+  "event_type": "financing_mna",
+  "event_time": "2023-01-17",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_1c563facb6b653ed40f5ffbf3402",
+   "evidence_1f45b5029d6473e56e557bcc8753",
+   "evidence_42b3c7b69e275f53be537ad3423f",
+   "evidence_971a4a51b93781188a3f87cf8be8",
+   "evidence_a5df8ae18aff6531fdad818fd2a6",
+   "evidence_aba37eb322843f3e884a9e8189ea",
+   "evidence_d3f67ec886e50664c354f8cbf52a"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_d70fbdb37964be23ba7a16e314d6",
+  "event_type": "financing_mna",
+  "event_time": "2025-05-06",
+  "time_precision": "day",
+  "available_at": "2025-08-27T22:00:00+08:00",
+  "subject_ids": [
+   "CALB"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_f3f033560702f25aefcfdfb6c6ea"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_d8ff46990711b95fa9c3c17f8129",
+  "event_type": "policy_release",
+  "event_time": "2024-04-02",
+  "time_precision": "day",
+  "available_at": "2024-04-02T23:59:59.999999+08:00",
+  "subject_ids": [
+   "POLICY_STORAGE_DISPATCH_2024"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_8408baa2d962de63402a4f82d9e0"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_da298a72d667be25bae3ab9fb93d",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-12-31",
+  "time_precision": "day",
+  "available_at": "2025-04-29T22:38:00+08:00",
+  "subject_ids": [
+   "CALB"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_b2c2d527182f637fdfd4cc273b4c"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_dac38127c13090f9b68d1983c2b0",
+  "event_type": "litigation_penalty",
+  "event_time": "2007-11-02",
+  "time_precision": "day",
+  "available_at": "2023-08-29T23:59:59.999999+08:00",
+  "subject_ids": [
+   "BYD"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_2b86593471ce7a51878c2e41f045",
+   "evidence_4aa8c12c718a8c30060996b70d2b",
+   "evidence_59e18a7bc706cee23a7a60a37472",
+   "evidence_78cc3328ba5a022f6affcab8c5c6",
+   "evidence_84803f909566071f2c61c47f3da1"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_dc358241066b3143824ee4cd4329",
+  "event_type": "financing_mna",
+  "event_time": "2025-05-20",
+  "time_precision": "day",
+  "available_at": "2025-07-31T23:59:59.999999+08:00",
+  "subject_ids": [
+   "CATL"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_34dfb20ab0631e7ea40fb7554907"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_e2add6c7e81fe47792e2f2a6acde",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-03-17",
+  "time_precision": "day",
+  "available_at": "2024-04-19T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_6d7f8739582f1068df0739b02c7e"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_eba6f73af87a2a7c5bd999e2ac83",
+  "event_type": "capacity_expansion",
+  "event_time": "2023-06-08",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "PRD_LARGE_CYLINDRICAL",
+   "REG_HU"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_45e23cd95e8c80cd1ed0f05c2e6a",
+   "evidence_ed71efbd23299af38b30dce82610"
+  ],
+  "status": "planned",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_efb7e70868c59ac9927aa6a75c7d",
+  "event_type": "litigation_penalty",
+  "event_time": "2023-12-18",
+  "time_precision": "day",
+  "available_at": "2024-04-20T23:59:59.999999+08:00",
+  "subject_ids": [
+   "GOTION"
+  ],
+  "affected_ids": [],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_31cf5dbe47a8a918a0a5d83027b6",
+   "evidence_b8d51bd5fb6c5531a953c62a82c2",
+   "evidence_e2adf4259dd4f4366ae583f4822c"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_f06c71c669e6c086471f7d3d13cb",
+  "event_type": "customer_cooperation",
+  "event_time": "2023-06-15",
+  "time_precision": "day",
+  "available_at": "2024-09-03T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "ORG_ABS"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_784d05b654e09359130e945374de"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ },
+ {
+  "event_id": "event_f0c2b74e67a44e7764be774c70b3",
+  "event_type": "capacity_expansion",
+  "event_time": "2021-11-04",
+  "time_precision": "day",
+  "available_at": "2023-08-25T23:59:59.999999+08:00",
+  "subject_ids": [
+   "EVE"
+  ],
+  "affected_ids": [
+   "PRD_ESS_BATTERY"
+  ],
+  "polarity": "uncertain",
+  "evidence_ids": [
+   "evidence_8115a3aabed0d5f385784937f00b",
+   "evidence_838b945b0b939f586c81124ee9ec",
+   "evidence_ac0100b1b2aee3419a6bb36d9608"
+  ],
+  "status": "occurred",
+  "review_status": "candidate",
+  "extractor_version": "battery-event-rules-v3-policy-and-nine-types"
+ }
+]

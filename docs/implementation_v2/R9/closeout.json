@@ -1,0 +1,41 @@
+{
+  "stage": "R9",
+  "scope": "Seven-page dashboard; R10 not started",
+  "code_and_nonhuman_checks": "passed",
+  "overall_stage_status": "partial_pending_human_browser_review",
+  "run_id": "battery_r9_verify_001",
+  "run_status": "building",
+  "acceptance_profile": "verification",
+  "profile_acceptance": "not_run",
+  "published_snapshot": false,
+  "r9_targeted_tests": 25,
+  "offline_regression": {
+    "tests": 444,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "online_tests_executed": false,
+  "online_tests_not_executed": 4,
+  "real_data_apptest_checks": {
+    "passed": 14,
+    "failed": 0
+  },
+  "session_report_id": "report_cfd8c868f4d3907fcdf2",
+  "report_state": "draft",
+  "files": {
+    "report_cfd8c868f4d3907fcdf2.md": "2297c03ad2c60f4169657f73472ef0d9a070985faa862c555b416f50316e66fe",
+    "report_cfd8c868f4d3907fcdf2.html": "03091b91ee1ceac90521e1d160f6f39b40567bf682d74939c716091c08bedd07",
+    "report_cfd8c868f4d3907fcdf2_card.md": "df138f30a9e63f58b69fd10c60976e27b78f3297bfa32988e6b558bf7f81be5a"
+  },
+  "code_version": "sha256:b75565ebb14dd9684d28ba213854284287a258a9fe041d0fe99f0e3bf55b103b",
+  "human_browser_review": {
+    "status": "not_performed",
+    "reviewer_id": null,
+    "reviewed_at": null
+  },
+  "financial_facts": 0,
+  "human_approved_relations": 0,
+  "research_cutoff_confirmation": "pending_user",
+  "recorded_at": "2026-10-27T10:46:53.210256+08:00"
+}

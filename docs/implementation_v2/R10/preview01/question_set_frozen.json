@@ -1,0 +1,402 @@
+{
+ "schema_version": "2.0.0",
+ "question_set_version": "battery-acceptance-v1-r10",
+ "split": "acceptance",
+ "status": "frozen_questions_awaiting_human_labels",
+ "note": "Independent from the development set. No threshold tuning on this set. Bind labels to the generated corpus_binding before scoring.",
+ "questions": [
+  {
+   "question_id": "acc_001",
+   "query": "宁德时代在2024年度披露了哪些电池安全技术进展？",
+   "intent": "fact",
+   "company_ids": [
+    "CATL"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_002",
+   "query": "比亚迪的海外生产基地建设情况如何？",
+   "intent": "fact",
+   "company_ids": [
+    "BYD"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_003",
+   "query": "亿纬锂能如何介绍大圆柱电池的应用方向？",
+   "intent": "fact",
+   "company_ids": [
+    "EVE"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_004",
+   "query": "国轩高科披露了哪些储能产品及应用场景？",
+   "intent": "fact",
+   "company_ids": [
+    "GOTION"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_005",
+   "query": "中创新航如何描述研发体系和技术平台？",
+   "intent": "fact",
+   "company_ids": [
+    "CALB"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_006",
+   "query": "宁德时代2024年研发投入与2023年相比如何变化？",
+   "intent": "comparison",
+   "company_ids": [
+    "CATL"
+   ],
+   "comparable_periods": [
+    "2023",
+    "2024"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00"
+  },
+  {
+   "question_id": "acc_007",
+   "query": "比亚迪与国轩高科2024年经营现金流是否具备同口径比较条件？",
+   "intent": "comparison",
+   "company_ids": [
+    "BYD",
+    "GOTION"
+   ],
+   "comparable_periods": [
+    "2024"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00"
+  },
+  {
+   "question_id": "acc_008",
+   "query": "亿纬锂能2025年上半年收入同比变化的计算需要哪些输入？",
+   "intent": "comparison",
+   "company_ids": [
+    "EVE"
+   ],
+   "comparable_periods": [
+    "2025H1",
+    "2024H1"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00"
+  },
+  {
+   "question_id": "acc_009",
+   "query": "宁德时代与中创新航的产品技术路线有哪些相同点？",
+   "intent": "comparison",
+   "company_ids": [
+    "CATL",
+    "CALB"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_010",
+   "query": "宁德时代披露的客户合作关系中有哪些可追溯原文依据？",
+   "intent": "relation",
+   "company_ids": [
+    "CATL"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_011",
+   "query": "比亚迪的动力电池业务与储能业务如何关联？",
+   "intent": "relation",
+   "company_ids": [
+    "BYD"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_012",
+   "query": "国轩高科与海外合作方的项目属于计划还是已经投产？",
+   "intent": "relation",
+   "company_ids": [
+    "GOTION"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_013",
+   "query": "亿纬锂能披露的供应链保障措施有哪些？",
+   "intent": "relation",
+   "company_ids": [
+    "EVE"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_014",
+   "query": "宁德时代如何描述市场竞争加剧带来的经营风险？",
+   "intent": "risk",
+   "company_ids": [
+    "CATL"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_015",
+   "query": "比亚迪披露的汇率风险与应对措施是什么？",
+   "intent": "risk",
+   "company_ids": [
+    "BYD"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_016",
+   "query": "中创新航披露了哪些与技术迭代有关的不确定性？",
+   "intent": "risk",
+   "company_ids": [
+    "CALB"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_017",
+   "query": "电池企业如何描述2025年上半年储能需求的变化？",
+   "intent": "trend",
+   "company_ids": [],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_018",
+   "query": "截止研究日期，五家公司的全固态电池量产时间是否都有确定披露？",
+   "intent": "insufficiency",
+   "company_ids": [],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_019",
+   "query": "宁德时代2032年度的经审计营业收入是多少？",
+   "intent": "no_answer_probe",
+   "company_ids": [
+    "CATL"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  },
+  {
+   "question_id": "acc_020",
+   "query": "国轩高科在海王星无人矿区的电池合同编号是什么？",
+   "intent": "no_answer_probe",
+   "company_ids": [
+    "GOTION"
+   ],
+   "label_status": "unlabeled",
+   "relevant_chunk_ids": [],
+   "annotator_id": null,
+   "annotator_type": null,
+   "labeled_at": null,
+   "should_answer": null,
+   "necessary_facts": null,
+   "expected_insufficiency": null,
+   "relevance_grades": null,
+   "cutoff": "2025-08-30T23:59:59.999999+08:00",
+   "comparable_periods": []
+  }
+ ],
+ "corpus_binding": {
+  "document_manifest_hash": "b0a6c873518d465ce9a043ee7f1f1c8ff95106b99a1636d1b63af270bdb881fe",
+  "parser_version": "real-local-v2.1",
+  "chunker_version": "source-locator-v2.1",
+  "research_cutoff": "2025-08-30T23:59:59.999999+08:00",
+  "chunk_ids_sha256": "a68e98cad3f1554f634d42797404cd46cd8651e1af72d16f2caa836c6a088357"
+ }
+}

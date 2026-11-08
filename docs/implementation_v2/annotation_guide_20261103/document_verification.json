@@ -1,0 +1,20 @@
+﻿{
+    "guide":  "docs/方向一_数据标注与人工核对操作指南_20261103.md",
+    "guide_sha256":  "ea5036b0788898a2fc8e1b2e2d6b1f00b4466c4641e5804124e836d9cd179518",
+    "task_document":  "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md",
+    "task_document_sha256":  "2ce0a3e6c8d3561a2384c8a11ff43ce1813ccb95c96336bedeb1e284ca464c6d",
+    "lines":  359,
+    "local_links_checked":  48,
+    "broken_links":  [
+
+                     ],
+    "source_navigation_rows":  33,
+    "verified_sources":  33,
+    "paired_code_fences":  true,
+    "positive_grade_rule_clarified_in_tasks":  true,
+    "task_row_count":  30,
+    "gold_or_human_records_created":  0,
+    "source_files_renamed":  false,
+    "production_modified":  false,
+    "full_regression_rerun":  false
+}

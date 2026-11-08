@@ -1,0 +1,11 @@
+{
+ "passed": true,
+ "main_run": "battery_offline_verify_001",
+ "clean_run": "offline_clean_verify_001",
+ "profile": "verification",
+ "cutoff_confirmed": false,
+ "online_executed": false,
+ "overall_final_acceptance_completed": false,
+ "source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "finished_at": "2026-10-29T20:32:02.988785+08:00"
+}

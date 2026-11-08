@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/review_industry_metrics.py",
+    "list",
+    "--config",
+    "config/industry/battery_r6_verification.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.172
+}

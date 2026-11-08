@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/replay_industry_questions.py",
+    "--run-id",
+    "battery_followup_verify_006",
+    "--questions",
+    "config/industry/retrieval_acceptance_questions_v1.json",
+    "--output",
+    "docs/implementation_v2/core_closure_20261028/real_replay_before"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 79.656
+}

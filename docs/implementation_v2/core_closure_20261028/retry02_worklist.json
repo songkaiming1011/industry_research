@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/prepare_industry_reviews.py",
+    "--config",
+    "config/industry/battery_core_verification.json",
+    "--run-id",
+    "battery_core_verify_002",
+    "--output",
+    "evaluation/human_work_core002_20261028"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 46.031
+}

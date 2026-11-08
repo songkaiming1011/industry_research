@@ -1,0 +1,24 @@
+{
+  "status": "planned_not_collected",
+  "scheme": "V2.0",
+  "actual_verified_sources": 0,
+  "actual_verified_core_metrics": 0,
+  "research_cutoff": null,
+  "company_ids": ["CATL", "BYD", "CALB", "EVE", "GOTION"],
+  "first_batch": "5-10 actual exchange/company documents, verify bytes, issuer identity and disclosure dates before any expansion",
+  "m1": "20-30 independent local sources covering all five companies; at least six actual comparable core metrics require source/cell verification",
+  "m2_source_targets": [
+    {"kind": "annual_reports", "periods": ["2022", "2023"], "target_count": 10},
+    {"kind": "interim_reports", "periods": ["2023H1"], "target_count": 5},
+    {"kind": "independent_company_product_or_technology_disclosures", "target_count": 15},
+    {"kind": "independent_investment_capacity_or_cooperation_announcements", "target_count": 10},
+    {"kind": "independent_governance_regulatory_or_risk_disclosures", "target_count": 5},
+    {"kind": "government_policy_or_original_industry_statistics", "target_count": 5}
+  ],
+  "m2_target_total": 50,
+  "counting_policy": "Target slots are not manifest entries. Merge common source_document_key and original URL identities. Reposts, extracted tables, chunks and excerpts do not increase original-source counts.",
+  "financial_policy": "Read exact original table cells with programs. Preserve disclosure date, period, unit, currency, consolidated/segment scope and locator. Never inherit legacy verified. Missing common indicators remain missing until an actual sourced replacement is found.",
+  "review_policy": "No human reviews have been performed or generated. Actual later reviews must use real review records; model_review cannot count as human approval.",
+  "date_policy": "Resolve the research cutoff only after actual disclosure dates are verified. Do not invent dates or postpone the cutoff solely to meet a document quota. If planned types are unavailable, record the gap and source a different independent document.",
+  "needed_input": "Accessible local original files or verifiable exchange/company disclosure URLs, with publication-date evidence and permitted-use information. No API keys are requested in conversation."
+}

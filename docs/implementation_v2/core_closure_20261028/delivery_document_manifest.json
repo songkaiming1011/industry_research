@@ -1,0 +1,32 @@
+{
+ "local_links_valid": true,
+ "production_source_frozen": true,
+ "documents": [
+  {
+   "path": "docs/implementation_v2/core_closure_20261028/核心闭环补充实施与验收报告.md",
+   "bytes": 15891,
+   "sha256": "861c3d1b943e48769b8ad484b8cc5982fdf419ff8f50222c6bbe3be6986a3f33"
+  },
+  {
+   "path": "docs/implementation_v2/core_closure_20261028/问题作答与人工裁决操作指南.md",
+   "bytes": 5097,
+   "sha256": "6c0bf8146e62163bf354495cdd691662c345777cb5d29c0e12270788778538cc"
+  },
+  {
+   "path": "docs/implementation_v2/core_closure_20261028/closeout.json",
+   "bytes": 2490,
+   "sha256": "8df0f1bcd5b4c02d62ac0643f665055e474d8939d9464996eb2379821705aba9"
+  },
+  {
+   "path": "docs/implementation_v2/README.md",
+   "bytes": 9131,
+   "sha256": "e8c4b1d0b9ffddcbd439a15249fab96681ee3368f6f7940575b12a05d61a8234"
+  },
+  {
+   "path": "docs/方向一_R1-R10未完成事项与后续执行方案_20261028.md",
+   "bytes": 38956,
+   "sha256": "1368f7a284957653853c5419a804ed91d33829be8baf23c8c85510d3530220c5"
+  }
+ ],
+ "readback_edits": "Wording and in-progress-history clarification only; no run artifact changes"
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\offline_entry.py",
+    "scripts/export_industry_delivery.py",
+    "--config",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\verification_config.json",
+    "--run-id",
+    "battery_offline_verify_001",
+    "--output",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\delivery",
+    "--support-document",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\network\\model_origin_verification.json",
+    "--support-document",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\操作与核对指南.md"
+  ],
+  "exit_code": 0,
+  "seconds": 24.297,
+  "source_before": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "source_after": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+  "source_unchanged": true,
+  "finished_at": "2026-10-29T20:31:03.943759+08:00",
+  "log": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\delivery_index.log"
+}

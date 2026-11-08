@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "added_policy_bodies": 8,
+  "total_registered_documents": 33,
+  "independent_sources": 33,
+  "cutoff_confirmed": false,
+  "checks": [
+    {
+      "document_id": "POL_STORAGE_GUIDANCE_2021",
+      "sha256": "0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb",
+      "public_date": "2021-07-23",
+      "document_signature_date": "2021-07-15",
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/202107/t20210723_1291321_ext.html",
+      "selector": ".detail",
+      "paragraphs": 46,
+      "characters": 4041,
+      "note": "Official landing PubDate. Landing signature July15 differs from later administrative PDF July19; use landing body, not that PDF.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_LITHIUM_RULES_2024",
+      "sha256": "5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0",
+      "public_date": "2024-06-19",
+      "document_signature_date": "2024-06-18",
+      "source_url": "https://gxj.hlbe.gov.cn/upload_hlbe/download?siteId=48&id=602780",
+      "selector": null,
+      "paragraphs": 229,
+      "characters": 4923,
+      "note": "Official local-government landing shows public2024-06-19; PDF header/title and effective2024-06-20 checked. Central site returned403.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_STORAGE_DISPATCH_2024",
+      "sha256": "f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c",
+      "public_date": "2024-04-02",
+      "document_signature_date": "2024-04-02",
+      "source_url": "https://zfxxgk.nea.gov.cn/2024-04/02/c_1310771072.htm",
+      "selector": "td.detail",
+      "paragraphs": 26,
+      "characters": 2422,
+      "note": "Official archived PubDate2024-04-02 17:18:38 and document signature checked.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_CARBON_FOOTPRINT_2024",
+      "sha256": "8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a",
+      "public_date": "2024-06-04",
+      "document_signature_date": "2024-05-22",
+      "source_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202406/W020240604697785022042.pdf",
+      "selector": null,
+      "paragraphs": 208,
+      "characters": 5307,
+      "note": "Official landing PubDate and office printing date June4; document signature May22 is not substituted for public date. PDF printed pages6-15, physical pages1-10.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_ENERGY_GUIDANCE_2024",
+      "sha256": "1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32",
+      "public_date": "2024-10-15",
+      "document_signature_date": "2024-03-18",
+      "source_url": "https://is.mofcom.gov.cn/jmxw/art/2024/art_ef804099f1934c93829f6827c375b6c7.html",
+      "selector": "#zoom",
+      "paragraphs": 48,
+      "characters": 5817,
+      "note": "Visible page April18 conflicts with meta PubDate October15; conservatively use later October15. NEA original DOC archived but unsupported, not ingested.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_ENERGY_CARBON_ACTION_2024",
+      "sha256": "62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2",
+      "public_date": "2024-05-30",
+      "document_signature_date": "2024-05-23",
+      "source_url": "https://www.mee.gov.cn/zcwj/gwywj/202405/t20240530_1074495.shtml",
+      "selector": ".content_body_box",
+      "paragraphs": 64,
+      "characters": 7338,
+      "note": "Official PubDate May30, signed May23. Public article explicitly states redacted; no unredacted completeness claim.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_NEV_PURCHASE_TAX_2023",
+      "sha256": "e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4",
+      "public_date": "2023-08-01",
+      "document_signature_date": "2023-06-19",
+      "source_url": "https://yn.mof.gov.cn/tongzhitonggao/202308/t20230801_3899680.htm",
+      "selector": ".my_doccontent",
+      "paragraphs": 14,
+      "characters": 1133,
+      "note": "Official regional fiscal site PubDate and visible public date August1. Tax-law database current page meta2026 excluded from corpus.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    },
+    {
+      "document_id": "POL_STORAGE_PLAN_2022",
+      "sha256": "a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee",
+      "public_date": "2022-03-21",
+      "document_signature_date": "2022-01-29",
+      "source_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202203/P020220321543703119995.pdf",
+      "selector": null,
+      "paragraphs": 399,
+      "characters": 9676,
+      "note": "Official landing PubDate March21, signed January29; linked18-page attachment title checked.",
+      "verified_by": "programmatic_official_source_check",
+      "human_review": false
+    }
+  ],
+  "standard": {
+    "status": "metadata_only_not_ingested",
+    "published_at": "2025-03-28",
+    "effective_at": "2026-07-01",
+    "as_of_cutoff": "planned_not_yet_effective",
+    "full_text": "normal_download_redirected_to_metadata",
+    "mutable_current_status_excluded": true
+  },
+  "excluded": [
+    "MIIT403",
+    "MOFCOM_regulations_explicit_no_automated_collection",
+    "tax_database_PubDate2026",
+    "NEA_original_DOC_unsupported",
+    "standard_body_not_obtained"
+  ]
+}

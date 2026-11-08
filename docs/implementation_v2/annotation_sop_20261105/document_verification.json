@@ -1,0 +1,16 @@
+﻿{
+    "document":  "docs/方向一_数据标注详细步骤规则与存放规范_20261105.md",
+    "sha256":  "9acf825fb960d058f71e851f6303420fecd67b954f78883d0ab304e0a979c39e",
+    "lines":  376,
+    "characters":  13657,
+    "local_links_checked":  16,
+    "broken_file_links":  [
+
+                          ],
+    "paired_code_fences":  true,
+    "workspace_paths_are_proposals":  true,
+    "annotation_workspace_created":  false,
+    "labels_or_human_reviews_created":  0,
+    "production_code_modified":  false,
+    "regression_rerun":  false
+}

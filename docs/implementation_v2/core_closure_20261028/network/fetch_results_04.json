@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "id": "mofcom_energy_2024_page_retry",
+      "url": "https://is.mofcom.gov.cn/jmxw/art/2024/art_ef804099f1934c93829f6827c375b6c7.html",
+      "path": "raw/mofcom_energy_2024_page.html",
+      "exit_code": 0,
+      "http_status": 200,
+      "content_type": "text/html",
+      "sandbox": "approved_escalation_after_TLS_handshake_failure",
+      "tls_verification_disabled": false
+    },
+    {
+      "id": "hlbe_lithium_2024_pdf",
+      "url": "https://gxj.hlbe.gov.cn/upload_hlbe/download?siteId=48&id=602780",
+      "path": "raw/hlbe_lithium_2024_pdf.pdf",
+      "exit_code": 0,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "actual_format": "PDF_header_and_10_pages_verified"
+    }
+  ],
+  "command_template": "curl.exe -L --fail --max-time 45 --connect-timeout 15 --silent --show-error '<url>' -o '<workspace/network/path>' -w '%{http_code}\\n%{url_effective}\\n%{content_type}'",
+  "no_cloud_LLM_requests": true,
+  "restriction": "No further automated access to MOFCOM regulation library after its explicit no-automation notice was observed."
+}

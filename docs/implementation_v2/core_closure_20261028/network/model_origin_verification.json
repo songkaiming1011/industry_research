@@ -1,0 +1,104 @@
+{
+ "schema_version": "2.0.0",
+ "model_id": "BAAI/bge-small-zh-v1.5",
+ "revision": "7999e1d3359715c523056ef9478215996d62a620",
+ "verified_at": "2026-10-28T19:52:40.972127+08:00",
+ "source_endpoint": "https://huggingface.co",
+ "metadata_url": "https://huggingface.co/api/models/BAAI/bge-small-zh-v1.5/revision/7999e1d3359715c523056ef9478215996d62a620?blobs=true",
+ "metadata_sha256": "fe031f92f5799ed00c4fa05ea2caaa85fbc10ee9ce43dfd4308de72772e723e2",
+ "local_manifest_sha256": "428dd270c17ca426ab8934e86c36e338c462b333ecebf1c1764dc54f8fb11a8b",
+ "recorded_license": "mit",
+ "files": [
+  {
+   "file": "1_Pooling/config.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "e25f4f3261cf0c6156611f5b5fdba0825859f4f3",
+   "official_object_hash": "e25f4f3261cf0c6156611f5b5fdba0825859f4f3",
+   "local_sha256": "aaa8861589f80c961a03cc86c7eeaef7605c1676b9ab55329d33a304738769c6",
+   "matches": true
+  },
+  {
+   "file": "README.md",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "20e39cd51a31d3afb1d003a9a4239f527530b1c0",
+   "official_object_hash": "20e39cd51a31d3afb1d003a9a4239f527530b1c0",
+   "local_sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+   "matches": true
+  },
+  {
+   "file": "config.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "f79ec8dfc5812a1d5d7d2e69253eb9054be2246d",
+   "official_object_hash": "f79ec8dfc5812a1d5d7d2e69253eb9054be2246d",
+   "local_sha256": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+   "matches": true
+  },
+  {
+   "file": "config_sentence_transformers.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "dcb0c0d97d09b930d13600b1a773ddb27e441aab",
+   "official_object_hash": "dcb0c0d97d09b930d13600b1a773ddb27e441aab",
+   "local_sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56",
+   "matches": true
+  },
+  {
+   "file": "model.safetensors",
+   "algorithm": "sha256",
+   "local_object_hash": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+   "official_object_hash": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+   "local_sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+   "matches": true
+  },
+  {
+   "file": "modules.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+   "official_object_hash": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+   "local_sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+   "matches": true
+  },
+  {
+   "file": "sentence_bert_config.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "ea85692bff64b0d1917833c31ddbca8ab10f5455",
+   "official_object_hash": "ea85692bff64b0d1917833c31ddbca8ab10f5455",
+   "local_sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf",
+   "matches": true
+  },
+  {
+   "file": "special_tokens_map.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+   "official_object_hash": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+   "local_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+   "matches": true
+  },
+  {
+   "file": "tokenizer.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "cdb3043fc938fc918c06e66cf704c2ba58f88747",
+   "official_object_hash": "cdb3043fc938fc918c06e66cf704c2ba58f88747",
+   "local_sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+   "matches": true
+  },
+  {
+   "file": "tokenizer_config.json",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "3a59388f0fd1bd22dec2ce7902c1be8e1fb84107",
+   "official_object_hash": "3a59388f0fd1bd22dec2ce7902c1be8e1fb84107",
+   "local_sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+   "matches": true
+  },
+  {
+   "file": "vocab.txt",
+   "algorithm": "git_blob_sha1",
+   "local_object_hash": "ca4f9781030019ab9b253c6dcb8c7878b6dc87a5",
+   "official_object_hash": "ca4f9781030019ab9b253c6dcb8c7878b6dc87a5",
+   "local_sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+   "matches": true
+  }
+ ],
+ "passed": true,
+ "weights_downloaded": false,
+ "model_files_modified": false
+}

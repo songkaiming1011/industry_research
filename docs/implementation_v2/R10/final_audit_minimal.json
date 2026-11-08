@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/validate_industry_run.py",
+    "--run-id",
+    "demo_run_002",
+    "--profile",
+    "minimal",
+    "--output",
+    "docs/implementation_v2/R10/final_audit_minimal_result.json"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 94.891
+}

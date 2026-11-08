@@ -1,0 +1,8 @@
+{
+ "passed": true,
+ "expected_exit": 2,
+ "actual_exit": 2,
+ "output_directory_created": false,
+ "previous_snapshot_integrity": true,
+ "previous_snapshot_run": "battery_followup_verify_006"
+}

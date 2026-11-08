@@ -1,0 +1,30 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "hlbe_lithium_2024_page",
+      "url": "https://gxj.hlbe.gov.cn/OpennessContent/show/475279.html",
+      "result": {
+        "chunk_id": "148997",
+        "wall_time_seconds": 0.7852643,
+        "exit_code": 0,
+        "original_token_count": 18,
+        "output": "200\r\nhttps://gxj.hlbe.gov.cn/OpennessContent/show/475279.html\r\ntext/html"
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "id": "battery_standard_2025_download",
+      "url": "https://openstd.samr.gov.cn/bzgk/std/showGb?type=download&hcno=3AB693FAFF5D9716DF61C61D6FD2187A&request_locale=zh_CN",
+      "result": {
+        "chunk_id": "fd8572",
+        "wall_time_seconds": 0.4651803,
+        "exit_code": 0,
+        "original_token_count": 32,
+        "output": "200\r\nhttps://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3AB693FAFF5D9716DF61C61D6FD2187A&refer=outter\r\ntext/html;charset=utf-8"
+      }
+    }
+  }
+]

@@ -1,0 +1,1411 @@
+{
+  "timestamp": "2026-10-22T18:41:52.131553+08:00",
+  "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "packages": {
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "networkx": "3.6.1",
+    "streamlit": "1.56.0",
+    "plotly": "7.1.0",
+    "pyarrow": "23.0.1",
+    "scikit-learn": "1.8.0",
+    "pytest": "9.1.1"
+  },
+  "summary": {
+    "FAIL": 44,
+    "PASS": 21
+  },
+  "checks": [
+    {
+      "name": "runtime_dependencies_declared",
+      "stage": 0,
+      "status": "FAIL",
+      "expected": [
+        "networkx",
+        "plotly",
+        "pyarrow",
+        "streamlit"
+      ],
+      "actual": [
+        "networkx",
+        "plotly",
+        "pyarrow",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "no_hardcoded_credentials",
+      "stage": 0,
+      "status": "FAIL",
+      "expected": "credentials read from environment; values never printed",
+      "actual": [
+        {
+          "file": "config.py",
+          "line": 7,
+          "variable": "TUSHARE_TOKEN"
+        },
+        {
+          "file": "config.py",
+          "line": 12,
+          "variable": "QWEN_API_KEY"
+        }
+      ]
+    },
+    {
+      "name": "five_companies",
+      "stage": 1,
+      "status": "PASS",
+      "expected": ">=5",
+      "actual": 5
+    },
+    {
+      "name": "implementation_document_count",
+      "stage": 1,
+      "status": "FAIL",
+      "expected": ">=20 (implementation stage 1)",
+      "actual": 7
+    },
+    {
+      "name": "final_document_count",
+      "stage": 10,
+      "status": "FAIL",
+      "expected": ">=50 (detailed design 11.6)",
+      "actual": 7
+    },
+    {
+      "name": "original_files_exist",
+      "stage": 1,
+      "status": "FAIL",
+      "expected": "all manifest files exist",
+      "actual": [
+        "CATL_2023_Annual",
+        "BYD_2023_Annual",
+        "CALB_2023_Annual",
+        "EVE_2023_Annual",
+        "GOTION_2023_Annual",
+        "Policy_NEV_2023",
+        "Research_Battery_2024Q1"
+      ]
+    },
+    {
+      "name": "sources_are_resolvable",
+      "stage": 1,
+      "status": "FAIL",
+      "expected": "no placeholder URLs",
+      "actual": [
+        "CATL_2023_Annual",
+        "BYD_2023_Annual",
+        "CALB_2023_Annual",
+        "EVE_2023_Annual",
+        "GOTION_2023_Annual",
+        "Policy_NEV_2023",
+        "Research_Battery_2024Q1"
+      ]
+    },
+    {
+      "name": "chunk_manifest_consistency",
+      "stage": 2,
+      "status": "FAIL",
+      "expected": "all chunks registered",
+      "actual": [
+        "BYD_2023_Q1",
+        "BYD_2023_Q2",
+        "BYD_2023_Q3",
+        "BYD_BladeBattery_2023",
+        "Battery_Material_Shortage_2023",
+        "Battery_Safety_Standard_2023",
+        "CALB_2023_Q1",
+        "CALB_2023_Q2",
+        "CALB_2023_Q3",
+        "CALB_Guangzhou_2023",
+        "CATL_2023_Q1",
+        "CATL_2023_Q2",
+        "CATL_2023_Q3",
+        "CATL_Capacity_2023",
+        "EVE_2023_Q1",
+        "EVE_2023_Q2",
+        "EVE_2023_Q3",
+        "EVE_46Series_2023",
+        "GOTION_2023_Q1",
+        "GOTION_2023_Q2",
+        "GOTION_2023_Q3",
+        "GOTION_VW_2023",
+        "Policy_Battery_Recycling_2022",
+        "Policy_Battery_Standard_GB38031",
+        "Policy_Carbon_Neutral_2023",
+        "Policy_Lithium_Resource_2023",
+        "Research_Battery_2023_Annual",
+        "Research_EV_Market_2023H2",
+        "Research_Global_Battery_2023",
+        "Research_Supply_Chain_2023",
+        "Research_Technology_Trend_2024"
+      ]
+    },
+    {
+      "name": "missing_pdf_rejected",
+      "stage": 2,
+      "status": "FAIL",
+      "expected": "explicit failure",
+      "actual": {
+        "returned_paragraphs": 5,
+        "missing_rejected": false
+      }
+    },
+    {
+      "name": "real_html_content_parsed",
+      "stage": 2,
+      "status": "FAIL",
+      "expected": "read AUDIT_REAL_HTML_7391 from file",
+      "actual": "宁德时代2023年年度报告 HTML文档正文内容。"
+    },
+    {
+      "name": "real_csv_content_parsed",
+      "stage": 2,
+      "status": "FAIL",
+      "expected": "read AUDIT_REAL_CSV_7391 from file",
+      "actual": "CSV表格数据行"
+    },
+    {
+      "name": "chunk_ids_unique",
+      "stage": 2,
+      "status": "PASS",
+      "expected": "unique IDs",
+      "actual": 0
+    },
+    {
+      "name": "all_companies_have_standard_graph_nodes",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": [
+        "CATL",
+        "BYD",
+        "CALB",
+        "EVE",
+        "GOTION"
+      ],
+      "actual": [
+        "CALB"
+      ]
+    },
+    {
+      "name": "thirty_reviewed_core_relations",
+      "stage": 3,
+      "status": "FAIL",
+      "expected": ">=30",
+      "actual": 0
+    },
+    {
+      "name": "competition_network_has_relations",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": ">=1",
+      "actual": []
+    },
+    {
+      "name": "catl_graph_drilldown",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": "company has evidence backed relations",
+      "actual": []
+    },
+    {
+      "name": "graph_relation_filter",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": "supplier only",
+      "actual": [
+        "supplier",
+        "competitor",
+        "supplier"
+      ]
+    },
+    {
+      "name": "graph_layout_repeatable",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": "same input yields same positions",
+      "actual": [
+        [
+          -0.35883823883778027,
+          0.4973635187473972,
+          -0.1385252799096171
+        ],
+        [
+          -0.45455470315696056,
+          0.458004438551512,
+          -0.0034497353945522656
+        ]
+      ]
+    },
+    {
+      "name": "semantic_embedding_model",
+      "stage": 5,
+      "status": "FAIL",
+      "expected": "local semantic embedding per design",
+      "actual": "tfidf_char"
+    },
+    {
+      "name": "local_chinese_retrieval",
+      "stage": 5,
+      "status": "PASS",
+      "expected": "nonempty",
+      "actual": 5
+    },
+    {
+      "name": "company_alias_retrieval",
+      "stage": 5,
+      "status": "FAIL",
+      "expected": "CATL resolves to 宁德时代",
+      "actual": 0
+    },
+    {
+      "name": "company_filter",
+      "stage": 5,
+      "status": "PASS",
+      "expected": "nonempty CATL results only",
+      "actual": {
+        "count": 5,
+        "invalid": []
+      }
+    },
+    {
+      "name": "publication_cutoff_filter",
+      "stage": 5,
+      "status": "FAIL",
+      "expected": "publish_date <= research cutoff",
+      "actual": [
+        "EVE_2023_Annual_chunk_001",
+        "GOTION_2023_Annual_chunk_001",
+        "BYD_2023_Annual_chunk_001",
+        "CATL_2023_Annual_chunk_001",
+        "CALB_2023_Annual_chunk_001"
+      ]
+    },
+    {
+      "name": "retrieval_component_scores_preserved",
+      "stage": 5,
+      "status": "FAIL",
+      "expected": "actual BM25 and vector contributions",
+      "actual": [
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.040539460250120576,
+          "relevance_score": 0.8648178171261645,
+          "final_score": 0.7405168006131064
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.07488656163961432,
+          "relevance_score": 0.7595149434362736,
+          "final_score": 0.6947347840460596
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.045483258813127606,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5963593819413971
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.035349686560536234,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5943326674908789
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.02747385241374768,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5927575006615211
+        }
+      ]
+    },
+    {
+      "name": "six_metrics_for_five_companies",
+      "stage": 6,
+      "status": "PASS",
+      "expected": "6 metrics each",
+      "actual": {
+        "BYD": 6,
+        "CALB": 6,
+        "CATL": 6,
+        "EVE": 6,
+        "GOTION": 6
+      }
+    },
+    {
+      "name": "yoy_compares_same_period_last_year",
+      "stage": 6,
+      "status": "FAIL",
+      "expected": 10.0,
+      "actual": -45.0
+    },
+    {
+      "name": "qoq_requires_adjacent_comparable_quarters",
+      "stage": 6,
+      "status": "FAIL",
+      "expected": null,
+      "actual": 100.0
+    },
+    {
+      "name": "stability_score_direction",
+      "stage": 6,
+      "status": "FAIL",
+      "expected": "lower debt ratio receives higher stability score",
+      "actual": {
+        "low_debt_score": 0.0,
+        "high_debt_score": 5.0
+      }
+    },
+    {
+      "name": "qa_four_types",
+      "stage": 7,
+      "status": "PASS",
+      "expected": "four types",
+      "actual": [
+        "fact",
+        "comparison",
+        "relation",
+        "risk"
+      ]
+    },
+    {
+      "name": "risk_question_routing",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "risk",
+      "actual": "fact"
+    },
+    {
+      "name": "qa_financial_comparison_uses_metrics",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "structured metrics and their sources",
+      "actual": []
+    },
+    {
+      "name": "nonexistent_citation_rejected",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "citation validator rejects ID absent from chunks",
+      "actual": {
+        "issues": [],
+        "exists_in_chunk_table": false
+      }
+    },
+    {
+      "name": "answer_numbers_verified_against_metric_table",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "reject 999999 against canonical table",
+      "actual": {
+        "statuses": [
+          "verified"
+        ],
+        "issues": [],
+        "standalone_metric_check": [
+          false,
+          "数值不匹配：声称999999，实际4009.17"
+        ]
+      }
+    },
+    {
+      "name": "cloud_qa_implementation",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "LLM client with errors and explicit offline fallback",
+      "actual": "method directly returns template"
+    },
+    {
+      "name": "financial_report_numbers_checked",
+      "stage": 8,
+      "status": "FAIL",
+      "expected": "financial section has metric checks",
+      "actual": {
+        "checks": 0,
+        "displayed_pass_rate": 1.0
+      }
+    },
+    {
+      "name": "report_respects_publication_cutoff",
+      "stage": 8,
+      "status": "FAIL",
+      "expected": "all evidence available by cutoff",
+      "actual": [
+        "Research_Battery_2024Q1_chunk_001",
+        "Research_EV_Market_2023H2_chunk_001",
+        "Research_Technology_Trend_2024_chunk_001"
+      ]
+    },
+    {
+      "name": "report_financial_sources_preserved",
+      "stage": 8,
+      "status": "FAIL",
+      "expected": "company metrics retain sources in exported report",
+      "actual": 0
+    },
+    {
+      "name": "offline_report_export",
+      "stage": 8,
+      "status": "PASS",
+      "expected": "MD, HTML, summary files",
+      "actual": [
+        "docs\\audit_20261022\\generated_reports\\audit_report.md",
+        "docs\\audit_20261022\\generated_reports\\audit_report.html",
+        "docs\\audit_20261022\\generated_reports\\audit_summary.md"
+      ]
+    },
+    {
+      "name": "run_id_bound_to_artifacts",
+      "stage": 9,
+      "status": "FAIL",
+      "expected": "run metadata and artifact binding beyond UI label",
+      "actual": []
+    },
+    {
+      "name": "annotated_evaluation_set",
+      "stage": 10,
+      "status": "FAIL",
+      "expected": "20-30 questions with relevant evidence IDs and extraction labels",
+      "actual": []
+    },
+    {
+      "name": "industry_llm_cache",
+      "stage": 10,
+      "status": "FAIL",
+      "expected": "cache keyed by run, query, model, prompt and evidence",
+      "actual": []
+    },
+    {
+      "name": "event_timeline",
+      "stage": 9,
+      "status": "FAIL",
+      "expected": "event timeline module/page",
+      "actual": false
+    },
+    {
+      "name": "graph_click_evidence_drilldown",
+      "stage": 9,
+      "status": "FAIL",
+      "expected": "graph selection handler",
+      "actual": "no handler found"
+    },
+    {
+      "name": "ui_page_首页",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "首页",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      }
+    },
+    {
+      "name": "ui_page_行业全景",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "行业全景",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 1
+      }
+    },
+    {
+      "name": "ui_page_竞争网络",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "竞争网络",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 1
+      }
+    },
+    {
+      "name": "ui_page_公司比较",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "公司比较",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 2
+      }
+    },
+    {
+      "name": "ui_page_证据问答",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "证据问答",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      }
+    },
+    {
+      "name": "ui_page_报告生成",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "no Streamlit runtime errors with network disabled",
+      "actual": {
+        "page": "报告生成",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      }
+    },
+    {
+      "name": "qa_evidence_card_source_visible",
+      "stage": 9,
+      "status": "FAIL",
+      "expected": "actual document source on each card",
+      "actual": [
+        "证据 1 - 来源: 未知",
+        "证据 2 - 来源: 未知",
+        "证据 3 - 来源: 未知",
+        "证据 4 - 来源: 未知",
+        "证据 5 - 来源: 未知"
+      ]
+    },
+    {
+      "name": "report_ui_generates",
+      "stage": 9,
+      "status": "PASS",
+      "expected": "report generation succeeds",
+      "actual": {
+        "errors": [],
+        "buttons": [
+          "生成报告",
+          "导出Markdown",
+          "导出HTML",
+          "导出摘要"
+        ]
+      }
+    },
+    {
+      "name": "report_export_survives_widget_rerun",
+      "stage": 9,
+      "status": "FAIL",
+      "expected": "click export produces downloadable/persisted report",
+      "actual": {
+        "successes": [
+          "离线模式"
+        ],
+        "buttons": [
+          "生成报告"
+        ]
+      }
+    },
+    {
+      "name": "legacy_homepage_startup",
+      "stage": 0,
+      "status": "PASS",
+      "expected": "old app starts",
+      "actual": []
+    },
+    {
+      "name": "clean_rebuild_build_industry_dataset.py",
+      "stage": 1,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "clean_rebuild_build_document_chunks.py",
+      "stage": 2,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "clean_rebuild_extract_industry_relations.py",
+      "stage": 3,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "clean_rebuild_build_knowledge_graph.py",
+      "stage": 4,
+      "status": "FAIL",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 1,
+        "has_traceback": true
+      }
+    },
+    {
+      "name": "clean_rebuild_build_industry_retrieval_index.py",
+      "stage": 5,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "clean_rebuild_build_financial_analysis.py",
+      "stage": 6,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "clean_rebuild_build_research_qa.py",
+      "stage": 7,
+      "status": "FAIL",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": true
+      }
+    },
+    {
+      "name": "clean_rebuild_build_report_system.py",
+      "stage": 8,
+      "status": "PASS",
+      "expected": "exit 0 with no swallowed exception in clean working directory",
+      "actual": {
+        "exit_code": 0,
+        "has_traceback": false
+      }
+    },
+    {
+      "name": "rebuild_matches_supplied_chunk_count",
+      "stage": 10,
+      "status": "FAIL",
+      "expected": 38,
+      "actual": 7
+    },
+    {
+      "name": "legacy_pytest_collection",
+      "stage": 0,
+      "status": "FAIL",
+      "expected": "exit 0",
+      "actual": {
+        "exit_code": 3,
+        "log": "legacy_pytest_collection.log"
+      }
+    },
+    {
+      "name": "legacy_pit_unit_tests",
+      "stage": 0,
+      "status": "FAIL",
+      "expected": "exit 0",
+      "actual": {
+        "exit_code": 1,
+        "log": "legacy_pit_unit_tests.log"
+      }
+    },
+    {
+      "name": "legacy_integration",
+      "stage": 0,
+      "status": "FAIL",
+      "expected": "exit 0",
+      "actual": {
+        "exit_code": 1,
+        "log": "legacy_integration.log"
+      }
+    }
+  ],
+  "observations": {
+    "dataset": {
+      "manifest_rows": 7,
+      "raw_files": 0,
+      "chunks": 38,
+      "chunk_documents": 38,
+      "metrics": 30,
+      "relation_candidates": 9,
+      "missing_raw_documents": [
+        "CATL_2023_Annual",
+        "BYD_2023_Annual",
+        "CALB_2023_Annual",
+        "EVE_2023_Annual",
+        "GOTION_2023_Annual",
+        "Policy_NEV_2023",
+        "Research_Battery_2024Q1"
+      ],
+      "placeholder_urls": [
+        "CATL_2023_Annual",
+        "BYD_2023_Annual",
+        "CALB_2023_Annual",
+        "EVE_2023_Annual",
+        "GOTION_2023_Annual",
+        "Policy_NEV_2023",
+        "Research_Battery_2024Q1"
+      ],
+      "chunks_without_manifest": [
+        "BYD_2023_Q1",
+        "BYD_2023_Q2",
+        "BYD_2023_Q3",
+        "BYD_BladeBattery_2023",
+        "Battery_Material_Shortage_2023",
+        "Battery_Safety_Standard_2023",
+        "CALB_2023_Q1",
+        "CALB_2023_Q2",
+        "CALB_2023_Q3",
+        "CALB_Guangzhou_2023",
+        "CATL_2023_Q1",
+        "CATL_2023_Q2",
+        "CATL_2023_Q3",
+        "CATL_Capacity_2023",
+        "EVE_2023_Q1",
+        "EVE_2023_Q2",
+        "EVE_2023_Q3",
+        "EVE_46Series_2023",
+        "GOTION_2023_Q1",
+        "GOTION_2023_Q2",
+        "GOTION_2023_Q3",
+        "GOTION_VW_2023",
+        "Policy_Battery_Recycling_2022",
+        "Policy_Battery_Standard_GB38031",
+        "Policy_Carbon_Neutral_2023",
+        "Policy_Lithium_Resource_2023",
+        "Research_Battery_2023_Annual",
+        "Research_EV_Market_2023H2",
+        "Research_Global_Battery_2023",
+        "Research_Supply_Chain_2023",
+        "Research_Technology_Trend_2024"
+      ]
+    },
+    "graph": {
+      "nodes": 14,
+      "edges": 10,
+      "standard_companies": [
+        "CALB"
+      ],
+      "pending_nodes": 13,
+      "reviewed_relations": 0,
+      "competition_edges": [],
+      "statuses": {
+        "candidate": 9
+      },
+      "relation_types": {
+        "produces": 5,
+        "supported_by": 2,
+        "invests": 1,
+        "partner": 1
+      }
+    },
+    "vector_backend": "tfidf_char",
+    "retrieval": {
+      "seconds": 0.0015566000001854263,
+      "ids": [
+        "CATL_Capacity_2023_chunk_001",
+        "CATL_2023_Annual_chunk_001",
+        "CATL_2023_Q3_chunk_001",
+        "CATL_2023_Q2_chunk_001",
+        "CATL_2023_Q1_chunk_001"
+      ],
+      "details": [
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.040539460250120576,
+          "relevance_score": 0.8648178171261645,
+          "final_score": 0.7405168006131064
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.07488656163961432,
+          "relevance_score": 0.7595149434362736,
+          "final_score": 0.6947347840460596
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.045483258813127606,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5963593819413971
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.035349686560536234,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5943326674908789
+        },
+        {
+          "bm25_score": 0.0,
+          "vector_score": 0.0,
+          "quality_score": 1.0,
+          "time_score": 0.02747385241374768,
+          "relevance_score": 0.5745254603575433,
+          "final_score": 0.5927575006615211
+        }
+      ]
+    },
+    "qa": [
+      {
+        "question": "宁德时代的主要产品有哪些？",
+        "question_type": "fact",
+        "answer": "根据现有资料：\n\n1. 宁德时代关于投资建设匈牙利工厂的公告\n本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏。\n公司于近期签署了重要战略合作协议/完成了产能扩张项目/发布了新技术产品。该事项预... [来源: CATL_Capacity_2023 第1页]\n2. 宁德时代2023年年度报告\n一、公司基本情况\n宁德时代是一家专注于锂离子电池研发、生产和销售的高新技术企业。公司主要产品包括动力电池、储能电池等，广泛应用于新能源汽车、储能系统等领域。\n二、经营情况讨... [来源: CATL_2023_Annual 第1页]\n3. 宁德时代2023年Q3季度报告\n一、主要财务数据\n宁德时代第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户... [来源: CATL_2023_Q3 第1页]",
+        "confidence": 0.6,
+        "evidences": [
+          {
+            "chunk_id": "CATL_Capacity_2023_chunk_001",
+            "text": "宁德时代关于投资建设匈牙利工厂的公告\n本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏。\n公司于近期签署了重要战略合作协议/完成了产能扩张项目/发布了新技术产品。该事项预计将对公司未来发展产生积极影响。",
+            "source_document": "CATL_Capacity_2023",
+            "page": 1,
+            "confidence": 0.7405168006131064,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Annual_chunk_001",
+            "text": "宁德时代2023年年度报告\n一、公司基本情况\n宁德时代是一家专注于锂离子电池研发、生产和销售的高新技术企业。公司主要产品包括动力电池、储能电池等，广泛应用于新能源汽车、储能系统等领域。\n二、经营情况讨论与分析\n报告期内，公司实现营业收入持续增长，市场份额稳步提升。公司持续加大研发投入，推出多款新产品，技术水平保持行业领先。\n三、财务报表\n公司2023年营业收入、净利润等主要财务指标如下表所示。（详见财务报表附注）\n四、主要会计数据和财务指标\n本报告期主要会计数据：营业收入、营业成本、管理费用、研发费用、财务费用等科目变动情况。",
+            "source_document": "CATL_2023_Annual",
+            "page": 1,
+            "confidence": 0.6947347840460596,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q3_chunk_001",
+            "text": "宁德时代2023年Q3季度报告\n一、主要财务数据\n宁德时代第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q3",
+            "page": 1,
+            "confidence": 0.5963593819413971,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q2_chunk_001",
+            "text": "宁德时代2023年Q2季度报告\n一、主要财务数据\n宁德时代第二季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q2",
+            "page": 1,
+            "confidence": 0.5943326674908789,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q1_chunk_001",
+            "text": "宁德时代2023年Q1季度报告\n一、主要财务数据\n宁德时代第一季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q1",
+            "page": 1,
+            "confidence": 0.5927575006615211,
+            "match_reason": "高质量来源"
+          }
+        ],
+        "data_sources": [],
+        "uncertainties": [
+          "回答中部分关键信息未在证据中找到"
+        ],
+        "verification_status": "partial",
+        "generated_at": "2026-10-22T18:41:33.930428"
+      },
+      {
+        "question": "比亚迪和宁德时代的毛利率对比",
+        "question_type": "comparison",
+        "answer": "关于CATL 和 BYD的对比：\n\n1. 宁德时代2023年Q3季度报告\n一、主要财务数据\n宁德时代第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户... [来源: CATL_2023_Q3 第1页]\n2. 宁德时代2023年Q2季度报告\n一、主要财务数据\n宁德时代第二季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户... [来源: CATL_2023_Q2 第1页]\n3. 宁德时代2023年Q1季度报告\n一、主要财务数据\n宁德时代第一季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户... [来源: CATL_2023_Q1 第1页]",
+        "confidence": 0.75,
+        "evidences": [
+          {
+            "chunk_id": "CATL_2023_Q3_chunk_001",
+            "text": "宁德时代2023年Q3季度报告\n一、主要财务数据\n宁德时代第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q3",
+            "page": 1,
+            "confidence": 0.5651537433836508,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q2_chunk_001",
+            "text": "宁德时代2023年Q2季度报告\n一、主要财务数据\n宁德时代第二季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q2",
+            "page": 1,
+            "confidence": 0.5631270289331325,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q1_chunk_001",
+            "text": "宁德时代2023年Q1季度报告\n一、主要财务数据\n宁德时代第一季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q1",
+            "page": 1,
+            "confidence": 0.5615518621037747,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "BYD_2023_Q3_chunk_001",
+            "text": "比亚迪2023年Q3季度报告\n一、主要财务数据\n比亚迪第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "BYD_2023_Q3",
+            "page": 1,
+            "confidence": 0.5590966517626256,
+            "match_reason": "高质量来源"
+          },
+          {
+            "chunk_id": "CATL_Capacity_2023_chunk_001",
+            "text": "宁德时代关于投资建设匈牙利工厂的公告\n本公司董事会及全体董事保证本公告内容不存在任何虚假记载、误导性陈述或者重大遗漏。\n公司于近期签署了重要战略合作协议/完成了产能扩张项目/发布了新技术产品。该事项预计将对公司未来发展产生积极影响。",
+            "source_document": "CATL_Capacity_2023",
+            "page": 1,
+            "confidence": 0.5581078920500242,
+            "match_reason": "高质量来源"
+          }
+        ],
+        "data_sources": [],
+        "uncertainties": [],
+        "verification_status": "verified",
+        "generated_at": "2026-10-22T18:41:33.931460"
+      },
+      {
+        "question": "宁德时代的主要客户是谁？",
+        "question_type": "relation",
+        "answer": "未找到相关关系信息",
+        "confidence": 0.3,
+        "evidences": [
+          {
+            "chunk_id": "CATL_2023_Q3_chunk_001",
+            "text": "宁德时代2023年Q3季度报告\n一、主要财务数据\n宁德时代第三季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q3",
+            "page": 1,
+            "confidence": 0.6724980278583087,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q2_chunk_001",
+            "text": "宁德时代2023年Q2季度报告\n一、主要财务数据\n宁德时代第二季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q2",
+            "page": 1,
+            "confidence": 0.6704713134077904,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "CATL_2023_Q1_chunk_001",
+            "text": "宁德时代2023年Q1季度报告\n一、主要财务数据\n宁德时代第一季度季度主要财务数据如下：营业收入保持稳定增长，毛利率维持在合理区间。\n二、经营情况概述\n本季度公司经营情况良好，订单量持续增长。主要客户包括国内外知名新能源汽车厂商，产能利用率保持高位。",
+            "source_document": "CATL_2023_Q1",
+            "page": 1,
+            "confidence": 0.6688961465784327,
+            "match_reason": "高相关性、高质量来源"
+          }
+        ],
+        "data_sources": [],
+        "uncertainties": [],
+        "verification_status": "insufficient",
+        "generated_at": "2026-10-22T18:41:33.931460"
+      },
+      {
+        "question": "动力电池行业面临哪些风险？",
+        "question_type": "risk",
+        "answer": "主要风险因素包括：\n\n1. 2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核... [来源: Research_Battery_2024Q1 第1页]\n2. 动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部... [来源: Research_Technology_Trend_2024 第1页]\n3. 全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件... [来源: Research_Global_Battery_2023 第1页]",
+        "confidence": 0.7,
+        "evidences": [
+          {
+            "chunk_id": "Research_Battery_2024Q1_chunk_001",
+            "text": "2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+            "source_document": "Research_Battery_2024Q1",
+            "page": 1,
+            "confidence": 0.7710831062740657,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "Research_Technology_Trend_2024_chunk_001",
+            "text": "动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+            "source_document": "Research_Technology_Trend_2024",
+            "page": 1,
+            "confidence": 0.7424381701345462,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "Research_Global_Battery_2023_chunk_001",
+            "text": "全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+            "source_document": "Research_Global_Battery_2023",
+            "page": 1,
+            "confidence": 0.7291124295224407,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "Research_Battery_2023_Annual_chunk_001",
+            "text": "2023年度中国动力电池产业发展报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+            "source_document": "Research_Battery_2023_Annual",
+            "page": 1,
+            "confidence": 0.7220562611905418,
+            "match_reason": "高相关性、高质量来源"
+          },
+          {
+            "chunk_id": "Research_Supply_Chain_2023_chunk_001",
+            "text": "2023年动力电池产业链供应研究\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+            "source_document": "Research_Supply_Chain_2023",
+            "page": 1,
+            "confidence": 0.7209284996442099,
+            "match_reason": "高相关性、高质量来源"
+          }
+        ],
+        "data_sources": [],
+        "uncertainties": [
+          "风险评估基于当前可获得资料"
+        ],
+        "verification_status": "verified",
+        "generated_at": "2026-10-22T18:41:33.932762"
+      }
+    ],
+    "report": {
+      "title": "动力电池行业研究报告",
+      "industry": "动力电池",
+      "companies": [
+        "CATL",
+        "BYD",
+        "CALB",
+        "EVE",
+        "GOTION"
+      ],
+      "as_of_date": "2023-12-31",
+      "sections": [
+        {
+          "title": "行业概览",
+          "content": "## 动力电池行业概览\n\n根据现有研究资料：\n\n1. 2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势... [来源: Research_Battery_2024Q1 第1页]\n2. 动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固... [来源: Research_Technology_Trend_2024 第1页]",
+          "facts": [
+            "行业名称: 动力电池",
+            "研究资料数: 3 份"
+          ],
+          "evidences": [
+            {
+              "chunk_id": "Research_Battery_2024Q1_chunk_001",
+              "text": "2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Battery_2024Q1",
+              "page": 1,
+              "confidence": 0.7710831062740657,
+              "match_reason": "高相关性、高质量来源"
+            },
+            {
+              "chunk_id": "Research_Technology_Trend_2024_chunk_001",
+              "text": "动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Technology_Trend_2024",
+              "page": 1,
+              "confidence": 0.653287730544259,
+              "match_reason": "高相关性、高质量来源"
+            },
+            {
+              "chunk_id": "Research_Global_Battery_2023_chunk_001",
+              "text": "全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Global_Battery_2023",
+              "page": 1,
+              "confidence": 0.5993018521723333,
+              "match_reason": "高质量来源"
+            }
+          ],
+          "fact_checks": [
+            {
+              "statement": "全部",
+              "status": "verified",
+              "evidence_ids": [
+                "Research_Battery_2024Q1_chunk_001",
+                "Research_Technology_Trend_2024_chunk_001",
+                "Research_Global_Battery_2023_chunk_001"
+              ],
+              "issues": [],
+              "confidence": 1.0
+            }
+          ]
+        },
+        {
+          "title": "产业链分析",
+          "content": "## 产业链结构\n\n\n**中游:**\n- 宁德时代关于\n- 建设匈牙利工厂的公告\n- 中创新航\n- 广汽集团签署战略\n- 中创新航是一家专注于锂离子电池\n",
+          "facts": [
+            "上游节点: 0个",
+            "中游节点: 14个",
+            "下游节点: 0个"
+          ],
+          "evidences": [],
+          "fact_checks": []
+        },
+        {
+          "title": "竞争格局",
+          "content": "## 主要参与者\n- CATL- BYD- CALB- EVE- GOTION\n\n## 市场竞争特点\n\n1. 全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态... [来源: Research_Global_Battery_2023]\n2. 2023年下半年新能源汽车市场分析报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术... [来源: Research_EV_Market_2023H2]",
+          "facts": [
+            "主要参与者: 5家"
+          ],
+          "evidences": [
+            {
+              "chunk_id": "Research_Global_Battery_2023_chunk_001",
+              "text": "全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Global_Battery_2023",
+              "page": 1,
+              "confidence": 0.7666723345817018,
+              "match_reason": "高相关性、高质量来源"
+            },
+            {
+              "chunk_id": "Research_EV_Market_2023H2_chunk_001",
+              "text": "2023年下半年新能源汽车市场分析报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_EV_Market_2023H2",
+              "page": 1,
+              "confidence": 0.522704010773369,
+              "match_reason": "高质量来源"
+            },
+            {
+              "chunk_id": "Research_Technology_Trend_2024_chunk_001",
+              "text": "动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Technology_Trend_2024",
+              "page": 1,
+              "confidence": 0.36284073452902776,
+              "match_reason": "高质量来源"
+            }
+          ],
+          "fact_checks": []
+        },
+        {
+          "title": "公司比较",
+          "content": "## 财务指标对比\n\n| 指标 | CATL | BYD | CALB | EVE | GOTION |\n|---|---|---|---|---|---|\n| 营业收入 | 4009.17亿元 | 6023.15亿元 | 273.56亿元 | 427.19亿元 | 207.13亿元 |\n| 净利润 | 441.21亿元 | 300.41亿元 | -42.98亿元 | 51.06亿元 | 10.56亿元 |\n| 毛利率 | 22.51% | 20.85% | 6.32% | 22.18% | 16.78% |\n| 研发投入 | 183.45亿元 | 398.78亿元 | 17.23亿元 | 32.67亿元 | 18.95亿元 |\n| 经营现金流 | 682.93亿元 | 1205.67亿元 | 15.34亿元 | 78.92亿元 | 32.18亿元 |\n",
+          "facts": [
+            "比较指标: 6个",
+            "报告期: 2023-12-31"
+          ],
+          "evidences": [],
+          "fact_checks": []
+        },
+        {
+          "title": "风险因素",
+          "content": "## 主要风险因素\n\n1. 2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势... [来源: Research_Battery_2024Q1 第1页]\n2. 动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固... [来源: Research_Technology_Trend_2024 第1页]\n3. 全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态... [来源: Research_Global_Battery_2023 第1页]",
+          "facts": [
+            "风险提示数: 3"
+          ],
+          "evidences": [
+            {
+              "chunk_id": "Research_Battery_2024Q1_chunk_001",
+              "text": "2024年Q1动力电池行业研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Battery_2024Q1",
+              "page": 1,
+              "confidence": 0.7710831062740657,
+              "match_reason": "高相关性、高质量来源"
+            },
+            {
+              "chunk_id": "Research_Technology_Trend_2024_chunk_001",
+              "text": "动力电池技术趋势与展望2024\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Technology_Trend_2024",
+              "page": 1,
+              "confidence": 0.6794523238880387,
+              "match_reason": "高相关性、高质量来源"
+            },
+            {
+              "chunk_id": "Research_Global_Battery_2023_chunk_001",
+              "text": "全球动力电池竞争格局研究报告\n摘要：本报告分析了动力电池行业的市场现状、竞争格局、技术趋势和未来发展方向。当前行业集中度持续提升，头部企业市场份额稳固。\n一、行业概况\n动力电池作为新能源汽车的核心部件，市场需求持续旺盛。2023年全球动力电池装机量达到新高，中国企业占据主导地位。\n二、竞争格局\n行业呈现\"一超多强\"格局，宁德时代市场份额遥遥领先，比亚迪、中创新航等企业快速成长。\n三、技术趋势\n固态电池、钠离子电池等新技术加速研发，能量密度和安全性能持续提升。产业链向高镍化、无钴化方向发展。",
+              "source_document": "Research_Global_Battery_2023",
+              "page": 1,
+              "confidence": 0.6465008250472699,
+              "match_reason": "高相关性、高质量来源"
+            }
+          ],
+          "fact_checks": []
+        }
+      ],
+      "summary": "本报告共包含5个主要章节，涵盖行业概览、产业链、竞争格局、公司比较和风险分析。",
+      "evidence_coverage": 0.6,
+      "fact_check_pass_rate": 1.0,
+      "pending_reviews": [],
+      "generated_at": "2026-10-22T18:41:33.955668"
+    },
+    "limitations": [
+      "No real cloud API called; no network credentials accessed.",
+      "UI checks use Streamlit AppTest, not a browser screenshot or full visual QA.",
+      "No live external financial verification; supplied data has no raw source files."
+    ],
+    "qa_card_metrics": [
+      {
+        "label": "问题类型",
+        "value": "fact"
+      },
+      {
+        "label": "置信度",
+        "value": "0.60"
+      },
+      {
+        "label": "证据数",
+        "value": "5"
+      },
+      {
+        "label": "置信度",
+        "value": "0.00"
+      },
+      {
+        "label": "页码",
+        "value": "—"
+      },
+      {
+        "label": "匹配原因",
+        "value": "高相关性、高质量来源"
+      },
+      {
+        "label": "置信度",
+        "value": "0.00"
+      },
+      {
+        "label": "页码",
+        "value": "—"
+      },
+      {
+        "label": "匹配原因",
+        "value": "高相关性、高质量来源"
+      },
+      {
+        "label": "置信度",
+        "value": "0.00"
+      },
+      {
+        "label": "页码",
+        "value": "—"
+      },
+      {
+        "label": "匹配原因",
+        "value": "高质量来源"
+      },
+      {
+        "label": "置信度",
+        "value": "0.00"
+      },
+      {
+        "label": "页码",
+        "value": "—"
+      },
+      {
+        "label": "匹配原因",
+        "value": "高质量来源"
+      },
+      {
+        "label": "置信度",
+        "value": "0.00"
+      },
+      {
+        "label": "页码",
+        "value": "—"
+      },
+      {
+        "label": "匹配原因",
+        "value": "高质量来源"
+      }
+    ],
+    "ui_pages": [
+      {
+        "page": "首页",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      },
+      {
+        "page": "行业全景",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 1
+      },
+      {
+        "page": "竞争网络",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 1
+      },
+      {
+        "page": "公司比较",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 2
+      },
+      {
+        "page": "证据问答",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      },
+      {
+        "page": "报告生成",
+        "errors": [],
+        "exceptions": [],
+        "plotly_charts": 0
+      }
+    ],
+    "clean_rebuild": [
+      {
+        "script": "build_industry_dataset.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      },
+      {
+        "script": "build_document_chunks.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      },
+      {
+        "script": "extract_industry_relations.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      },
+      {
+        "script": "build_knowledge_graph.py",
+        "exit_code": 1,
+        "has_traceback": true,
+        "error_tail": "Traceback (most recent call last):\n  File \"D:\\vscode\\Project\\stock_strategy\\scripts\\build_knowledge_graph.py\", line 20, in <module>\n    from industry_visualization.industry_map import IndustryMap\nImportError: cannot import name 'IndustryMap' from 'industry_visualization.industry_map' (D:\\vscode\\Project\\stock_strategy\\industry_visualization\\industry_map.py)\n"
+      },
+      {
+        "script": "build_industry_retrieval_index.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      },
+      {
+        "script": "build_financial_analysis.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      },
+      {
+        "script": "build_research_qa.py",
+        "exit_code": 0,
+        "has_traceback": true,
+        "error_tail": "Traceback (most recent call last):\n  File \"D:\\vscode\\Project\\stock_strategy\\scripts\\build_research_qa.py\", line 123, in build_research_qa\n    answer = qa_system.answer_question(question, use_llm=False)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\vscode\\Project\\stock_strategy\\industry_reporting\\research_qa.py\", line 62, in answer_question\n    return self._answer_relation_question(question, use_llm, company_filter)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\vscode\\Project\\stock_strategy\\industry_reporting\\research_qa.py\", line 242, in _answer_relation_question\n    relations = self.graph_queries.get_node_relations(company_id)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get_node_relations'\n"
+      },
+      {
+        "script": "build_report_system.py",
+        "exit_code": 0,
+        "has_traceback": false,
+        "error_tail": ""
+      }
+    ],
+    "legacy_tests": [
+      {
+        "name": "legacy_pytest_collection",
+        "exit_code": 3,
+        "log": "legacy_pytest_collection.log"
+      },
+      {
+        "name": "legacy_pit_unit_tests",
+        "exit_code": 1,
+        "log": "legacy_pit_unit_tests.log"
+      },
+      {
+        "name": "legacy_integration",
+        "exit_code": 1,
+        "log": "legacy_integration.log"
+      }
+    ]
+  }
+}

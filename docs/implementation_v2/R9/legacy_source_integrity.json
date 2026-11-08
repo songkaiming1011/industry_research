@@ -1,0 +1,12 @@
+{
+  "baseline": "battery_r8_verify_003/logs/source_manifest.json",
+  "old_source_files": 205,
+  "changed": [
+    "app/industry_dashboard.py",
+    "industry_reporting/stages.py",
+    "industry_visualization/evidence_cards.py",
+    "retrieval/stages.py"
+  ],
+  "missing": [],
+  "unexpected_changes": []
+}

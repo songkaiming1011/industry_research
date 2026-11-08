@@ -1,0 +1,42 @@
+{
+ "files": [
+  {
+   "path": "run_retry02.py",
+   "sha256": "70ef86ec7b692fabf7252602d18224be034b6c5d8b44f15bb48acb53d7560cb9"
+  },
+  {
+   "path": "run_checks_retry02.py",
+   "sha256": "d9352ee00cd680158e905155f8eb3c04e74b89d0159a53baddf6d0ea5e7b4bf8"
+  },
+  {
+   "path": "rebuild_clean_retry02.py",
+   "sha256": "59bf5b8b957f7d599dc550307536f043471aa177de053f16db7c00a467a4b45a"
+  },
+  {
+   "path": "register_retry02_consolefree_task.ps1",
+   "sha256": "449905b545f3e68e5e2be6925d8ed455d8cc6cb185537383206fc14736863e97"
+  },
+  {
+   "path": "check_delivery.py",
+   "sha256": "432c6f2ad5c172e878498a3a745b669912a535222434d83c6f7038059cd3d37c"
+  },
+  {
+   "path": "compare_rebuild.py",
+   "sha256": "dba8ac2ca4a80160f45d64c7116079e35994098c7630a34101b968c722ed64e7"
+  },
+  {
+   "path": "probe_dashboard.py",
+   "sha256": "857b6cdb276fc9370e69bfe176721cf363e1d3457816b5aadb0c2ed25292fc7f"
+  },
+  {
+   "path": "check_policies.py",
+   "sha256": "f79755e7287a1ce9f4a2e84b14a31457ae4b52f0282993664b59b4243cce51d1"
+  },
+  {
+   "path": "check_credentials_retry02.py",
+   "sha256": "63f014e8c3a4d752b6ded9a86f74724b6b6b5b32e748266e6eab307dbd253c30"
+  }
+ ],
+ "production_manifest_sha256": "a5840864893fada8b10c4adfcf3e371a7b1dad2b35beab1ee1a39f1005d7fbf5",
+ "note": "Windows process isolation and evidence helpers, separate from production source manifest"
+}

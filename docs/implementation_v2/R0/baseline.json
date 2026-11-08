@@ -1,0 +1,2602 @@
+{
+  "stage": "R0",
+  "scheme": "V2.0",
+  "git_history_available": false,
+  "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "executable": "D:\\py\\python.exe",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": [
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.6.1"
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.13.5"
+    },
+    {
+      "name": "aiomysql",
+      "version": "0.3.2"
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0"
+    },
+    {
+      "name": "akshare",
+      "version": "1.19.1"
+    },
+    {
+      "name": "altair",
+      "version": "6.0.0"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.4"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.7.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.13.0"
+    },
+    {
+      "name": "argon2-cffi",
+      "version": "25.1.0"
+    },
+    {
+      "name": "argon2-cffi-bindings",
+      "version": "26.1.0"
+    },
+    {
+      "name": "arrow",
+      "version": "1.4.0"
+    },
+    {
+      "name": "asttokens",
+      "version": "3.0.2"
+    },
+    {
+      "name": "async-lru",
+      "version": "2.3.0"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "name": "babel",
+      "version": "2.18.0"
+    },
+    {
+      "name": "backoff",
+      "version": "2.2.1"
+    },
+    {
+      "name": "backtrader",
+      "version": "1.9.78.123"
+    },
+    {
+      "name": "bcrypt",
+      "version": "5.0.0"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "name": "bleach",
+      "version": "6.4.0"
+    },
+    {
+      "name": "blinker",
+      "version": "1.9.0"
+    },
+    {
+      "name": "bs4",
+      "version": "0.0.2"
+    },
+    {
+      "name": "cachetools",
+      "version": "7.0.5"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.2.25"
+    },
+    {
+      "name": "cffi",
+      "version": "2.0.0"
+    },
+    {
+      "name": "chardet",
+      "version": "7.4.0.post2"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.4.6"
+    },
+    {
+      "name": "clarabel",
+      "version": "0.11.1"
+    },
+    {
+      "name": "click",
+      "version": "8.3.1"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "comm",
+      "version": "0.2.3"
+    },
+    {
+      "name": "concurrent-log-handler",
+      "version": "0.9.29"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3"
+    },
+    {
+      "name": "cryptography",
+      "version": "46.0.7"
+    },
+    {
+      "name": "curl_cffi",
+      "version": "0.16.3"
+    },
+    {
+      "name": "cvxpy",
+      "version": "1.9.3"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "dashscope",
+      "version": "1.25.16"
+    },
+    {
+      "name": "debugpy",
+      "version": "1.8.22"
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.1"
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1"
+    },
+    {
+      "name": "distro",
+      "version": "1.9.0"
+    },
+    {
+      "name": "dsm",
+      "version": "0.5.3"
+    },
+    {
+      "name": "et_xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "name": "executing",
+      "version": "2.2.1"
+    },
+    {
+      "name": "faiss-cpu",
+      "version": "1.15.1"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.141.1"
+    },
+    {
+      "name": "fastjsonschema",
+      "version": "2.22.2"
+    },
+    {
+      "name": "filelock",
+      "version": "3.29.0"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.66.1"
+    },
+    {
+      "name": "formulaic",
+      "version": "1.2.2"
+    },
+    {
+      "name": "fqdn",
+      "version": "1.6.0"
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.4.0"
+    },
+    {
+      "name": "gitdb",
+      "version": "4.0.12"
+    },
+    {
+      "name": "GitPython",
+      "version": "3.1.46"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.3.2"
+    },
+    {
+      "name": "grpcio",
+      "version": "1.83.1"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "h2",
+      "version": "4.4.1"
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.4.3"
+    },
+    {
+      "name": "highspy",
+      "version": "1.15.1"
+    },
+    {
+      "name": "hpack",
+      "version": "4.2.0"
+    },
+    {
+      "name": "html5lib",
+      "version": "1.1"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.12.0"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "httpx2",
+      "version": "2.12.0"
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "1.13.0"
+    },
+    {
+      "name": "hyperframe",
+      "version": "6.1.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.19"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0"
+    },
+    {
+      "name": "interface_meta",
+      "version": "2.0.1"
+    },
+    {
+      "name": "invoke",
+      "version": "3.0.3"
+    },
+    {
+      "name": "ipykernel",
+      "version": "7.4.0"
+    },
+    {
+      "name": "ipython",
+      "version": "9.17.1"
+    },
+    {
+      "name": "ipython_pygments_lexers",
+      "version": "1.1.1"
+    },
+    {
+      "name": "ipywidgets",
+      "version": "8.1.9"
+    },
+    {
+      "name": "isoduration",
+      "version": "20.11.0"
+    },
+    {
+      "name": "jedi",
+      "version": "0.20.0"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "jiter",
+      "version": "0.17.0"
+    },
+    {
+      "name": "joblib",
+      "version": "1.5.3"
+    },
+    {
+      "name": "json5",
+      "version": "0.17.3"
+    },
+    {
+      "name": "jsonpatch",
+      "version": "1.33"
+    },
+    {
+      "name": "jsonpath",
+      "version": "0.82.2"
+    },
+    {
+      "name": "jsonpointer",
+      "version": "3.1.1"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "name": "jupyter",
+      "version": "1.1.1"
+    },
+    {
+      "name": "jupyter-console",
+      "version": "6.6.3"
+    },
+    {
+      "name": "jupyter-events",
+      "version": "0.12.1"
+    },
+    {
+      "name": "jupyter-lsp",
+      "version": "2.3.1"
+    },
+    {
+      "name": "jupyter_builder",
+      "version": "1.2.3"
+    },
+    {
+      "name": "jupyter_client",
+      "version": "8.10.0"
+    },
+    {
+      "name": "jupyter_core",
+      "version": "5.9.1"
+    },
+    {
+      "name": "jupyter_server",
+      "version": "2.21.1"
+    },
+    {
+      "name": "jupyter_server_terminals",
+      "version": "0.5.4"
+    },
+    {
+      "name": "jupyterlab",
+      "version": "4.6.4"
+    },
+    {
+      "name": "jupyterlab_pygments",
+      "version": "0.3.0"
+    },
+    {
+      "name": "jupyterlab_server",
+      "version": "2.28.1"
+    },
+    {
+      "name": "jupyterlab_widgets",
+      "version": "3.0.17"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1"
+    },
+    {
+      "name": "langchain-core",
+      "version": "1.6.3"
+    },
+    {
+      "name": "langchain-protocol",
+      "version": "0.0.19"
+    },
+    {
+      "name": "langgraph",
+      "version": "1.2.11"
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.2.0"
+    },
+    {
+      "name": "langgraph-prebuilt",
+      "version": "1.1.0"
+    },
+    {
+      "name": "langgraph-sdk",
+      "version": "0.4.4"
+    },
+    {
+      "name": "langsmith",
+      "version": "0.12.4"
+    },
+    {
+      "name": "lark",
+      "version": "1.3.1"
+    },
+    {
+      "name": "learn-to-pick",
+      "version": "0.0.3"
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.3"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.0.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2"
+    },
+    {
+      "name": "matplotlib-inline",
+      "version": "0.2.2"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "mini-racer",
+      "version": "0.14.1"
+    },
+    {
+      "name": "mistune",
+      "version": "3.3.4"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "multidict",
+      "version": "6.7.1"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.18.1"
+    },
+    {
+      "name": "nbclient",
+      "version": "0.11.0"
+    },
+    {
+      "name": "nbconvert",
+      "version": "7.17.1"
+    },
+    {
+      "name": "nbformat",
+      "version": "5.11.1"
+    },
+    {
+      "name": "nest-asyncio2",
+      "version": "1.7.4"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "name": "notebook",
+      "version": "7.6.3"
+    },
+    {
+      "name": "notebook_shim",
+      "version": "0.2.4"
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.4"
+    },
+    {
+      "name": "observable",
+      "version": "1.0.3"
+    },
+    {
+      "name": "openai",
+      "version": "3.13.0"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "name": "orjson",
+      "version": "3.12.0"
+    },
+    {
+      "name": "ormsgpack",
+      "version": "1.12.2"
+    },
+    {
+      "name": "osqp",
+      "version": "1.1.3"
+    },
+    {
+      "name": "overrides",
+      "version": "7.7.0"
+    },
+    {
+      "name": "packaging",
+      "version": "26.0"
+    },
+    {
+      "name": "pandas",
+      "version": "3.0.2"
+    },
+    {
+      "name": "pandocfilters",
+      "version": "1.5.1"
+    },
+    {
+      "name": "parameterfree",
+      "version": "0.0.1"
+    },
+    {
+      "name": "paramiko",
+      "version": "5.0.0"
+    },
+    {
+      "name": "parso",
+      "version": "0.8.7"
+    },
+    {
+      "name": "patsy",
+      "version": "1.0.3"
+    },
+    {
+      "name": "pillow",
+      "version": "12.1.1"
+    },
+    {
+      "name": "pip",
+      "version": "26.0.1"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.12.4"
+    },
+    {
+      "name": "plotly",
+      "version": "7.1.0"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0"
+    },
+    {
+      "name": "portalocker",
+      "version": "3.2.0"
+    },
+    {
+      "name": "posthog",
+      "version": "7.53.0"
+    },
+    {
+      "name": "prometheus_client",
+      "version": "0.26.0"
+    },
+    {
+      "name": "prompt_toolkit",
+      "version": "3.0.53"
+    },
+    {
+      "name": "propcache",
+      "version": "0.4.1"
+    },
+    {
+      "name": "protobuf",
+      "version": "7.34.1"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "pure_eval",
+      "version": "0.2.4"
+    },
+    {
+      "name": "pyarrow",
+      "version": "23.0.1"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.12.5"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.41.5"
+    },
+    {
+      "name": "pydeck",
+      "version": "0.9.1"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.20.0"
+    },
+    {
+      "name": "PyMySQL",
+      "version": "1.1.2"
+    },
+    {
+      "name": "PyNaCl",
+      "version": "1.6.2"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3"
+    },
+    {
+      "name": "pyskiplist",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pytest",
+      "version": "9.1.1"
+    },
+    {
+      "name": "pytest-asyncio",
+      "version": "1.4.0"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.2"
+    },
+    {
+      "name": "python-json-logger",
+      "version": "4.2.0"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.3.post1"
+    },
+    {
+      "name": "pywin32",
+      "version": "312"
+    },
+    {
+      "name": "pywinpty",
+      "version": "3.0.5"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3"
+    },
+    {
+      "name": "pyzmq",
+      "version": "27.2.0"
+    },
+    {
+      "name": "qdldl",
+      "version": "0.1.9.post1"
+    },
+    {
+      "name": "qdrant-client",
+      "version": "1.19.0"
+    },
+    {
+      "name": "redis",
+      "version": "7.4.0"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    {
+      "name": "regex",
+      "version": "2026.4.4"
+    },
+    {
+      "name": "requests",
+      "version": "2.33.1"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rfc3339-validator",
+      "version": "0.1.4"
+    },
+    {
+      "name": "rfc3986-validator",
+      "version": "0.1.1"
+    },
+    {
+      "name": "rfc3987-syntax",
+      "version": "1.1.0"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "name": "rpds-py",
+      "version": "0.30.0"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.7.0"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.8.0"
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1"
+    },
+    {
+      "name": "scs",
+      "version": "3.3.1"
+    },
+    {
+      "name": "seaborn",
+      "version": "0.13.2"
+    },
+    {
+      "name": "Send2Trash",
+      "version": "2.1.0"
+    },
+    {
+      "name": "sentence-transformers",
+      "version": "5.4.1"
+    },
+    {
+      "name": "setuptools",
+      "version": "65.5.0"
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4"
+    },
+    {
+      "name": "simplejson",
+      "version": "4.2.0"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "smmap",
+      "version": "5.0.3"
+    },
+    {
+      "name": "sniffio",
+      "version": "1.3.1"
+    },
+    {
+      "name": "soupsieve",
+      "version": "2.10"
+    },
+    {
+      "name": "sparsediffpy",
+      "version": "0.6.1"
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.0.48"
+    },
+    {
+      "name": "stack-data",
+      "version": "0.6.3"
+    },
+    {
+      "name": "starlette",
+      "version": "1.6.0"
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.15.0"
+    },
+    {
+      "name": "streamlit",
+      "version": "1.56.0"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tabulate",
+      "version": "0.10.0"
+    },
+    {
+      "name": "tenacity",
+      "version": "9.1.4"
+    },
+    {
+      "name": "terminado",
+      "version": "0.18.1"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0"
+    },
+    {
+      "name": "tinycss2",
+      "version": "1.5.1"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.22.2"
+    },
+    {
+      "name": "toml",
+      "version": "0.10.2"
+    },
+    {
+      "name": "torch",
+      "version": "2.11.0"
+    },
+    {
+      "name": "tornado",
+      "version": "6.5.10"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.67.3"
+    },
+    {
+      "name": "traitlets",
+      "version": "5.16.1"
+    },
+    {
+      "name": "transformers",
+      "version": "5.7.0"
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.4"
+    },
+    {
+      "name": "tushare",
+      "version": "1.4.29"
+    },
+    {
+      "name": "typer",
+      "version": "0.25.1"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.2"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.15.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2025.3"
+    },
+    {
+      "name": "uri-template",
+      "version": "1.3.0"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.6.3"
+    },
+    {
+      "name": "uuid_utils",
+      "version": "0.17.1"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.52.4"
+    },
+    {
+      "name": "vowpal-wabbit-next",
+      "version": "0.7.0"
+    },
+    {
+      "name": "vowpalwabbit",
+      "version": "9.11.2"
+    },
+    {
+      "name": "watchdog",
+      "version": "6.0.0"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.9.2"
+    },
+    {
+      "name": "webcolors",
+      "version": "25.10.0"
+    },
+    {
+      "name": "webencodings",
+      "version": "0.6.1"
+    },
+    {
+      "name": "websocket-client",
+      "version": "1.9.0"
+    },
+    {
+      "name": "websockets",
+      "version": "16.1.1"
+    },
+    {
+      "name": "widgetsnbextension",
+      "version": "4.0.16"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.0"
+    },
+    {
+      "name": "xlrd",
+      "version": "2.0.2"
+    },
+    {
+      "name": "xxhash",
+      "version": "4.0.1"
+    },
+    {
+      "name": "yarl",
+      "version": "1.23.0"
+    },
+    {
+      "name": "zstandard",
+      "version": "0.25.0"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 760,
+      "sha256": "554fbfb4f443e84df7774847ce22ecc6f5e02004f20f02d178c715d6a28fbd67",
+      "classification": "baseline"
+    },
+    {
+      "path": "analysis/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "baseline"
+    },
+    {
+      "path": "analysis/factor_combination.py",
+      "size": 14458,
+      "sha256": "934d51297fb33b42064acafb3b658e9fd0398115ebc291bb772ca125059196c0",
+      "classification": "baseline"
+    },
+    {
+      "path": "analysis/factor_test.py",
+      "size": 13870,
+      "sha256": "fac6632d99c75f32af1fee57904f1b0b0371240945ca341630234cde19f86fdc",
+      "classification": "baseline"
+    },
+    {
+      "path": "analysis/factor_visualizer.py",
+      "size": 10612,
+      "sha256": "3d7d9eed3a38eae834f02e7ee40a3d51f34e5222cc0395045fa5beff2f3f908b",
+      "classification": "baseline"
+    },
+    {
+      "path": "app/industry_dashboard.py",
+      "size": 13766,
+      "sha256": "3e48a291c00d896e36b991478d60cd34a593438f0be3f8d1add566dc3a3ed0cc",
+      "classification": "baseline"
+    },
+    {
+      "path": "app/streamlit_dashboard.py",
+      "size": 21112,
+      "sha256": "38a251a1b42af5a29e4e1fb294e899531b53bbb428c8828a77c1ee7061defb24",
+      "classification": "baseline"
+    },
+    {
+      "path": "app.py",
+      "size": 13387,
+      "sha256": "3641c771ef3feadd20cbe7bf9ed96c24cab5c5b7b35789856debf8e17cb0423d",
+      "classification": "baseline"
+    },
+    {
+      "path": "backtest/__init__.py",
+      "size": 191,
+      "sha256": "9f42ae1bc5a46271fe9f37d6b38d497cd59f564a8ee287061491581614143649",
+      "classification": "baseline"
+    },
+    {
+      "path": "backtest/engine.py",
+      "size": 12228,
+      "sha256": "f92ee7c79728a5cca5faf55973d7697e66dba39d12d0be419259941549b53576",
+      "classification": "baseline"
+    },
+    {
+      "path": "backtest/risk_controlled_strategy.py",
+      "size": 11436,
+      "sha256": "80a5f6568d88223481d647c43efa70a8c35916ea549dc9130e397d16acf2c6d6",
+      "classification": "baseline"
+    },
+    {
+      "path": "backtest/strategy.py",
+      "size": 9129,
+      "sha256": "193128954d817193173e6c90691cb8edbf1a2f4035aaebfeff29532202a2655a",
+      "classification": "baseline"
+    },
+    {
+      "path": "config.py",
+      "size": 1543,
+      "sha256": "8209c9354199f05c0dad7e490294af83d84655af9e46913c393b8350d98c6eeb",
+      "classification": "baseline"
+    },
+    {
+      "path": "config_dashboard.json",
+      "size": 822,
+      "sha256": "ffc70bf5116e39c795d5854d81dcb81a25d3be9260f4498944c7f5451cb81cd4",
+      "classification": "baseline"
+    },
+    {
+      "path": "config_llm.py",
+      "size": 6943,
+      "sha256": "972c5ae84e9692a509ba0edb24ded76d0d3ec201f8edb7fe7a7675a3a647cf18",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/cache/demo_analysis.csv",
+      "size": 101,
+      "sha256": "ffb766834385b6e29987c52db15f4ecba066b9f77414ba80a7a3ec30abac5637",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/cache/demo_backtest.csv",
+      "size": 2244,
+      "sha256": "97bf25d5caf6293b32e00c61fda3cc3d36624696218912c70c11f5830b839a4d",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/cache/demo_factors.csv",
+      "size": 1598,
+      "sha256": "fb75df9fc106c617b66ace3ed11f2e65cd1f832ec876feaa5932e4416f9f912e",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/data_manifest.json",
+      "size": 7913,
+      "sha256": "c7e13323198803e66090d54316db3a466ba284a5ba7928709c9a5e5cef472caa",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/factors/text_factors_combined.csv",
+      "size": 32081,
+      "sha256": "0d717dd31aca0e357f9c6e6743f33a5234049d80113cddf508eac50d2f24cd68",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/factors/text_factors_popularity.csv",
+      "size": 14295,
+      "sha256": "4aaf837971d0effc5d0c5da1eb02dd688c77a26959fd0914a8030141bc5481ad",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/factors/text_factors_sentiment_event.csv",
+      "size": 28658,
+      "sha256": "619e8edae95d17472587b8b9de02131fb775f86a89295b57bcc80a5ee439a4f4",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/industry/dictionaries/policies.json",
+      "size": 1001,
+      "sha256": "89b30b53e1b197ba33a9410af860fb5a9632f84e62cf3013e3480b603d413012",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/dictionaries/products.json",
+      "size": 1634,
+      "sha256": "5daef2045f3b07f2530bf1c6e6777b731265ab155d1752e22d41efc3dab4323c",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/financials/companies.csv",
+      "size": 951,
+      "sha256": "3a49b6f1656b63ed50c38b136d2c918695ca6a911aa9b573fc7425af68200775",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/financials/financial_metrics.csv",
+      "size": 2519,
+      "sha256": "e6638529eae576413cd12457aea030c4fdc83f1f326582a0e52a9f6fd6ad0b21",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/manifest.csv",
+      "size": 2016,
+      "sha256": "3a885b4c9110a28507818bc08204a40cd5b74f05c6c577f6de3ef76b74d7b5fb",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/chunks_quality_report.json",
+      "size": 1481,
+      "sha256": "34ef88d7b9ecbc74cbb4c518ffb41b3eb577fb63ddc861955c077d351fc10cd3",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/competitive_scores.json",
+      "size": 7471,
+      "sha256": "5bb324c28572d776c0d391afadce1d144b97fa096d18291c2305ae2c06476979",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/data_quality_report.json",
+      "size": 1302,
+      "sha256": "1371e7f7bcd13cbd4454fb3f1735e281bd8175e8daf65e44b1fbd5df7dc4aa5a",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/document_chunks.parquet",
+      "size": 17383,
+      "sha256": "ecf98b67a2dafa2e3f5e1c70b087e7c4eb876c9c9a3938da95f4bd112f1cb069",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/financial_analysis_examples.json",
+      "size": 1030,
+      "sha256": "3e03d049d873f9e6cfb6411dfee4a845e7029d2a44d83bd565abd6fd4f9486f2",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/financial_analysis_report.json",
+      "size": 1809,
+      "sha256": "78347edf16ada0a32ec7ab3b83ccc63cda221311f84cc9f3f13eb7763c4ce84e",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/graph_query_examples.json",
+      "size": 1401,
+      "sha256": "4864c27682870530d6c79e3767b6cf112e8980a2f10e64b7003abcd2beb68e7d",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/graph_visualization_plotly.json",
+      "size": 4014,
+      "sha256": "d2bc41479c8b0e3eb8d1cfd63c33641465943bd12f1b62325c5600aa2076a919",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/graph_visualization_pyvis.json",
+      "size": 8294,
+      "sha256": "38210fb92b6f842d0074d8afc444b128e7b3ea7049166d9859c63e3e885f437d",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/indices/bm25_index.pkl",
+      "size": 63011,
+      "sha256": "21247b50a414afc82c2ef225dde1c206e97534ab51046739719a55e4775422e3",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/indices/retrieval_config.json",
+      "size": 1193,
+      "sha256": "1a2517e705aa90702d63099ef68572210ce5e12e16e07808ab9f2f8b3c47d643",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/indices/usage_examples.json",
+      "size": 1189,
+      "sha256": "127943b3cbb96713bf1d545d4d23c5bd7deb70d9105999bdbc2e549609537761",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/indices/vector_index.pkl",
+      "size": 101242,
+      "sha256": "da6c2358e836e55852698f98925da00031b8995dd0e8a8f13b6c62b02aa05161",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/peer_comparison_table.csv",
+      "size": 314,
+      "sha256": "56c1113b362eef6a9478492be4991119d6ea4b00a9064fb25a5c9ab6af5aeac3",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/relations_candidates.parquet",
+      "size": 14250,
+      "sha256": "19beea53b5a366a9cd391c3534ebcc4f8b2e095c6d63f5019a62743d3b713eed",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/relations_extraction_report.json",
+      "size": 3084,
+      "sha256": "dafdc8d546286c8b7a10998aa59b3f415e553097f2f76d765a34a246f4eb1968",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/relations_high_confidence.parquet",
+      "size": 14125,
+      "sha256": "4b04be6b05f20b20699fc43564e98f57cb0d719ab6320262d98d14ddc02e8482",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/processed/research_qa_test_results.json",
+      "size": 2754,
+      "sha256": "742fc14c90f90ade6da359bf4863da71dc02cf23eb22152d302c64e928e81ded",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/reports/research_report.html",
+      "size": 9826,
+      "sha256": "134867585f588e791ae2594a3fb66c29376fe904e5108a01e3785a80c24f2b13",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/reports/research_report.md",
+      "size": 6124,
+      "sha256": "0634aadde50b61a80ebad07a2b96777efb6d051989a8fcb0b3f638746e9b5b65",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/reports/summary_card.md",
+      "size": 523,
+      "sha256": "f4ce73f74423ed1ac93175d9e36af202f1abaeec784978029225f26a8521b72a",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/snapshots/knowledge_graph_20261022_084718.json",
+      "size": 13001,
+      "sha256": "08db2e1c0f3225fc7708ed9adb78ea20f1bca90267aeae8380a62cd57dbb7ccb",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/industry/snapshots/knowledge_graph_20261022_084718.pkl",
+      "size": 7363,
+      "sha256": "7b65212340e491d385d8952b4c29fcec59299e47c5a8858588b98808f2161b9f",
+      "classification": "legacy_unverified"
+    },
+    {
+      "path": "data/processed/factor_registry.json",
+      "size": 14404,
+      "sha256": "012aead35d16bd646571199788a4a50025cab8eb0dfe17444936baf04b02d54e",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/raw/daily_test_sample.csv",
+      "size": 1021820,
+      "sha256": "a3b7aefdcfa62f4804f4e381595f28451955e50e5940cb87de9fc36c4fcabac5",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/raw/index_hs300.csv",
+      "size": 135735,
+      "sha256": "d451f6ddf8aa5bd865090f1d64c0fd782285d421e34ef9a4b226c8988eb90ed1",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/raw/stock_basic.csv",
+      "size": 369446,
+      "sha256": "b1e74fc5a5553d9c800d90abf1d5c196b6f02c4471990ab083701bcb88e06b9c",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/raw/stock_basic_filtered.csv",
+      "size": 219396,
+      "sha256": "c4c07617ce20a2a1fea5655133f2cefb425be44703eab0c8e7552fcc3c38cc08",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/text/documents.csv",
+      "size": 112961,
+      "sha256": "138171993f13ffcfe4a238ce39b2083c24d09ed50aacb214b0f0a898cea9b55e",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/text/simple_rag/document_vectors.pkl",
+      "size": 18785,
+      "sha256": "ecafd3bced59855a24098d516964a44644705102e9e4f949196741a4d18a257f",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/text/simple_rag/metadata.json",
+      "size": 203257,
+      "sha256": "d7b4064220158c84df2a6a71925c800b1ed7f17d8e37f6bd345b983784484edb",
+      "classification": "baseline"
+    },
+    {
+      "path": "data/text/simple_rag/vectorizer.pkl",
+      "size": 36203,
+      "sha256": "d509bb6c64bbe1b0da9301a3201f3fdf668cd09bf77c982576549c92a995fda1",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/audit_20261022/generated_reports/audit_report.html",
+      "size": 11225,
+      "sha256": "d588b621dd1eafa13347e0003240e618f084700cbffda4f48875cab07e37a6d5",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/audit_20261022/generated_reports/audit_report.md",
+      "size": 7409,
+      "sha256": "5fb8d1f9aa4d754afbf11b8c358f7842f078259ce6f372c0fef7b1c1eebbb1c8",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/audit_20261022/generated_reports/audit_summary.md",
+      "size": 523,
+      "sha256": "f4ce73f74423ed1ac93175d9e36af202f1abaeec784978029225f26a8521b72a",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/audit_20261022/results.json",
+      "size": 63803,
+      "sha256": "341e75c248724653e14cbf68af032965df4fff396bc4338fd08d387bb29bd4ef",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/data_dictionary.md",
+      "size": 12098,
+      "sha256": "0a993fb67d78d204705bd19b1a688572458cb68be058ad7ded5f084e3504ade5",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/quiet-petting-mitten.md",
+      "size": 18802,
+      "sha256": "dc1d93bed21ac228c9a424866ffc55fe56b19a50675f0def2a4b4e227d4dea9b",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/Week1_完成总结.md",
+      "size": 9962,
+      "sha256": "22d23a6f635fe0efe32269f764612ed3f779bccfaebabd4c24febc9b8da307a4",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/Week2_完成总结.md",
+      "size": 9128,
+      "sha256": "24fcfa9ba3c280358b44cf89285fdc26aa223a44e615e07a84f25cf21e452263",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/Week2_最终完成总结.md",
+      "size": 10096,
+      "sha256": "12c831bff7175804ebe84816c271f8a52a5e577b7927d061f0ad2c72290e0c25",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/代码优化完成报告.md",
+      "size": 9782,
+      "sha256": "94b341a8f10fd2cf029eb04f2a3ab71a04588782cfc946bd5aa9ff4e02ddd118",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/stock/多模态事件驱动股票组合系统-完整项目方案.md",
+      "size": 25283,
+      "sha256": "db5891388e71da75e5498691e7e4a2733e54ed19b3210e3c7fe8ec20c75c8684",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/test_report.json",
+      "size": 1259,
+      "sha256": "904ce14b1a30b3c8458e5e93e142515e61a22ff24d1ea4ccb7eb8f1f23751c3e",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Dashboard演示视频录制脚本.md",
+      "size": 10930,
+      "sha256": "080eba5d8ecc6723af0a72376f2514fab44ca65b6a1385833ee8d0db638b7121",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day1-2工作总结报告.md",
+      "size": 12299,
+      "sha256": "902eecd559519c4342c492122c78776aa9f544b61175747a7528f8d154c3fc6b",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day1_完成总结.md",
+      "size": 7947,
+      "sha256": "2c2d7588ea79721367d460cbb2949c9d80c699eb5354344aa6db61233c56f1f7",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day2_完成总结.md",
+      "size": 9705,
+      "sha256": "8b00e3eda01d4587a26159c29c693f3d743ee6a7a1f6a9b828da2ce527acb774",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day3_完成总结.md",
+      "size": 7945,
+      "sha256": "8a2c263705c1d532aaf508e1bc92179fdf8d28a221f5f746823630dc15946f9c",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day3_工作完成报告.md",
+      "size": 10622,
+      "sha256": "24df0aeccfba3145b043317d7579bc8d953fd03de71fb08696f00f7fdb389964",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day4_上午完成总结.md",
+      "size": 5892,
+      "sha256": "c450963aeaac8ec87bc2c3917ee0ec6d39a8adaf92bcd5c5642ee243bc6900ac",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Day4_完成总结_全天.md",
+      "size": 8158,
+      "sha256": "9794033354b61a984d53487e3c4acd3d1b48499d8c27acc98b3d357e7a1c54a5",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/performance_optimization_report.json",
+      "size": 1576,
+      "sha256": "4ea3c0f3c72248acc22e2ad2de6af33bf7615b2dea0987aa2cf2eded17b6ed4e",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/test_report.json",
+      "size": 1259,
+      "sha256": "bd3aa37c527404da46b12b38ba16343815006b753419e34e3fbede0e7b875e91",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Week1工作总结_一页版.md",
+      "size": 1813,
+      "sha256": "bf266b3da2dab7e2ec929567a44a8673e58cf8a65db5048e4b280bf5143faa2c",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Week4完成总结.md",
+      "size": 5215,
+      "sha256": "bb908dd8abf14f95601f77a02dc468b6b8d44ea8c47634c7bdae90f4fe8354e5",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/Week5完成总结.md",
+      "size": 7183,
+      "sha256": "3a059c26b24ea226832a924970b96468e4428ef2ab2716fc9c9d4127e582ae6b",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/使用指南.md",
+      "size": 4788,
+      "sha256": "9915b6d7452c34a56e1e6bffdc2483906cb2761f55c3db1e99a0e8e417a5ce31",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/剩余任务清单.md",
+      "size": 8024,
+      "sha256": "a69e42010737da211c41e17a52924961b6d063b6b0c051dd4e032dd276b4a1b0",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/大模型使用方案_优化版.md",
+      "size": 19978,
+      "sha256": "a30cf425ecf87fca0f51d20b56d36b7b5c411c8fb338887018dbe310dda75373",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/完整项目方案_RAG增强版.md",
+      "size": 37400,
+      "sha256": "1046bdfe01729e92c7d7304703bf85db19b0de38ce7a29b7c2206d651e913781",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/答辩PPT制作指南_详细版.md",
+      "size": 21688,
+      "sha256": "991499f87988eb0ff47d77d917a6f9765f8e0f1e772246623cb759f7f78228cb",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/答辩PPT框架_15页版.md",
+      "size": 15428,
+      "sha256": "c905659f634cb76b027fc37c2dcaecb2065bca841edad2165fbe0093fb74f647",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/答辩准备指南.md",
+      "size": 8282,
+      "sha256": "96ac269eefb27d45ae6b7da45efe405eb9437655aa232fa003c334eb045bc4a9",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/答辩演示脚本_完整版.md",
+      "size": 22200,
+      "sha256": "5ff87588854ec54f2a33bafeb9f6f17ad34b6186d60dc3899923b4099634b96b",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/综合优化方案_最终版.md",
+      "size": 25352,
+      "sha256": "31d6312c02b06ce70e8e3dba06495a42ef62637b11067f95941f54f3b8fadccf",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/股票多因子选股策略-6周实施方案.md",
+      "size": 39375,
+      "sha256": "92fef222b0bd674c8df4132f98578240e381637a5ce330cd527cbb1ea1c2e330",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/股票多因子选股策略-8周完整实施方案.md",
+      "size": 24902,
+      "sha256": "56d83ce8f1375a58f97aaae7f20828cd6735185a7d314a0d93a90a48a74cf73f",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/股票多因子选股策略-完整项目方案.md",
+      "size": 126471,
+      "sha256": "82fd0e3af0fb5214404f2f464f79c5c5284c4824697b97defb4695e83e1d00c3",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目优化方案.md",
+      "size": 7600,
+      "sha256": "9ba1c26b0780960408b82679a89b9ed54186c0099038939621a2d3ace4da735c",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目优化方案_代码审查版.md",
+      "size": 16376,
+      "sha256": "e2dc46428b8a5c99ca08d6c8dc8984a3e92494f00863b9f412fefa6a85afb485",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目总进度报告_Week1.md",
+      "size": 10531,
+      "sha256": "fbecf328c754cc541aebbe4f9b8427bf4f332cd5a28038b17f74c42f4a9f95cf",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目状态总结.txt",
+      "size": 1029,
+      "sha256": "ca0cecfce42ff03ef9fa807154e8afbc0cb088ea59dd38774909f4954e8a41d1",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目目录结构说明.md",
+      "size": 5531,
+      "sha256": "36302b5e62d5c3b045e3c7fee3c578ac7bb4c00c8130e887fdbe1dff5eedefaf",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目进度报告.md",
+      "size": 6627,
+      "sha256": "be7bc8782bc4aa761dfbf8cd30e4480d112622c2fd8b45d11f3d6ed596893594",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/v1.0/项目进度汇总_Day1-2.md",
+      "size": 10613,
+      "sha256": "1cc87fb1c670fd555c01d3a5d4e6cbf200e298436539c63aef65de213462467a",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/投研与投资课程设计方向对比方案.md",
+      "size": 68476,
+      "sha256": "a1a1b2c467438686948e9a893128073d1c710121cef4bb09db186585e112f8d7",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_完善修复与验收完整方案_V2.md",
+      "size": 78319,
+      "sha256": "d2b3c71972ce86eb583bc6d240818f280b08541c32cf585a7a256cd31352700d",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_开发实施方案.md",
+      "size": 27058,
+      "sha256": "e5a1f783f3ad18eabf29af849f7049bab8ba507c70b29d0ba02f2260d1cb6ce1",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究与公司竞争格局分析系统_详细方案.md",
+      "size": 54963,
+      "sha256": "4daaa166ad83587e32c3fa13c286017e7cd2e1fae765954d1f6d1a743af727cc",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/方向一_开发全流程复核报告_20261022.md",
+      "size": 20296,
+      "sha256": "26e1e61f5e4d5f2449eae6262294bde222a7353d50346c8b4048de1f229ea1a5",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段0-6_方案符合度检查报告.md",
+      "size": 16103,
+      "sha256": "8f85b72b9da9b69f6a732207e38a6d77266ad5b54ef0f2676a442280393cccba",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段0_基线冻结与环境检查_执行报告.md",
+      "size": 11230,
+      "sha256": "a045ae4d2fec4ed8a14258ed5e6834f91a00fcc81b0a223414ed4e5d7e4b8b51",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段1_数据合同和样例数据_执行报告.md",
+      "size": 14832,
+      "sha256": "b59c1f3029b324498f40559cb74d73fe9adf6d778417044c4fc7c5a9b3b6c228",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段1_数据合同和样例数据_最终完成报告.md",
+      "size": 8492,
+      "sha256": "a1699e562494e9c9ee1b04cdcd75e300f2ee84d26000e7b55a2247c750a00ecb",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段2_文档解析清洗和分块_完成报告.md",
+      "size": 9523,
+      "sha256": "b80b62c3eeea11a4e263d9529f9affa10606059bd75053fa10cfa5abec59ce14",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段3_实体识别与关系候选抽取_完成报告.md",
+      "size": 11494,
+      "sha256": "92b971dd1f08728117edad843c49794e07d94ebde827a2ade13b88f57969994b",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段4_知识图谱_完成报告.md",
+      "size": 12331,
+      "sha256": "7ba97c500dc62bd2dae41ee2d7239f3f35b7cffb7334d3c3f90a9600a9a22320",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/阶段5_混合RAG检索_完成报告.md",
+      "size": 12537,
+      "sha256": "0958b435fcf065cc5fde20c508b6fccc0258addd98f28d85daf9487d02da72ec",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/项目完成总结.md",
+      "size": 9936,
+      "sha256": "8cadb0b220c512ce2d6b2c6ead5a90b8b018f201e7dedf7921f09feceee781ad",
+      "classification": "baseline"
+    },
+    {
+      "path": "docs/项目运行检验指南.md",
+      "size": 15427,
+      "sha256": "92a757d7d81440441814a60d064bcd20624ef4bb96cd3f989174f5c245243907",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/__init__.py",
+      "size": 362,
+      "sha256": "3b1e76730b63831e93ae43c033de273d6dcc213b059c53291deefd64d115589a",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/factor_analyzer.py",
+      "size": 7398,
+      "sha256": "8e493488ed3b1b9d7454877654410d7026798920413e6c3bd3762be15a7a2bf8",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/factor_registry.py",
+      "size": 21230,
+      "sha256": "42dc2e94124f8cd762ba638f8195d30775bc146661a57106c1592f034ad0d105",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/growth_factors.py",
+      "size": 7492,
+      "sha256": "99f50be394460f8c864a2a354c10349ceec6f5d6cce580fdffdd65016d24aa9b",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/growth_factors_v2.py",
+      "size": 3931,
+      "sha256": "8a127326326525f55725cb558b1f1b2e5420dfabc5b349fcf11421f71bf12a6c",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/momentum_factors.py",
+      "size": 8020,
+      "sha256": "6cb1d9394ca3b853808b0d572a4472e76225683515c22d47f1d9495477eb1fc2",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/momentum_factors_v2.py",
+      "size": 9332,
+      "sha256": "a46811549a7f409782cb3aa12631608a7118f2d0091ec7504dc74d70c19406d7",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/quality_factors.py",
+      "size": 10108,
+      "sha256": "26d9be13b8066c380cd5efab58a60c8acc06152a3b0100cd4d848c0c828b4584",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/quality_factors_v2.py",
+      "size": 3922,
+      "sha256": "4e5757b9c1fc8cebb28e49fd52933f352904d077871846d72026171d92179545",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/technical_factors.py",
+      "size": 10858,
+      "sha256": "8454e5558e2772efa387014facabab411c19d3cb9ac9ce41d202f1c11c744533",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/technical_factors_v2.py",
+      "size": 10109,
+      "sha256": "4112a1b02c6c02f9d9db0a89870c2f54a4e12f9b4e0af4d5c5467aeda4d725f8",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/value_factors.py",
+      "size": 5562,
+      "sha256": "edf0f230d112712058719137508b51cabbe6b569c9cc23136d926d735990cf58",
+      "classification": "baseline"
+    },
+    {
+      "path": "factors/value_factors_v2.py",
+      "size": 12199,
+      "sha256": "92e413309021a811acdda894f32ed296e1d834fe3bbbd2c875fd567eed2df5ce",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/__init__.py",
+      "size": 100,
+      "sha256": "8361252e2b58d486dfc6bcc124fc6da79b85bc84fe7f10dd83748daeec7bed16",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/companies.py",
+      "size": 7457,
+      "sha256": "4fc040f675d4c512b96b63532c452830bff7b32ca335164f878b8cac8fce7ae9",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/competitive_score.py",
+      "size": 7367,
+      "sha256": "46140e113740100404a7e9e35902b9f344ce2d5e892ad7b10ec89254f9ab4f85",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/data_quality.py",
+      "size": 17635,
+      "sha256": "3d3091d2c0d214f10b931348aaebd578162a2314e2d0e60952dcde3b3ac3c290",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/metric_calculator.py",
+      "size": 10211,
+      "sha256": "eafd0b9c7cd9a35efe802309a004bb2dceac5011fb5d17e0bf9efc9007d55728",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/metric_loader.py",
+      "size": 16153,
+      "sha256": "29bfde44c2b23177592ccdf9ac7e81ca5663b0f98dcaed9b9fcc9b0d0b10dd5e",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_finance/peer_comparison.py",
+      "size": 7901,
+      "sha256": "7055ee97c6a5332ace696d91fe4b51f82c31a25899d96d7f3d76a1d9be6ef898",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/__init__.py",
+      "size": 100,
+      "sha256": "f64771ba713be5e7576336896b96e8b47a3f191a572fe4dcd62f0edfa37d2aff",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/export.py",
+      "size": 12792,
+      "sha256": "6e6b33608d206866fb5f8a042901d6833d058c013916d28f6d3a556c444e97c7",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/fact_checker.py",
+      "size": 9671,
+      "sha256": "db95728925907cb53968fe46d083d5e82404211f8adcbebbb877b5678cd6512a",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/report_generator.py",
+      "size": 13037,
+      "sha256": "6197d22b4220150488ec337565dc36b698c199deba08aa139147d9d6d83b5c10",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/report_schema.py",
+      "size": 4024,
+      "sha256": "6318b08a21a87a575999b14e79e423909f2930cecc2287ecceffde311fb0a4d4",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_reporting/research_qa.py",
+      "size": 13323,
+      "sha256": "656e6e47c775108fbe312bf8acd2fd6be42572353742610792d77b35673fdaeb",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_visualization/__init__.py",
+      "size": 118,
+      "sha256": "8dd02150aed84ff13f86714fa3d8a7e4fe07d70f5f6b17bf2554da19474dd15d",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_visualization/company_compare.py",
+      "size": 3674,
+      "sha256": "a7ac5c88c8878494617accc93358f905979e22697c134c641920d09db3382dca",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_visualization/competition_graph.py",
+      "size": 3336,
+      "sha256": "00ed7c7f68f5bda1dd269501009c21a7a8553dbb6df0b0353d3605376971d8bc",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_visualization/evidence_cards.py",
+      "size": 2511,
+      "sha256": "b314bb0e18d124791153270565f52d2036c497d8cc8896e81a56400f3a4928a6",
+      "classification": "baseline"
+    },
+    {
+      "path": "industry_visualization/industry_map.py",
+      "size": 3002,
+      "sha256": "45dd88cf45ed4a6ea2611d26f54787dc95d8345fee9941b29b355c9344448143",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/__init__.py",
+      "size": 109,
+      "sha256": "8c46752cbb00214ff43179587e2d582e8bb7af7d3e006656009c4c170ccc94a9",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/chunker.py",
+      "size": 12782,
+      "sha256": "f60797d4970c1e392a216da20ecdfa7ddb11bea221b7548be1dd7eb266ad12ec",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/cleaner.py",
+      "size": 8947,
+      "sha256": "73de1b7f34fc68ab56124fad333018096cadb4668116ed5348f75f2a319257b0",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/html_parser.py",
+      "size": 3307,
+      "sha256": "2891c57b6766ad86557ac72df543605a730e7093aef3e4a2f932e99c6327a1e7",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/manifest_loader.py",
+      "size": 14699,
+      "sha256": "0a900aeca174aa0b11b8127fd4059b27cb3e270db3c895a6cdea7e0168f98b0e",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/pdf_parser.py",
+      "size": 13845,
+      "sha256": "3c35d5c60c9350beef182084a1c238ebbd7665bb9ce341d595081b87dc538b36",
+      "classification": "baseline"
+    },
+    {
+      "path": "ingestion/table_parser.py",
+      "size": 5627,
+      "sha256": "9fccd6961a2ec33c8566aa3bf7e53264a0c260eca927616fef9cb9cccee15394",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/__init__.py",
+      "size": 106,
+      "sha256": "fbb62cdfc39f38a6eea0cbf892bcb6dd5e467e9eb9bb803a10230c56eb211580",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/entity_dictionary.py",
+      "size": 11845,
+      "sha256": "e6d5221b7d6c60e562b5226fc6c4de8b263585d028be51f713b3f832a13bab03",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/entity_linker.py",
+      "size": 8323,
+      "sha256": "5de4257d01641f34e24b0493b408d3a1ad97fa6197f58ff88e153e8827422004",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/graph_builder.py",
+      "size": 16533,
+      "sha256": "64f0d0d4efffa1f77fbb82abfaadc8da76a54331d19dce3283dbfc90e122740d",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/graph_queries.py",
+      "size": 14915,
+      "sha256": "c290d7e143fd8004dbd2c85a4f34f80c09bbd0ebde99ce89e23daeef3b99e523",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/relation_extractor.py",
+      "size": 10630,
+      "sha256": "f4938a5de262768838aa6e86c754c4dcfca0716061056af3073cdbe9ce783daf",
+      "classification": "baseline"
+    },
+    {
+      "path": "knowledge/relation_patterns.py",
+      "size": 11309,
+      "sha256": "16f8d65b1a36bf48b1b879b3de426b6a866aa7153b1a94be2cb7aa4d976316cc",
+      "classification": "baseline"
+    },
+    {
+      "path": "ml/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/__init__.py",
+      "size": 226,
+      "sha256": "3d3eb8342a758a645320c1d8e3626702bbba9afefb0cfbf3501d0e8114ac7eb0",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/llm_factor_extractor.py",
+      "size": 11983,
+      "sha256": "b6a79489c2a6281e59649504eec38a9d18fc02f297af2e4c2508a2bf77205025",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/llm_factor_extractor_optimized.py",
+      "size": 18258,
+      "sha256": "ccac038d170b1516018193a71cad673f65c1a9867b831361c99bacee5e1cdaef",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/popularity_calculator.py",
+      "size": 7162,
+      "sha256": "de8839f2682fee35cb44afdaa8e160e6260e9ee1414ddbf457b53175df4fea17",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/rag_system.py",
+      "size": 11085,
+      "sha256": "c72c74d1b6574da01c2f6f6255c937d5f28262a46b0546c8110a0c9189b41a5a",
+      "classification": "baseline"
+    },
+    {
+      "path": "nlp/strategy_explainer.py",
+      "size": 11318,
+      "sha256": "4e270255d7909b81a4416ebc3f72fa19daeaac168b1e61664d3becd53c054783",
+      "classification": "baseline"
+    },
+    {
+      "path": "organize_files.sh",
+      "size": 534,
+      "sha256": "953f6363acbebbacb9a34ba6f043c5e3d3c33d4773b47222463b0e2d223afa67",
+      "classification": "baseline"
+    },
+    {
+      "path": "README.md",
+      "size": 11920,
+      "sha256": "ddeb606dda6c407847e63bc89b67595b8ed50d870c4561f46938791cc75c11d0",
+      "classification": "baseline"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 825,
+      "sha256": "eec2406ca1e608e5b2e4cf22559b9320d9c21bd8865b7f06b9f9ffebd4d3b52b",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/parameter_optimization.csv",
+      "size": 167,
+      "sha256": "54645799df53be2ff67f9d8d7e84e1832c6fe85472e6578b967da2d3cde5d1fe",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/risk_model/covariance_matrix.csv",
+      "size": 2431,
+      "sha256": "1267697c97b7847be2f87481c306815f48f5dc2798be4211ec3beafef07f24f1",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/risk_model/optimization_comparison.csv",
+      "size": 449,
+      "sha256": "439403f1c837bb8d269c63f71cdf1f3ae1bf4a1ff573dfaa052b0bdb857a1e4b",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/risk_model/risk_contribution.csv",
+      "size": 797,
+      "sha256": "115343c16378ad374bdedb1a00a0ed952c6d41b096d91cfc0604be91ac08b668",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/risk_model/strategy_comparison.csv",
+      "size": 151,
+      "sha256": "f64a7f12bb6647991f7b775f6383093e73e5e3c53b86013eddc28fba452ee9dc",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/strategy_comparison.csv",
+      "size": 434,
+      "sha256": "e012dcd2742af1b83f2b8d5f8856131d716216ed1c5da816fd399650b6138198",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week6/constraint_sensitivity.csv",
+      "size": 541,
+      "sha256": "b2ce7a50b70eb79c56b11ab4d22bde9a8e5e7ede06fdf42fcd8ed91bca01c3b5",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week6/efficient_frontier.csv",
+      "size": 1165,
+      "sha256": "2570aa40f666a7c3c30734ad90893cc90bb22fe53f25c22abe92374a6d9610b3",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week6/optimization_methods_comparison.csv",
+      "size": 376,
+      "sha256": "c501e14ae67b1ccef279ebd11b8f3ebd9ff9b1a65c3f6ee6cd12d13d121351b7",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week6/portfolio_analysis_report.html",
+      "size": 13206,
+      "sha256": "c2a800e79467161708a9ffeb23e487e4710485cf1e2a3ea49486de9f3107d725",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week6/risk_aversion_sensitivity.csv",
+      "size": 433,
+      "sha256": "89b61fac759d71d5e4cbc9060ae4bbcac9c77dfd4386dfaeb7b6993b940e397a",
+      "classification": "baseline"
+    },
+    {
+      "path": "results/week8/strategy_explanations.txt",
+      "size": 1485,
+      "sha256": "9b67d5328967e985a8ae177e7442e8e279e0503bfaed75b6f902559945044232",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/__init__.py",
+      "size": 91,
+      "sha256": "0866ab2be25f8213eeb41927f822c487e46e10e6306bccb231d21afee452394a",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/bm25_index.py",
+      "size": 9156,
+      "sha256": "70754d7827460b142d9684daef3dd9dafd260b98eb1d59847586ea0974cbda56",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/citation_builder.py",
+      "size": 2797,
+      "sha256": "07173fd2e2587fd12bbf4f74fb040aa486ecfc3d74657f66a41a47fec794aaed",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/hybrid_retriever.py",
+      "size": 8817,
+      "sha256": "faafa5baf6b9fe7ee6138698e43e03adf77ba4a3852c2a23f3e0ad22b9a29d69",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/reranker.py",
+      "size": 3328,
+      "sha256": "d1a8b7a0942ecfe901f4db603c563a3496a29194983350c81d5397bc768e461d",
+      "classification": "baseline"
+    },
+    {
+      "path": "retrieval/vector_index.py",
+      "size": 4988,
+      "sha256": "3ab63372aa30d72083498d27bfe1eafc2409a9dd8e9b400b7506d1040a1fcbd3",
+      "classification": "baseline"
+    },
+    {
+      "path": "risk_model/__init__.py",
+      "size": 262,
+      "sha256": "706654c450f8454982a3579922ab34c9ab7a86c426a14c7f5d4f92e495b1df95",
+      "classification": "baseline"
+    },
+    {
+      "path": "risk_model/covariance_estimator.py",
+      "size": 9770,
+      "sha256": "a245c746adba89d76be9820a3c2bfacf7df50a0a1abc3f12d151631c4a4f2aa1",
+      "classification": "baseline"
+    },
+    {
+      "path": "risk_model/portfolio_optimizer.py",
+      "size": 20848,
+      "sha256": "752318327e37287621a2b21498e1917c966f80b4903724357573f9b7386ffe74",
+      "classification": "baseline"
+    },
+    {
+      "path": "risk_model/risk_analyzer.py",
+      "size": 11518,
+      "sha256": "b89db92f6c03c64615d18f59f3a23ec70738cc8da5b6d4b1e6a0524219114e1b",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/audit_industry_system.py",
+      "size": 28150,
+      "sha256": "32e1a7ea6e7545cf606d9d30072af32ccc69e74dbcfe9a021ab5832ff881cf60",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_document_chunks.py",
+      "size": 11959,
+      "sha256": "d0680ffac84d21f9228f22319386b7b695e9d5d4bae2d7fb4973ee35614ddbe1",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_financial_analysis.py",
+      "size": 7276,
+      "sha256": "6507b2b13af006e73a33b6758520008821e70161907912774b419baeead2c804",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_industry_dataset.py",
+      "size": 6045,
+      "sha256": "f7d39f3dd698b2b103a843ff5fab94ed9e5b6cc93fb7e172c58469cfcee74e4a",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_industry_retrieval_index.py",
+      "size": 7182,
+      "sha256": "746c8b858cd57fca44457f0aa001e03e0970e44c8d9d23d18d7a84ec5f2a881d",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_knowledge_graph.py",
+      "size": 8158,
+      "sha256": "641adb15c5f9ac2e0e635e3f4e810c735694de89d7b773fb42a7664eaf41dea7",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_rag_index.py",
+      "size": 8654,
+      "sha256": "a529e087ab18dc84dc8dfbf8f7b786f3d589cc93c3aecaa8d1b6d36e145272ce",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_report_system.py",
+      "size": 5769,
+      "sha256": "992147b0edddf6b618f705a2663c3fd1bfade38b73fc9c41ffc32376d4966ea7",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_research_qa.py",
+      "size": 6213,
+      "sha256": "468ae220562ce6cf5df24d8875d215129186362e967b00a8177e5f395a715820",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/build_simple_rag.py",
+      "size": 5363,
+      "sha256": "4a437f6e14745434a03532492a6e8bec10d5f5df8a1e82a87d1ce224703e5344",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/check_status.py",
+      "size": 3073,
+      "sha256": "81f4395bcaf2a2a572507ca4056ee2be035d57b3dee07ad693f5f26607579051",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/collect_text_data.py",
+      "size": 12059,
+      "sha256": "3f5f1b04df7cc4dc0494c25ba4ed3a510370a0058bdc8353bc3c63ff49be1247",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/demo_presentation.py",
+      "size": 7108,
+      "sha256": "e9e46e91609f812761f209f6e5090b49f12d587e7720e4ffcf39640706f20dd5",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/download_data.py",
+      "size": 5743,
+      "sha256": "1114aaf93a5cc444eb843cdcfc869a36230c782dd0985e9f08b3097b50fc944f",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/download_data_simple.py",
+      "size": 4926,
+      "sha256": "ca42445a71bd251f5a168dfbfcca37500f51e29cba19216b1b136d87017c34b9",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/download_data_smart.py",
+      "size": 9725,
+      "sha256": "b088bd89f272362fec7ea57a1692b3e891e1d96fac27d61fe7a9fdd008dcdbc9",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/extend_manifest.py",
+      "size": 11109,
+      "sha256": "622f565b6d32bf8e1d65db8714716093fad8a7017be9a475c97c5fd85b971376",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/extend_policy_research.py",
+      "size": 10700,
+      "sha256": "a5ca31aee3a836ed879e28200d31e330b220bb20b959bc48d1fdf5d03edba146",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/extract_industry_relations.py",
+      "size": 8779,
+      "sha256": "d877b3ed581c136a10d09b4a544c642224bf9693673c7b5a7255f6f38a27f42f",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/fix_backtest_system.py",
+      "size": 8995,
+      "sha256": "e8f841bbed6d32df0a51d5bc7ec2798240dd3522f23937e4f939ed1cd3477475",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/generate_complete_data.py",
+      "size": 13013,
+      "sha256": "eaee4d8e1d7b24cb5ee5c379943a4f1dcf957e6fa4919c6dbe860e4d19c9e68b",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/optimize_dashboard.py",
+      "size": 11674,
+      "sha256": "fad2d670487d0815c5e09d7f947cb3e9f2b3edd12c2ff74de3f5388bd686d9c3",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/optimize_performance.py",
+      "size": 10838,
+      "sha256": "f3e7c4b0b2b13f036fee0426e36f72a9a51acc0c2d158d692a723fd681f72420",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/test_system.py",
+      "size": 12005,
+      "sha256": "63331e47f8a28391243e09356fccc99a6c8eb6050523689dea9d6343725bda3d",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage1.py",
+      "size": 9559,
+      "sha256": "14ff2be361531c6688357219ec16f1f4f869f5e1127a9b3b46a712b72a3a990b",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage2.py",
+      "size": 8909,
+      "sha256": "a610487600e383f75503b528fe5f34467208673da66f8681784ef804f856f40d",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage3.py",
+      "size": 10276,
+      "sha256": "0e590c60a0143b7da0aed0e8f1cfaad8ce48840488ccfe74f1543dfab052b7a5",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage4.py",
+      "size": 10450,
+      "sha256": "9860d83daa63f4300a4f951c3a735348ad720ef2fa8ead9d3b8a964045ae257a",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage5.py",
+      "size": 10041,
+      "sha256": "3a3d2a0759fb13a9b4d9fe92da1a06530a3d567f8dd6d394076f1cd26f1dc99d",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage6.py",
+      "size": 10303,
+      "sha256": "ab39fdae273a5eaa07bb46e5c5b2fcc00565304b965bd4e79cb9648e7c4bb1fd",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage7.py",
+      "size": 7362,
+      "sha256": "85c0a8f415d39902bed5bf0208b63ebf96b71e65b7eab27a4c5552bbc149f39e",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage8.py",
+      "size": 9694,
+      "sha256": "b85ed080b814ff9f86c386432a30005c56952f19870a435d63710023148f24ec",
+      "classification": "baseline"
+    },
+    {
+      "path": "scripts/validate_stage9.py",
+      "size": 7694,
+      "sha256": "3a99d5b102acd163d85e1fbed938a61e3567d3a2e65518d7eaeec7dcc510cfe9",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/docs/代码优化计划.md",
+      "size": 2841,
+      "sha256": "83393508653fc9a635625212e919be13409956b4630490d2f814679d85526b9c",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/docs/集成测试报告.md",
+      "size": 6206,
+      "sha256": "c8147227f358f5bc68ed340d05060fd2459472df9ee6ef933b7c4c7526779b8d",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/integration_test.py",
+      "size": 18343,
+      "sha256": "676a033a71bcb49eeaf3f2d335863b948464335818971522f4dabd7ed1a85283",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/integration_test_report.json",
+      "size": 1921,
+      "sha256": "378817f8c56472d16b951239e33d57f19a54c2c6c54372b61498d4e6127518d9",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_backtest.py",
+      "size": 6128,
+      "sha256": "b3849ffb25b40595eab57bc83f1dc11ba1e3a698af6eb325f67c54d46248c394",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_env.py",
+      "size": 1379,
+      "sha256": "54951e7a5fc20ae074f18da0521463eaade649653f80feed35658eeb9b5c5883",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_factor_combination.py",
+      "size": 7954,
+      "sha256": "19c69304ed08a8c9ffbab002c740f7aa555aaba73119ae091f69e48f5a422fd6",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_factor_validation.py",
+      "size": 7839,
+      "sha256": "87617af1232769dba9bba7f3cfd87aa99a46ae8e2751173eba83a93b3ae5d226",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_factors.py",
+      "size": 6144,
+      "sha256": "e02b5cf5ef0964cb0fcab40bb792b95f1473b79974ace8761e53fbb8e5e1a757",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_pit_data.py",
+      "size": 14146,
+      "sha256": "47af34ad8a68f994afc64d19c2ec17c296c0514375af74bf009f9d26d558a3d6",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_preprocessor.py",
+      "size": 4096,
+      "sha256": "bb0a07a5761d3640a1a60752a4dacba94a05c48f09cedc73975e22901d397cb2",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_real_backtest.py",
+      "size": 12532,
+      "sha256": "bfda2e27b04a2977dc34704b90fb8855f7caf6c2653392f4108a3d904876402b",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_tushare.py",
+      "size": 2088,
+      "sha256": "12fc3ad0330ddbdb0b27bee7d5af3898f83fac8dbdbb40c4af92a4c11f5ba022",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week5_day1-3.py",
+      "size": 5080,
+      "sha256": "db36bdb0168de6f952396b62fd740dc3f391c5f94aa5cd7bfeede6755368953e",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week5_day4-6.py",
+      "size": 6777,
+      "sha256": "95896dd893c0ce60e18b734a0ab62bb21e173c9b996f153fca51666eab01e553",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week5_day7.py",
+      "size": 10217,
+      "sha256": "3dac779377cbbeb849e08b7affd28e7af4c72b87531984ba8be7c136c63dddcd",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week6_day1-3.py",
+      "size": 10966,
+      "sha256": "5f45350cf4c5ee56773e34720ea2fec54477a15241c163689d81dad86f65eec9",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week6_day4-5.py",
+      "size": 14154,
+      "sha256": "137537177fe13e5ac9caa1feefde526efd848d603d2c7d8bec235811c5557b4b",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week6_day6-7.py",
+      "size": 2832,
+      "sha256": "6754def4884a1030b7606bbf4cca979277ea390e09932d158b8a19e7925d716c",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week7_complete.py",
+      "size": 4986,
+      "sha256": "78d96c6e7ee631a33bf9aca5b8f53d50c5ea4fdc0ac503a5d55573411b063d15",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week7_day1-2.py",
+      "size": 6389,
+      "sha256": "ee1892cdfb5461542ebef77116b7f17ff4db166369b8063f8b43ad238d0d1de6",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week7_day3-4.py",
+      "size": 3355,
+      "sha256": "99c81d6596fef132d601aa80495b7257ad7a4b81ecb02adc6674f403d65e0c38",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week7_day5.py",
+      "size": 3857,
+      "sha256": "a244fca080b8c4a53e02fa1dd9f1a3261a6f25d53a1a7c119639309c53d201f4",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week7_day6-7.py",
+      "size": 14028,
+      "sha256": "7bf1b8ab714d3912333f9cf53c313535cdaa8117ccfe8d90d63550fdeb512898",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week8_day1-2.py",
+      "size": 4522,
+      "sha256": "4343c184b099b15ef0e45d228b6280d63c4dabbd90766f458a313e5ff9369eb2",
+      "classification": "baseline"
+    },
+    {
+      "path": "tests/test_week8_day3-4.py",
+      "size": 1739,
+      "sha256": "91c4be7eb6a8bc3cb5e26f173f6118b6cede8dcbe3d53c5c62d46fe72a0c6206",
+      "classification": "baseline"
+    },
+    {
+      "path": "tmp_deepseek.html",
+      "size": 26188,
+      "sha256": "91cd5a7d117bf87d2c9e016ec628cdae093783c0913647affcba5bfcb23b9ee0",
+      "classification": "baseline"
+    },
+    {
+      "path": "tmp_glm.html",
+      "size": 6286,
+      "sha256": "3228c64c5fae731971983aed63787caff453d16d5fb7adbb7033008767f5e7d1",
+      "classification": "baseline"
+    },
+    {
+      "path": "tmp_qwen.html",
+      "size": 1468721,
+      "sha256": "f0585f74b4642784526050b4ce2645183274ca59ab8aaf008136b60dcb744905",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/__init__.py",
+      "size": 141,
+      "sha256": "2f9a6b6ff0880d981092bd6a88963b900fca495fdc8563f5534d2dd3f0f72eb3",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/data_loader.py",
+      "size": 15225,
+      "sha256": "3e82f1c8b44fc244c589cb7a44e291e5e2f0fd8c3ed78ede1066222b90ad7448",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/data_validator.py",
+      "size": 21045,
+      "sha256": "60d228a5727fc092802f021e5a0a04dcc69852ce9e9861cfc4d4fe05d20d87ce",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/pit_aligner_patch.py",
+      "size": 2730,
+      "sha256": "2d75467774e491ba15ccde86fcf164665347f2ca30c9b0c6254c188def008e9a",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/pit_data_aligner.py",
+      "size": 17029,
+      "sha256": "96ee273bbc8de25773e242d72e5a387a5173277dd2ac54c1049c06a8db1c457e",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/preprocessor.py",
+      "size": 15930,
+      "sha256": "f2b1ea07d2b85d4dcb6202cc4f86a5849f24469f3f34d56b114911f032bfc777",
+      "classification": "baseline"
+    },
+    {
+      "path": "utils/trading_calendar.py",
+      "size": 18805,
+      "sha256": "e9ca8563d7f1cb4318c9e3b22185d76e3e4ab52a8f5552e5624a8043da19422f",
+      "classification": "baseline"
+    },
+    {
+      "path": "visualization/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "baseline"
+    },
+    {
+      "path": "visualization/report_generator.py",
+      "size": 19106,
+      "sha256": "ea0c3dc4e2a654a931c334b8f65e5159105ff615129ca807dbe8e296394a76f5",
+      "classification": "baseline"
+    }
+  ],
+  "historical_audit": "docs/audit_20261022/results.json",
+  "credentials": "Values not archived. Owner rotation required if previously exposed; validity not tested."
+}

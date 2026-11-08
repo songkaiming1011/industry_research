@@ -1,0 +1,31 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/industry/test_offline_completion.py",
+    "tests/industry/test_offline_packets_and_queries.py",
+    "tests/industry/test_core_qa_growth.py",
+    "tests/industry/test_r3_extraction.py",
+    "tests/industry/test_r8_report.py",
+    "tests/industry/test_r10_acceptance.py",
+    "tests/industry/test_followup_worklists.py",
+    "-m",
+    "not online",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "docs/implementation_v2/offline_completion_20261029/pytest_targeted_final",
+    "--tb=short"
+  ],
+  "exit_code": 0,
+  "seconds": 76.907,
+  "source_before": "sha256:9979a1249636f14d1a0a6c2f297cac78dd356ba13b8faf0a8f6596d88e5de2f8",
+  "source_after": "sha256:9979a1249636f14d1a0a6c2f297cac78dd356ba13b8faf0a8f6596d88e5de2f8",
+  "source_unchanged": true,
+  "finished_at": "2026-10-29T19:09:15.303790+08:00",
+  "log": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\targeted_final.log"
+}

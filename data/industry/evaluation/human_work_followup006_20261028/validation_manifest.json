@@ -1,0 +1,22 @@
+{
+ "schema_version": "2.0.0",
+ "input_set_version": "human_work_followup006_20261028",
+ "inputs": {
+  "extraction_labels": {
+   "path": "evaluation/human_work_followup006_20261028/extraction_labels.json",
+   "sha256": "6eafb9be5d1aa1dea127547bf23a2da75b099d5f616c0f93b116123c4432bac2"
+  },
+  "answer_reviews": {
+   "path": "evaluation/human_work_followup006_20261028/answer_reviews.json",
+   "sha256": "0308b7e49c0851a96cf35b728315351ba558ba4c26c4bc91f7a3f9e7eb465dd0"
+  },
+  "report_reviews": {
+   "path": "evaluation/human_work_followup006_20261028/report_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  },
+  "browser_reviews": {
+   "path": "evaluation/human_work_followup006_20261028/browser_reviews.json",
+   "sha256": "6ca4d1262b56ad8ff555063154db6efd351790a30cca3a95b391abb49d76c02d"
+  }
+ }
+}

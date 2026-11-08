@@ -1,0 +1,19 @@
+{
+  "staged_files": 1098,
+  "tree": "4803ee8a9d164d119d317f8f0e1de1fb9e3727a5",
+  "staged_bytes_match": true,
+  "secret_pattern_candidates": 0,
+  "checks": [
+    {
+      "name": "collection",
+      "exit_code": 0
+    },
+    {
+      "name": "smoke",
+      "exit_code": 0
+    }
+  ],
+  "full_regression_rerun": false,
+  "runtime_assets_in_git": false,
+  "remote_push": false
+}

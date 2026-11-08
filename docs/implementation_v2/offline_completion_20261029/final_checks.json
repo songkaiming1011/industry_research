@@ -1,0 +1,27 @@
+{
+ "passed": true,
+ "source": "sha256:0df301981dcbb2939c6af62c116486d8be83e0d1f35cdf7db83431a6104ce27e",
+ "scan": {
+  "files": 199,
+  "findings": [],
+  "scope": "changed project code, current batch records, new main run, delivery and work packet; known key patterns and JSON sensitive fields",
+  "environment_credential_values_available": false,
+  "general_security_certification": false
+ },
+ "old_snapshots_preserved": true,
+ "delivery_index_bound": true,
+ "main": "battery_offline_verify_001",
+ "sources": 33,
+ "chunks": 16127,
+ "candidate_relations": 110,
+ "events": 65,
+ "mapping_occurrences": 12732,
+ "extraction_samples": 396,
+ "extraction_labels": 0,
+ "financial_drafts": 417,
+ "metric_facts": 0,
+ "actual_approved_relations": 0,
+ "online": "not_run",
+ "human_acceptance": "not_completed",
+ "overall_final_acceptance_completed": false
+}

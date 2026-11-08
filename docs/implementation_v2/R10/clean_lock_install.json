@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pip",
+    "install",
+    "-r",
+    "requirements-industry.lock.txt",
+    "--disable-pip-version-check"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 8.141
+}

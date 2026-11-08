@@ -1,0 +1,4 @@
+{
+  "exit_code": 1,
+  "reason": "PowerShell stdin encoding replaced Chinese path characters; backup setup failed before tests executed. Retried with ASCII glob; no run artifacts modified."
+}

@@ -1,0 +1,77 @@
+{
+  "review_type": "model_review",
+  "human_review": false,
+  "run_id": "battery_r8_verify_003",
+  "report_id": "report_56619c16d55a44977996",
+  "method": "Local Chrome headless, proxy http://127.0.0.1:9, no external resources. Full screenshot inspected; detail images are unmodified crops for inspection.",
+  "observations": [
+    "Chinese text, tables and N/A are readable.",
+    "Financial graphs show missing values rather than fabricated bars.",
+    "Four risk quotes start with named risk items; source footnotes are readable.",
+    "Two fragment screenshots are blank despite Chrome exit 0 and are not accepted."
+  ],
+  "images": [
+    {
+      "path": "final_exports/shot_top.png",
+      "sha256": "3a2a3030b557bdff4a15ec47af0ea1854bd90c108cc4ab80e147aa6843340ae9",
+      "size": [
+        1200,
+        1800
+      ],
+      "accepted_for_visual_review": true,
+      "blank": false
+    },
+    {
+      "path": "final_exports/shot_risks.png",
+      "sha256": "7a932f604eba90139629ca881a68448bdba01f307af3547d31f61f07dd291dbe",
+      "size": [
+        1200,
+        1800
+      ],
+      "accepted_for_visual_review": false,
+      "blank": true
+    },
+    {
+      "path": "final_exports/shot_risks_retry.png",
+      "sha256": "7a932f604eba90139629ca881a68448bdba01f307af3547d31f61f07dd291dbe",
+      "size": [
+        1200,
+        1800
+      ],
+      "accepted_for_visual_review": false,
+      "blank": true
+    },
+    {
+      "path": "final_exports/shot_full_final.png",
+      "sha256": "287decd149b32200d80f087f9ac6fc2a7b372fbd4e75ec071952fd4286785d02",
+      "size": [
+        1200,
+        14000
+      ],
+      "accepted_for_visual_review": true,
+      "blank": false
+    },
+    {
+      "path": "final_exports/risk_detail.png",
+      "sha256": "78d50d1d2b6a0349aa3eb9af88274588e92228a18ec28836d768ff8f8858e3d1",
+      "size": [
+        1200,
+        1800
+      ],
+      "accepted_for_visual_review": true,
+      "blank": false
+    },
+    {
+      "path": "final_exports/comparison_detail.png",
+      "sha256": "60f8ee1fd99be78d8cd0efac27dee24e7d5eee7ab8ece3564595d20e897becaf",
+      "size": [
+        1200,
+        1800
+      ],
+      "accepted_for_visual_review": true,
+      "blank": false
+    }
+  ],
+  "passed": true,
+  "checked_at": "2026-10-27T09:56:23.440687+08:00"
+}

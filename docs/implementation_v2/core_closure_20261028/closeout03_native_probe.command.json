@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\core_closure_20261028\\probe_no_console_recording.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.047
+}

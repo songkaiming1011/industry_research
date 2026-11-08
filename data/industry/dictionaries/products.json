@@ -1,0 +1,80 @@
+{
+  "battery_lfp": {
+    "id": "battery_lfp",
+    "name": "磷酸铁锂电池",
+    "aliases": [
+      "磷酸铁锂",
+      "LFP",
+      "LiFePO4",
+      "铁锂电池"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  },
+  "battery_ncm": {
+    "id": "battery_ncm",
+    "name": "三元锂电池",
+    "aliases": [
+      "三元电池",
+      "NCM",
+      "NCA",
+      "镍钴锰",
+      "镍钴铝"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  },
+  "battery_sodium": {
+    "id": "battery_sodium",
+    "name": "钠离子电池",
+    "aliases": [
+      "钠电池",
+      "钠离子"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  },
+  "battery_solid": {
+    "id": "battery_solid",
+    "name": "固态电池",
+    "aliases": [
+      "全固态电池",
+      "半固态电池"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  },
+  "battery_blade": {
+    "id": "battery_blade",
+    "name": "刀片电池",
+    "aliases": [
+      "刀片"
+    ],
+    "category": "动力电池",
+    "type": "product",
+    "related_company": "BYD"
+  },
+  "battery_ctc": {
+    "id": "battery_ctc",
+    "name": "CTC电池",
+    "aliases": [
+      "CTC",
+      "Cell to Chassis",
+      "电芯车身一体化"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  },
+  "battery_46series": {
+    "id": "battery_46series",
+    "name": "46系列圆柱电池",
+    "aliases": [
+      "46系列",
+      "4680",
+      "4695",
+      "大圆柱电池"
+    ],
+    "category": "动力电池",
+    "type": "product"
+  }
+}

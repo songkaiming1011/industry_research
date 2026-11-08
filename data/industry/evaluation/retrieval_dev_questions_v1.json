@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.0.0",
+  "question_set_version": "battery-retrieval-dev-v1",
+  "split": "development",
+  "status": "questions_only_awaiting_human_relevance_labels",
+  "note": "Development set for tuning thresholds/weights. relevant_chunk_ids must be entered by an actual annotator after reading the frozen chunks; until then Recall/MRR are not reported. Chunk IDs are stable only for the same parser/chunker version and sources.",
+  "label_instructions": "For each question set label_status to human_labeled (with relevant_chunk_ids) or human_labeled_no_answer, plus annotator_id and labeled_at.",
+  "questions": [
+    {"question_id": "dev_001", "query": "宁德时代的主要产品有哪些", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_002", "query": "CATL main products", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_003", "query": "300750 营业收入", "company_ids": [], "intent": "metric", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_004", "query": "比亚迪动力电池装机量", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_005", "query": "亿纬锂能储能电池出货量", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_006", "query": "国轩高科海外工厂建设", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_007", "query": "中创新航主要客户", "company_ids": [], "intent": "relation", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_008", "query": "原材料价格波动风险", "company_ids": [], "intent": "risk", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_009", "query": "钠离子电池研发进展", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_010", "query": "固态电池技术路线", "company_ids": [], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_011", "query": "宁德时代与比亚迪毛利率对比", "company_ids": [], "intent": "comparison", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_012", "query": "欧盟电池法规对出口的影响", "company_ids": [], "intent": "risk", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_013", "query": "公司研发人员数量", "company_ids": ["EVE"], "intent": "fact", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_014", "query": "火星基地储能项目中标情况", "company_ids": [], "intent": "no_answer_probe", "label_status": "unlabeled", "relevant_chunk_ids": []},
+    {"question_id": "dev_015", "query": "2026年第一季度营业收入", "company_ids": ["CATL"], "intent": "no_answer_probe", "label_status": "unlabeled", "relevant_chunk_ids": []}
+  ]
+}

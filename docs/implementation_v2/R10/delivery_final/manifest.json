@@ -1,0 +1,273 @@
+{
+  "run_id": "demo_run_002",
+  "run_status": "completed",
+  "profile": "verification",
+  "acceptance_passed": true,
+  "overall_full_delivery": false,
+  "report_id": "report_66a69d27519f0a5c8297",
+  "report_state": "draft",
+  "exports": {
+    "report_66a69d27519f0a5c8297.html": {
+      "sha256": "201b0e6aaddeb1b7b7a94a38aa08a9e2f7bd87fc359549d0d0cffc0641533946",
+      "bytes": 52506,
+      "report_id": "report_66a69d27519f0a5c8297"
+    },
+    "report_66a69d27519f0a5c8297.md": {
+      "sha256": "16b4cc3c1980a636f84fbea9efc69880360dc95c7e78f1956aa10cb39427a9e8",
+      "bytes": 25188,
+      "report_id": "report_66a69d27519f0a5c8297"
+    },
+    "report_66a69d27519f0a5c8297_card.md": {
+      "sha256": "a589140aa55d7cdad0479ee8c23b0026c89334bb48eeb6542992a0326a16aeee",
+      "bytes": 2529,
+      "report_id": "report_66a69d27519f0a5c8297"
+    }
+  },
+  "local_assets": [
+    {
+      "kind": "original_source",
+      "document_id": "BYD_2023_annual",
+      "path": "data/industry/sources/95/959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf",
+      "sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "BYD_2024_annual",
+      "path": "data/industry/sources/e9/e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf",
+      "sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CALB_2023_annual",
+      "path": "data/industry/sources/3d/3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a.pdf",
+      "sha256": "3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CALB_2024_annual",
+      "path": "data/industry/sources/de/de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0.pdf",
+      "sha256": "de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CATL_2023_annual",
+      "path": "data/industry/sources/60/6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf",
+      "sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CATL_2024_annual",
+      "path": "data/industry/sources/b4/b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf",
+      "sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "EVE_2023_annual",
+      "path": "data/industry/sources/95/959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e.pdf",
+      "sha256": "959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "EVE_2024_annual",
+      "path": "data/industry/sources/06/06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa.pdf",
+      "sha256": "06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "GOTION_2023_annual",
+      "path": "data/industry/sources/86/865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d.pdf",
+      "sha256": "865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "GOTION_2024_annual",
+      "path": "data/industry/sources/ca/cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba.pdf",
+      "sha256": "cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "BYD_2023_half_year",
+      "path": "data/industry/sources/5e/5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf",
+      "sha256": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "BYD_2024_half_year",
+      "path": "data/industry/sources/76/769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf",
+      "sha256": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "BYD_2025_half_year",
+      "path": "data/industry/sources/c4/c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf",
+      "sha256": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CALB_2023_half_year",
+      "path": "data/industry/sources/29/2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4.pdf",
+      "sha256": "2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CALB_2024_half_year",
+      "path": "data/industry/sources/a1/a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa.pdf",
+      "sha256": "a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CALB_2025_half_year",
+      "path": "data/industry/sources/83/83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08.pdf",
+      "sha256": "83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CATL_2023_half_year",
+      "path": "data/industry/sources/cb/cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf",
+      "sha256": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CATL_2024_half_year",
+      "path": "data/industry/sources/2a/2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf",
+      "sha256": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "CATL_2025_half_year",
+      "path": "data/industry/sources/94/94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf",
+      "sha256": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "EVE_2023_half_year",
+      "path": "data/industry/sources/7c/7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259.pdf",
+      "sha256": "7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "EVE_2024_half_year",
+      "path": "data/industry/sources/28/28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652.pdf",
+      "sha256": "28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "EVE_2025_half_year",
+      "path": "data/industry/sources/c9/c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365.pdf",
+      "sha256": "c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "GOTION_2023_half_year",
+      "path": "data/industry/sources/d7/d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa.pdf",
+      "sha256": "d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "GOTION_2024_half_year",
+      "path": "data/industry/sources/69/69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906.pdf",
+      "sha256": "69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "original_source",
+      "document_id": "GOTION_2025_half_year",
+      "path": "data/industry/sources/5d/5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b.pdf",
+      "sha256": "5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b",
+      "license_note": "Public issuer disclosure; issuer/source copyright retained. Local research archive; no redistribution licence inferred."
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/1_Pooling/config.json",
+      "sha256": "aaa8861589f80c961a03cc86c7eeaef7605c1676b9ab55329d33a304738769c6"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/README.md",
+      "sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/config.json",
+      "sha256": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/config_sentence_transformers.json",
+      "sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/model.safetensors",
+      "sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/modules.json",
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/sentence_bert_config.json",
+      "sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/special_tokens_map.json",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/tokenizer.json",
+      "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/tokenizer_config.json",
+      "sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a"
+    },
+    {
+      "kind": "local_model",
+      "path": "data/industry/models/bge-small-zh-v1.5/vocab.txt",
+      "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    }
+  ],
+  "guides": [
+    "docs/implementation_v2/R10/启动重建与演示指南.md",
+    "docs/implementation_v2/R9/真实浏览器人工检查清单.md"
+  ],
+  "limitations": [
+    "25_of_50_sources",
+    "0_human_approved_relations",
+    "0_verified_financial_values",
+    "human_labels_pending",
+    "human_browser_and_report_reviews_pending",
+    "online_not_run",
+    "research_cutoff_awaiting_confirmation",
+    "model_mirror_hash_only_original_host_hash_not_rechecked"
+  ],
+  "distribution": "Local index only. Source and model licences retained; no redistribution permission inferred."
+}

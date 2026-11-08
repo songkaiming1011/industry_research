@@ -1,0 +1,678 @@
+{
+ "run_id": "battery_offline_verify_001",
+ "machine": {
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpus": 32,
+  "python": "3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]",
+  "python_executable": "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe"
+ },
+ "cold_definition": "Fresh Python process; OS disk cache not cleared.",
+ "cold": [
+  {
+   "process_wall_seconds": 35.036217300003045,
+   "initialization_seconds": 33.410822999998345,
+   "samples": [
+    {
+     "sample": 1,
+     "question": "宁德时代主要产品有哪些？",
+     "search_seconds": 0.05530259999795817,
+     "qa_seconds": 0.055765500001143664,
+     "report_seconds": 0.6567934000049718,
+     "evidence_ids": [
+      "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+      "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+      "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+      "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+      "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+     ],
+     "answer_status": "evidence_retrieved_unconfirmed",
+     "execution": {
+      "run_id": "battery_offline_verify_001",
+      "requested_mode": "offline",
+      "effective_mode": "local_template",
+      "requested_model": null,
+      "effective_model": null,
+      "cache_hit": false,
+      "fallback_reason": null,
+      "generation": "local_template"
+     },
+     "report_id": "report_aeb73f1e553e65b367c8"
+    }
+   ],
+   "documents": 33,
+   "chunks": 16127,
+   "run_id": "battery_offline_verify_001",
+   "profile": "verification",
+   "model": "BAAI/bge-small-zh-v1.5"
+  },
+  {
+   "process_wall_seconds": 46.80027649999829,
+   "initialization_seconds": 45.1106218000059,
+   "samples": [
+    {
+     "sample": 1,
+     "question": "宁德时代主要产品有哪些？",
+     "search_seconds": 0.05584349999844562,
+     "qa_seconds": 0.04620329999306705,
+     "report_seconds": 0.4874807000014698,
+     "evidence_ids": [
+      "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+      "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+      "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+      "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+      "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+     ],
+     "answer_status": "evidence_retrieved_unconfirmed",
+     "execution": {
+      "run_id": "battery_offline_verify_001",
+      "requested_mode": "offline",
+      "effective_mode": "local_template",
+      "requested_model": null,
+      "effective_model": null,
+      "cache_hit": false,
+      "fallback_reason": null,
+      "generation": "local_template"
+     },
+     "report_id": "report_aeb73f1e553e65b367c8"
+    }
+   ],
+   "documents": 33,
+   "chunks": 16127,
+   "run_id": "battery_offline_verify_001",
+   "profile": "verification",
+   "model": "BAAI/bge-small-zh-v1.5"
+  },
+  {
+   "process_wall_seconds": 34.5399413999985,
+   "initialization_seconds": 33.079572300004656,
+   "samples": [
+    {
+     "sample": 1,
+     "question": "宁德时代主要产品有哪些？",
+     "search_seconds": 0.056365600001299754,
+     "qa_seconds": 0.0468237000022782,
+     "report_seconds": 0.48210130000370555,
+     "evidence_ids": [
+      "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+      "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+      "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+      "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+      "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+     ],
+     "answer_status": "evidence_retrieved_unconfirmed",
+     "execution": {
+      "run_id": "battery_offline_verify_001",
+      "requested_mode": "offline",
+      "effective_mode": "local_template",
+      "requested_model": null,
+      "effective_model": null,
+      "cache_hit": false,
+      "fallback_reason": null,
+      "generation": "local_template"
+     },
+     "report_id": "report_aeb73f1e553e65b367c8"
+    }
+   ],
+   "documents": 33,
+   "chunks": 16127,
+   "run_id": "battery_offline_verify_001",
+   "profile": "verification",
+   "model": "BAAI/bge-small-zh-v1.5"
+  }
+ ],
+ "warm": {
+  "initialization_seconds": 33.188651400007075,
+  "samples": [
+   {
+    "sample": 1,
+    "question": "宁德时代主要产品有哪些？",
+    "search_seconds": 0.0591229999990901,
+    "qa_seconds": 0.04962729998806026,
+    "report_seconds": 0.5021009000047343,
+    "evidence_ids": [
+     "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+     "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+     "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+     "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+     "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 2,
+    "question": "比亚迪有哪些风险？",
+    "search_seconds": 0.04823759999999311,
+    "qa_seconds": 0.10201559998677112,
+    "report_seconds": 0.17790700000477955,
+    "evidence_ids": [
+     "ev_chunk_b0254c1fc56c19e222dfe63e03dd790d",
+     "ev_chunk_fb35d96145a02d46fc3e1350223bd13d",
+     "ev_chunk_3056256ffe1dcd1a18fac48670d364a7",
+     "ev_chunk_f7e8044513fdedc5dcba766b00255ac6",
+     "ev_chunk_51397202e40976e33f3f0fc4370e0c42"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 3,
+    "question": "火星量子引擎合同编号是什么？",
+    "search_seconds": 0.041821899998467416,
+    "qa_seconds": 0.03845530000398867,
+    "report_seconds": 0.19506929999624845,
+    "evidence_ids": [
+     "ev_chunk_4a52b178656bdf250529c2a46b2e32d3",
+     "ev_chunk_9e3b1df948c84f4138eb64c0d1bb3167",
+     "ev_chunk_791a0010bbcf08e705ae5d257e0e1038",
+     "ev_chunk_555eeb4698720f88310218b8b1b3c656",
+     "ev_chunk_a937cff7069f9f1a2ec9fa54f32dc213"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 4,
+    "question": "宁德时代与比亚迪营业收入对比",
+    "search_seconds": 0.03698119999899063,
+    "qa_seconds": 0.0377238000073703,
+    "report_seconds": 0.2073281000048155,
+    "evidence_ids": [
+     "ev_chunk_5659617fd74deee93c9e51ec34542698",
+     "ev_chunk_9d1161fbb722bfc04b27a8b17b6c0380",
+     "ev_chunk_b111e55e7ce99fd2487f349d6cfbe526",
+     "ev_chunk_05a7110ebce420f4bd8d7ca0bdac36fd",
+     "ev_chunk_c41a0abc45d551bf5342955048a0ce4e"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 5,
+    "question": "宁德时代主要产品有哪些？",
+    "search_seconds": 0.03775139999925159,
+    "qa_seconds": 0.043339099996956065,
+    "report_seconds": 0.20001339999726042,
+    "evidence_ids": [
+     "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+     "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+     "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+     "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+     "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 6,
+    "question": "比亚迪有哪些风险？",
+    "search_seconds": 0.047069000007468276,
+    "qa_seconds": 0.09816119998868089,
+    "report_seconds": 0.18810949999897275,
+    "evidence_ids": [
+     "ev_chunk_b0254c1fc56c19e222dfe63e03dd790d",
+     "ev_chunk_fb35d96145a02d46fc3e1350223bd13d",
+     "ev_chunk_3056256ffe1dcd1a18fac48670d364a7",
+     "ev_chunk_f7e8044513fdedc5dcba766b00255ac6",
+     "ev_chunk_51397202e40976e33f3f0fc4370e0c42"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 7,
+    "question": "火星量子引擎合同编号是什么？",
+    "search_seconds": 0.03615719999652356,
+    "qa_seconds": 0.04262029999517836,
+    "report_seconds": 0.19760630000382662,
+    "evidence_ids": [
+     "ev_chunk_4a52b178656bdf250529c2a46b2e32d3",
+     "ev_chunk_9e3b1df948c84f4138eb64c0d1bb3167",
+     "ev_chunk_791a0010bbcf08e705ae5d257e0e1038",
+     "ev_chunk_555eeb4698720f88310218b8b1b3c656",
+     "ev_chunk_a937cff7069f9f1a2ec9fa54f32dc213"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 8,
+    "question": "宁德时代与比亚迪营业收入对比",
+    "search_seconds": 0.035889100006897934,
+    "qa_seconds": 0.03906739999365527,
+    "report_seconds": 0.2069805999926757,
+    "evidence_ids": [
+     "ev_chunk_5659617fd74deee93c9e51ec34542698",
+     "ev_chunk_9d1161fbb722bfc04b27a8b17b6c0380",
+     "ev_chunk_b111e55e7ce99fd2487f349d6cfbe526",
+     "ev_chunk_05a7110ebce420f4bd8d7ca0bdac36fd",
+     "ev_chunk_c41a0abc45d551bf5342955048a0ce4e"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 9,
+    "question": "宁德时代主要产品有哪些？",
+    "search_seconds": 0.042721899997559376,
+    "qa_seconds": 0.042593300007865764,
+    "report_seconds": 0.2024317999894265,
+    "evidence_ids": [
+     "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+     "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+     "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+     "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+     "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 10,
+    "question": "比亚迪有哪些风险？",
+    "search_seconds": 0.04898700000194367,
+    "qa_seconds": 0.09392249998927582,
+    "report_seconds": 0.20651850001013372,
+    "evidence_ids": [
+     "ev_chunk_b0254c1fc56c19e222dfe63e03dd790d",
+     "ev_chunk_fb35d96145a02d46fc3e1350223bd13d",
+     "ev_chunk_3056256ffe1dcd1a18fac48670d364a7",
+     "ev_chunk_f7e8044513fdedc5dcba766b00255ac6",
+     "ev_chunk_51397202e40976e33f3f0fc4370e0c42"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 11,
+    "question": "火星量子引擎合同编号是什么？",
+    "search_seconds": 0.039139699991210364,
+    "qa_seconds": 0.04184770000574645,
+    "report_seconds": 0.20022790000075474,
+    "evidence_ids": [
+     "ev_chunk_4a52b178656bdf250529c2a46b2e32d3",
+     "ev_chunk_9e3b1df948c84f4138eb64c0d1bb3167",
+     "ev_chunk_791a0010bbcf08e705ae5d257e0e1038",
+     "ev_chunk_555eeb4698720f88310218b8b1b3c656",
+     "ev_chunk_a937cff7069f9f1a2ec9fa54f32dc213"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 12,
+    "question": "宁德时代与比亚迪营业收入对比",
+    "search_seconds": 0.0335752999963006,
+    "qa_seconds": 0.03697439999086782,
+    "report_seconds": 0.17998100000841077,
+    "evidence_ids": [
+     "ev_chunk_5659617fd74deee93c9e51ec34542698",
+     "ev_chunk_9d1161fbb722bfc04b27a8b17b6c0380",
+     "ev_chunk_b111e55e7ce99fd2487f349d6cfbe526",
+     "ev_chunk_05a7110ebce420f4bd8d7ca0bdac36fd",
+     "ev_chunk_c41a0abc45d551bf5342955048a0ce4e"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 13,
+    "question": "宁德时代主要产品有哪些？",
+    "search_seconds": 0.039535000003525056,
+    "qa_seconds": 0.04274480001186021,
+    "report_seconds": 0.1937327999912668,
+    "evidence_ids": [
+     "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+     "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+     "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+     "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+     "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 14,
+    "question": "比亚迪有哪些风险？",
+    "search_seconds": 0.04650499999115709,
+    "qa_seconds": 0.09524140000576153,
+    "report_seconds": 0.1941717999870889,
+    "evidence_ids": [
+     "ev_chunk_b0254c1fc56c19e222dfe63e03dd790d",
+     "ev_chunk_fb35d96145a02d46fc3e1350223bd13d",
+     "ev_chunk_3056256ffe1dcd1a18fac48670d364a7",
+     "ev_chunk_f7e8044513fdedc5dcba766b00255ac6",
+     "ev_chunk_51397202e40976e33f3f0fc4370e0c42"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 15,
+    "question": "火星量子引擎合同编号是什么？",
+    "search_seconds": 0.03860220000206027,
+    "qa_seconds": 0.04252240000641905,
+    "report_seconds": 0.416320899996208,
+    "evidence_ids": [
+     "ev_chunk_4a52b178656bdf250529c2a46b2e32d3",
+     "ev_chunk_9e3b1df948c84f4138eb64c0d1bb3167",
+     "ev_chunk_791a0010bbcf08e705ae5d257e0e1038",
+     "ev_chunk_555eeb4698720f88310218b8b1b3c656",
+     "ev_chunk_a937cff7069f9f1a2ec9fa54f32dc213"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 16,
+    "question": "宁德时代与比亚迪营业收入对比",
+    "search_seconds": 0.03370359999826178,
+    "qa_seconds": 0.03583989999606274,
+    "report_seconds": 0.19860209999023937,
+    "evidence_ids": [
+     "ev_chunk_5659617fd74deee93c9e51ec34542698",
+     "ev_chunk_9d1161fbb722bfc04b27a8b17b6c0380",
+     "ev_chunk_b111e55e7ce99fd2487f349d6cfbe526",
+     "ev_chunk_05a7110ebce420f4bd8d7ca0bdac36fd",
+     "ev_chunk_c41a0abc45d551bf5342955048a0ce4e"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 17,
+    "question": "宁德时代主要产品有哪些？",
+    "search_seconds": 0.038159299991093576,
+    "qa_seconds": 0.03729910000402015,
+    "report_seconds": 0.17353089999232907,
+    "evidence_ids": [
+     "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+     "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+     "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+     "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+     "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 18,
+    "question": "比亚迪有哪些风险？",
+    "search_seconds": 0.04827329999534413,
+    "qa_seconds": 0.09478240000316873,
+    "report_seconds": 0.18441479999455623,
+    "evidence_ids": [
+     "ev_chunk_b0254c1fc56c19e222dfe63e03dd790d",
+     "ev_chunk_fb35d96145a02d46fc3e1350223bd13d",
+     "ev_chunk_3056256ffe1dcd1a18fac48670d364a7",
+     "ev_chunk_f7e8044513fdedc5dcba766b00255ac6",
+     "ev_chunk_51397202e40976e33f3f0fc4370e0c42"
+    ],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 19,
+    "question": "火星量子引擎合同编号是什么？",
+    "search_seconds": 0.03407530000549741,
+    "qa_seconds": 0.03726969999843277,
+    "report_seconds": 0.19890509999822825,
+    "evidence_ids": [
+     "ev_chunk_4a52b178656bdf250529c2a46b2e32d3",
+     "ev_chunk_9e3b1df948c84f4138eb64c0d1bb3167",
+     "ev_chunk_791a0010bbcf08e705ae5d257e0e1038",
+     "ev_chunk_555eeb4698720f88310218b8b1b3c656",
+     "ev_chunk_a937cff7069f9f1a2ec9fa54f32dc213"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   },
+   {
+    "sample": 20,
+    "question": "宁德时代与比亚迪营业收入对比",
+    "search_seconds": 0.03485029999865219,
+    "qa_seconds": 0.03467179999279324,
+    "report_seconds": 0.18418909999309108,
+    "evidence_ids": [
+     "ev_chunk_5659617fd74deee93c9e51ec34542698",
+     "ev_chunk_9d1161fbb722bfc04b27a8b17b6c0380",
+     "ev_chunk_b111e55e7ce99fd2487f349d6cfbe526",
+     "ev_chunk_05a7110ebce420f4bd8d7ca0bdac36fd",
+     "ev_chunk_c41a0abc45d551bf5342955048a0ce4e"
+    ],
+    "answer_status": "insufficient",
+    "execution": {
+     "run_id": "battery_offline_verify_001",
+     "requested_mode": "offline",
+     "effective_mode": "local_template",
+     "requested_model": null,
+     "effective_model": null,
+     "cache_hit": false,
+     "fallback_reason": null,
+     "generation": "local_template"
+    },
+    "report_id": "report_aeb73f1e553e65b367c8"
+   }
+  ],
+  "documents": 33,
+  "chunks": 16127,
+  "run_id": "battery_offline_verify_001",
+  "profile": "verification",
+  "model": "BAAI/bge-small-zh-v1.5"
+ },
+ "warm_statistics": {
+  "search_seconds": {
+   "n": 20,
+   "p95_seconds": 0.04898700000194367,
+   "median_seconds": 0.03887094999663532,
+   "budget_seconds": 1,
+   "within_budget": true
+  },
+  "qa_seconds": {
+   "n": 20,
+   "p95_seconds": 0.09816119998868089,
+   "median_seconds": 0.042557850007142406,
+   "budget_seconds": 3,
+   "within_budget": true
+  },
+  "report_seconds": {
+   "n": 20,
+   "p95_seconds": 0.416320899996208,
+   "median_seconds": 0.198104199997033,
+   "budget_seconds": 10,
+   "within_budget": true
+  }
+ },
+ "reference_budget_scope": "Approximately 50 documents / 300-800 chunks; measured corpus differs, no reference-scale acceptance claimed."
+}

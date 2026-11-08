@@ -1,0 +1,3 @@
+工作包不含人工决定。填写gold及真实标注者后，将完成项单独登记至extraction_labels.json的records；不能直接把null模板当已标注。
+财务草稿仅保留原始单元格，人工核对后方可登记正式MetricFact，再使用review_industry_metrics.py逐项复核。
+问答独立实验使用replay_industry_questions.py生成的精确回答哈希模板。

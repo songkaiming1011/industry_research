@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "case_id": "missing_original",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "D:\\vscode\\Project\\stock_strategy\\scripts\\industry_pipeline.py",
+        "build",
+        "--config",
+        "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\R10\\failure_cli\\missing_original\\research.json",
+        "--manifest",
+        "fault_manifest.json",
+        "--run-id",
+        "missing_original"
+      ],
+      "exit_code": 1,
+      "required_result": "nonzero",
+      "passed": true
+    },
+    {
+      "case_id": "changed_original_hash",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "D:\\vscode\\Project\\stock_strategy\\scripts\\industry_pipeline.py",
+        "build",
+        "--config",
+        "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\R10\\failure_cli\\changed_original_hash\\research.json",
+        "--manifest",
+        "fault_manifest.json",
+        "--run-id",
+        "changed_original_hash"
+      ],
+      "exit_code": 1,
+      "required_result": "nonzero",
+      "passed": true
+    },
+    {
+      "case_id": "graph_exception",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys; sys.path.insert(0,sys.argv[1]); import knowledge.stages as k; k.graph_stage=lambda *a: (_ for _ in ()).throw(RuntimeError('synthetic_fixture')); from industry_core.cli import run_cli; raise SystemExit(run_cli(sys.argv[2:]))",
+        "D:\\vscode\\Project\\stock_strategy",
+        "build",
+        "--config",
+        "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\R10\\failure_cli\\graph_fault\\research.json",
+        "--run-id",
+        "graph_failure_fixture"
+      ],
+      "exit_code": 1,
+      "required_result": "nonzero",
+      "passed": true
+    },
+    {
+      "case_id": "dirty_run_id_reuse",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "import sys; sys.path.insert(0,sys.argv[1]); import knowledge.stages as k; k.graph_stage=lambda *a: (_ for _ in ()).throw(RuntimeError('synthetic_fixture')); from industry_core.cli import run_cli; raise SystemExit(run_cli(sys.argv[2:]))",
+        "D:\\vscode\\Project\\stock_strategy",
+        "build",
+        "--config",
+        "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\R10\\failure_cli\\graph_fault\\research.json",
+        "--run-id",
+        "graph_failure_fixture"
+      ],
+      "exit_code": 2,
+      "required_result": "nonzero",
+      "passed": true
+    },
+    {
+      "case_id": "unknown_resume_flag",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "D:\\vscode\\Project\\stock_strategy\\scripts\\industry_pipeline.py",
+        "build",
+        "--resume"
+      ],
+      "exit_code": 2,
+      "required_result": "nonzero",
+      "passed": true
+    },
+    {
+      "case_id": "required_model_missing",
+      "fixture_kind": "synthetic_fixture",
+      "command": [
+        "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-c",
+        "from retrieval.embedding_provider import verify_model_directory; verify_model_directory('nonexistent_fixture_model', model_id='synthetic_fixture', revision='fixture')"
+      ],
+      "exit_code": 1,
+      "required_result": "nonzero",
+      "passed": true
+    }
+  ]
+}

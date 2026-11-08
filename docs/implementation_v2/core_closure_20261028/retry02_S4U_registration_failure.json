@@ -1,0 +1,8 @@
+{
+  "action": "Register-ScheduledTask with current-user Limited S4U principal",
+  "exit_code": 1,
+  "system_error": "Access is denied",
+  "HRESULT": "0x80070005",
+  "task_started": false,
+  "fallback": "Current-user Interactive principal, pythonw launcher, console-free child process groups; no administrator elevation or password request"
+}

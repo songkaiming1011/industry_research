@@ -1,0 +1,10 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/R10/delivery_manifest_final.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 42.797
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/prepare_industry_rebuild.py",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--destination",
+    "docs/implementation_v2/R10/clean_data",
+    "--config-output",
+    "docs/implementation_v2/R10/clean_research.json",
+    "--output",
+    "docs/implementation_v2/R10/clean_input_hashes.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1.109
+}

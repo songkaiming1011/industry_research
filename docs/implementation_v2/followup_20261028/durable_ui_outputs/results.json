@@ -1,0 +1,658 @@
+{
+  "run_id": "battery_followup_verify_006",
+  "network": "disabled",
+  "human_browser_check": "not_performed",
+  "checks": [
+    {
+      "check": "select_run",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 23.313,
+      "passed": true
+    },
+    {
+      "check": "研究任务首页",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.39,
+      "passed": true
+    },
+    {
+      "check": "行业全景",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 1.5,
+      "passed": true
+    },
+    {
+      "check": "竞争网络",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.36,
+      "passed": true
+    },
+    {
+      "check": "公司比较",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.281,
+      "passed": true
+    },
+    {
+      "check": "事件与政策",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.313,
+      "passed": true
+    },
+    {
+      "check": "证据问答",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.265,
+      "passed": true
+    },
+    {
+      "check": "研究报告",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.266,
+      "passed": true
+    },
+    {
+      "check": "relation_drilldown",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.5,
+      "passed": true
+    },
+    {
+      "check": "event_drilldown",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.328,
+      "passed": true
+    },
+    {
+      "check": "offline_question",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 33.766,
+      "passed": true
+    },
+    {
+      "check": "generate_report",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 0.891,
+      "passed": true
+    },
+    {
+      "check": "report_survives_download_and_navigation",
+      "exceptions": [],
+      "errors": [],
+      "seconds": 2.469,
+      "passed": true
+    },
+    {
+      "check": "run_switch_clears_results",
+      "passed": true
+    }
+  ],
+  "relation_id": "relation_06e9ef7c030e41d467ae1bb2dda1",
+  "source_cards": [
+    "文档 ID：CATL_2023_annual；版本：disclosure_1219313047；定位：物理页 15",
+    "披露日期：2024-03-16；可用时间：2024-03-16T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2025_half_year；版本：disclosure_1224342874；定位：物理页 11",
+    "披露日期：2025-07-31；可用时间：2025-07-31T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2023_half_year；版本：disclosure_1217386504；定位：物理页 10",
+    "披露日期：2023-07-26；可用时间：2023-07-26T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2023_half_year；版本：disclosure_1217386504；定位：物理页 12",
+    "披露日期：2023-07-26；可用时间：2023-07-26T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2024_half_year；版本：disclosure_1220740372；定位：物理页 10",
+    "披露日期：2024-07-27；可用时间：2024-07-27T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2024_annual；版本：disclosure_1222806982；定位：物理页 14",
+    "披露日期：2025-03-15；可用时间：2025-03-15T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2023_annual；版本：disclosure_1219313047；定位：物理页 12",
+    "披露日期：2024-03-16；可用时间：2024-03-16T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查",
+    "文档 ID：CATL_2024_half_year；版本：disclosure_1220740372；定位：物理页 12",
+    "披露日期：2024-07-27；可用时间：2024-07-27T23:59:59.999999+08:00",
+    "检索相关性：N/A（未参与检索）；检查状态：未检查"
+  ],
+  "event_id": "event_011c1f47cb94d9211c2ee87f708f",
+  "qa": {
+    "run_id": "battery_followup_verify_006",
+    "question": "宁德时代主要产品有哪些？",
+    "intent": "fact",
+    "matched_intents": [],
+    "answer": "相关原文片段（检索相关性排序，是否回答问题需阅读原文判断）：\n[1] 2）公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据 □适用 不适用 3）锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标 适用□不适用…（ev_chunk_2ea76ff8eaa52f06e37f02395a82be77，校验：passed）\n[2] 公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据 □适用 不适用 锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标 适用 □不适用 公司电池产品主要采用三元锂离子电池、磷酸铁…（ev_chunk_6db8e00d94311632f9ca90a88c0821b8，校验：passed）\n[3] 动固定式化石能源替代、移动式化石能源替代，并以电动化+智能化为核心，推动市场应用的集成创新。 公司在电池材料、电池系统、电池回收等产业链领域拥有核心技术优势及前瞻性研发布局，致力于通过 材料及材料体系创新、系统结构创新、绿色极限制造创新及商…（ev_chunk_016978973b7e280805c5fc55f2d6a0d0，校验：passed）",
+    "claims": [
+      {
+        "claim_id": "claim_6c7bb2ffa969b159",
+        "run_id": "battery_followup_verify_006",
+        "claim_type": "text_fact",
+        "text": "2）公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据 □适用 不适用 3）锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标 适用□不适用",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      },
+      {
+        "claim_id": "claim_ab80dd429b7d7d38",
+        "run_id": "battery_followup_verify_006",
+        "claim_type": "text_fact",
+        "text": "公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据 □适用 不适用 锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标 适用 □不适用 公司电池产品主要采用三元锂离子电池、磷酸铁",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_6db8e00d94311632f9ca90a88c0821b8"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_6db8e00d94311632f9ca90a88c0821b8"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      },
+      {
+        "claim_id": "claim_656fc7334d14c8c4",
+        "run_id": "battery_followup_verify_006",
+        "claim_type": "text_fact",
+        "text": "动固定式化石能源替代、移动式化石能源替代，并以电动化+智能化为核心，推动市场应用的集成创新。 公司在电池材料、电池系统、电池回收等产业链领域拥有核心技术优势及前瞻性研发布局，致力于通过 材料及材料体系创新、系统结构创新、绿色极限制造创新及商",
+        "subject_ids": [
+          "CATL"
+        ],
+        "metric_code": null,
+        "stated_value": null,
+        "unit": null,
+        "currency": null,
+        "period": null,
+        "scope": null,
+        "evidence_ids": [
+          "ev_chunk_016978973b7e280805c5fc55f2d6a0d0"
+        ],
+        "formula_id": null,
+        "input_fact_ids": [],
+        "check_status": "passed",
+        "check_items": [
+          {
+            "check": "evidence_exists",
+            "status": "passed",
+            "detail": "ev_chunk_016978973b7e280805c5fc55f2d6a0d0"
+          },
+          {
+            "check": "free_numbers",
+            "status": "passed"
+          }
+        ],
+        "issues": [],
+        "support_level": "machine_checked"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_id": "ev_chunk_2ea76ff8eaa52f06e37f02395a82be77",
+        "evidence_kind": "chunk",
+        "run_id": "battery_followup_verify_006",
+        "text_or_value": "2）公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据\n□适用 不适用\n3）锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标\n适用□不适用",
+        "source_ref": {
+          "document_id": "CATL_2024_annual",
+          "version": "disclosure_1222806982",
+          "title": "2024年年度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2025-03-15/1222806982.PDF",
+          "locator": {
+            "type": "pdf",
+            "chunk_id": "chunk_2ea76ff8eaa52f06e37f02395a82be77",
+            "paragraph_ids": [
+              "para_6aa1d616dd946cd803e0813e",
+              "para_4fb0b8a70352087c59376340",
+              "para_2798b7a3ba180fb170a011df",
+              "para_44808c1e7566e49d89e12de6"
+            ],
+            "physical_page_start": 20,
+            "physical_page_end": 20
+          },
+          "published_at": "2025-03-15",
+          "available_at": "2025-03-15T23:59:59.999999+08:00",
+          "provenance_kind": "original",
+          "date_precision": "day"
+        },
+        "score_details": {
+          "bm25_raw": 10.544159558292382,
+          "bm25_norm": 0.9760501095063265,
+          "semantic_cosine": 0.427409291267395,
+          "semantic_norm": 0.427409291267395,
+          "entity_match": 0.5,
+          "source_quality": 1.0,
+          "time_relevance": 0.6311107147737226,
+          "query_token_coverage": 1.0,
+          "final_score": 0.6977663260094885
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.43",
+        "verification_status": "not_checked",
+        "chunk_id": "chunk_2ea76ff8eaa52f06e37f02395a82be77",
+        "metric_id": null,
+        "relation_id": null
+      },
+      {
+        "evidence_id": "ev_chunk_6db8e00d94311632f9ca90a88c0821b8",
+        "evidence_kind": "chunk",
+        "run_id": "battery_followup_verify_006",
+        "text_or_value": "公司主营业务数据统计口径在报告期发生调整的情况下，公司最近1 年按报告期末口径调整后的主营业务数据\n□适用 不适用\n锂离子电池产业链各环节主要产品或业务相关的关键技术或性能指标\n适用 □不适用\n公司电池产品主要采用三元锂离子电池、磷酸铁锂电池等路线，主要应用于下游新能源车、储能系统及其他电动产品等，\n具体情况如下：",
+        "source_ref": {
+          "document_id": "CATL_2023_annual",
+          "version": "disclosure_1219313047",
+          "title": "2023年年度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF",
+          "locator": {
+            "type": "pdf",
+            "chunk_id": "chunk_6db8e00d94311632f9ca90a88c0821b8",
+            "paragraph_ids": [
+              "para_e212e65fe0809b0c306c9ca9",
+              "para_49bfaaa98d4f651814da8550",
+              "para_7589eee6e03fd043ce2da697",
+              "para_b85f893469360fcb66985871",
+              "para_ad5e59eaabdf55c88ad43a8a",
+              "para_81fd1104cfe06ba2b3d324d1"
+            ],
+            "physical_page_start": 18,
+            "physical_page_end": 18
+          },
+          "published_at": "2024-03-16",
+          "available_at": "2024-03-16T23:59:59.999999+08:00",
+          "provenance_kind": "original",
+          "date_precision": "day"
+        },
+        "score_details": {
+          "bm25_raw": 10.802887531691873,
+          "bm25_norm": 1.0,
+          "semantic_cosine": 0.45428982377052307,
+          "semantic_norm": 0.45428982377052307,
+          "entity_match": 0.5,
+          "source_quality": 1.0,
+          "time_relevance": 0.23280961869143055,
+          "query_token_coverage": 1.0,
+          "final_score": 0.6956419192542544
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.45",
+        "verification_status": "not_checked",
+        "chunk_id": "chunk_6db8e00d94311632f9ca90a88c0821b8",
+        "metric_id": null,
+        "relation_id": null
+      },
+      {
+        "evidence_id": "ev_chunk_016978973b7e280805c5fc55f2d6a0d0",
+        "evidence_kind": "chunk",
+        "run_id": "battery_followup_verify_006",
+        "text_or_value": "动固定式化石能源替代、移动式化石能源替代，并以电动化+智能化为核心，推动市场应用的集成创新。\n公司在电池材料、电池系统、电池回收等产业链领域拥有核心技术优势及前瞻性研发布局，致力于通过\n材料及材料体系创新、系统结构创新、绿色极限制造创新及商业模式创新为全球新能源应用提供一流的\n解决方案和服务。\n（二）主要产品及其用途\n公司主要产品包括电池系统及相关电池材料。\n1、电池系统\n（1）动力电池系统\n公司动力电池产品包括电芯、模组/电箱及电池包。公司可提供凝聚态电池、三元高镍电池、三元高\n压中镍电池、M3P 电池、磷酸铁锂电池以及钠离子电池等覆盖不同能量密度区间的多种化学体系产品系\n列，能满足快充、长寿命、长续航、高安全、宽温度适应性等多种功能需求。公司根据应用领域及客户\n要求，通过定制或联合研发等方式设计个性化产品方案，以满足客户对产品性能的不同需求。\n乘用车应用领域，公司产品可应用于BEV、REV、PHEV、HEV 等不同细分市场，广泛应用于私家\n10\n宁德时代新能源科技股份有限公司2024 年半年度报告全文\n车、运营车等领域；商业应用领域，公司产品可应用于道路客运、城市配送、重载运输、道路清洁等客\n车及商用车领域，叉车、装载机、挖掘机等工程机械领域，游船、拖轮、货船等电动船舶领域以及电动\n商用飞机领域。此外，公司产品还可应用于无人机、吸尘器、电动工具、电动两轮车、泛机器人等领域，\n具备高能量密度、高功率、高安全的特性。\n（2）储能电池系统\n公司提供电芯、电池柜、储能集装箱以及交流侧系统等储能产品解决方案。公司提供的产品主要面\n向发电侧、输配电侧及用户侧领域。\n电芯产品方面，基于多样的应用场景和产品全周期的经济性，公司开发了多款发电侧、输配电侧储\n能专用电芯以及适用于用户侧的系列电芯，覆盖多种容量并兼具超长寿命、高安全、宽温度适应性等特\n性。\n系统集成方面，在发电侧及输配电侧应用领域，公司依托智能液冷控温、高成组CTP、无热扩散等\n技术，推出了户外液冷电池柜EnerOne、EnerOne Plus 以及针对全气候场景的集装箱式液冷电池柜EnerC、\nEnerC Plus、EnerD、EnerX。公司进一步推出了天恒储能系统，具有5 年零衰减、高能量密度、高安全等\n优势。在用户侧领域，公司则提供集高安全、耐低温、长循环与便捷安装于一体的家庭储能方案。公司",
+        "source_ref": {
+          "document_id": "CATL_2024_half_year",
+          "version": "disclosure_1220740372",
+          "title": "2024年半年度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2024-07-27/1220740372.PDF",
+          "locator": {
+            "type": "pdf",
+            "chunk_id": "chunk_016978973b7e280805c5fc55f2d6a0d0",
+            "paragraph_ids": [
+              "para_6e0cad582b103ac5e0b098ef",
+              "para_3dcb7df1205bdad5e4d6855f",
+              "para_f3799ddcfcc2de26f706a1a3",
+              "para_769f9ac89f0be2129677f767",
+              "para_53039ef36daf2afa1010ed84",
+              "para_9d54c3ca814ed4d981a7a80d",
+              "para_741de648b429016626447877",
+              "para_f539f5e593d692f8a198efcc",
+              "para_0ed1af79071fd80fd239adbf",
+              "para_b9044e60ebc83096f95fd107",
+              "para_be8604ca1b2547f655fb9205",
+              "para_c725ff8a23af978d1f62b5b1",
+              "para_1b61350bfe7d4b89ec578763",
+              "para_305c139ff35ab19ec47b0bc0",
+              "para_f3569e18f89d53b3ac4f9938",
+              "para_7a4182e393d28c1980250efe",
+              "para_22fd99c472566f7e3ce044a0",
+              "para_7f787c0dfcd2b46b03abe45a",
+              "para_80a724205bb73b9ca3df5cb1",
+              "para_2d2394a1bafedda9d63bcb80"
+            ],
+            "physical_page_start": 10,
+            "physical_page_end": 11
+          },
+          "published_at": "2024-07-27",
+          "available_at": "2024-07-27T23:59:59.999999+08:00",
+          "provenance_kind": "original",
+          "date_precision": "day"
+        },
+        "score_details": {
+          "bm25_raw": 8.643172387116909,
+          "bm25_norm": 0.8000798269685656,
+          "semantic_cosine": 0.46992987394332886,
+          "semantic_norm": 0.46992987394332886,
+          "entity_match": 0.5,
+          "source_quality": 1.0,
+          "time_relevance": 0.3351588484946244,
+          "query_token_coverage": 1.0,
+          "final_score": 0.6362613377438942
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.47",
+        "verification_status": "not_checked",
+        "chunk_id": "chunk_016978973b7e280805c5fc55f2d6a0d0",
+        "metric_id": null,
+        "relation_id": null
+      },
+      {
+        "evidence_id": "ev_chunk_ece94fbe157f8a6beb51d816c50bcd03",
+        "evidence_kind": "chunk",
+        "run_id": "battery_followup_verify_006",
+        "text_or_value": "10\n宁德时代新能源科技股份有限公司2023 年年度报告全文\n二、报告期内公司从事的主要业务\n公司需遵守《深圳证券交易所上市公司自律监管指引第4 号——创业板行业信息披露》中的“锂离子\n电池产业链相关业务”的披露要求。\n（一）主要业务\n公司是全球领先的新能源创新科技公司，主要从事动力电池及储能电池的研发、生产及销售，以推\n动固定式化石能源替代、移动式化石能源替代，并以电动化+智能化为核心，推动市场应用的集成创新。\n公司在电池材料、电池系统、电池回收等产业链领域拥有核心技术优势及前瞻性研发布局，致力于通过\n材料及材料体系创新、系统结构创新、绿色极限制造创新及商业模式创新为全球新能源应用提供一流的\n解决方案和服务。\n（二）主要产品及其用途\n公司主要产品包括电池系统及相关电池材料。\n1、电池系统\n（1）动力电池系统\n公司动力电池产品包括电芯、模组/电箱及电池包。公司可提供凝聚态电池、三元高镍电池、三元高\n压中镍电池、M3P 电池、磷酸铁锂电池以及钠离子电池等覆盖不同能量密度区间的多种化学体系产品系\n列，能满足快充、长寿命、长续航、高安全、宽温度适应性等多种功能需求。公司根据应用领域及客户\n要求，通过定制或联合研发等方式设计个性化产品方案，以满足客户对产品性能的不同需求。\n乘用车应用领域，公司产品可应用于BEV、PHEV、HEV 等不同细分市场，广泛应用于私家车、运\n营车等领域；商业应用领域，公司产品可应用于道路客运、城市配送、重载运输、道路清洁等客车及商\n用车领域，叉车、装载机、挖掘机等工程机械领域，游船、拖轮、货船等电动船舶领域以及电动商用飞\n机领域。此外，公司产品还可应用于无人机、吸尘器、电动工具、电动两轮车、泛机器人等领域，具备\n高能量密度、高功率、高安全的特性。\n（2）储能电池系统\n公司提供电芯、电池柜、储能集装箱以及交流侧系统等储能产品解决方案。公司提供的产品主要面\n向发电侧、输配电侧及用户侧领域。\n电芯产品方面，基于多样的应用场景和产品全周期的经济性，公司开发了多款发电侧、输配电侧储\n能专用电芯以及适用于用户侧的系列电芯，具备超长寿命、高安全、宽温度适应性等特性。\n系统集成方面，在发电侧及输配电侧应用领域，公司结合智能液冷控温、高成组CTP、无热扩散等",
+        "source_ref": {
+          "document_id": "CATL_2023_annual",
+          "version": "disclosure_1219313047",
+          "title": "2023年年度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2024-03-16/1219313047.PDF",
+          "locator": {
+            "type": "pdf",
+            "chunk_id": "chunk_ece94fbe157f8a6beb51d816c50bcd03",
+            "paragraph_ids": [
+              "para_097c45159d2650769f632ead",
+              "para_7250a1e9a0a4829a30596031",
+              "para_29144a102db87938c7b180d1",
+              "para_d0c393a645bc20af659a55a2",
+              "para_9c3cd7cea84dae0f33595540",
+              "para_db20824b5c04bb2e45293921",
+              "para_46d2032565dc4d660177840b",
+              "para_1e84f31ef2122b288de54101",
+              "para_dc7c549ddcb2a0e91367fd1f",
+              "para_e3c07ee9487a870c050ab4af",
+              "para_c632c52010c4e5596dd9bd19",
+              "para_7f3cb84652e2d159558ee50c",
+              "para_a55af005201db5881d269829",
+              "para_314a553c6647bde56a2798d4",
+              "para_e2f3df290539567320a74d60",
+              "para_0495ce531cc33aa4e7554d87",
+              "para_4b5793bae5a5be6df9c6ddd5",
+              "para_85859788423535a117021717",
+              "para_5c9f04d09d80aec25131003f",
+              "para_d42957e05abad70d82dff109"
+            ],
+            "physical_page_start": 11,
+            "physical_page_end": 12
+          },
+          "published_at": "2024-03-16",
+          "available_at": "2024-03-16T23:59:59.999999+08:00",
+          "provenance_kind": "original",
+          "date_precision": "day"
+        },
+        "score_details": {
+          "bm25_raw": 8.658731284445842,
+          "bm25_norm": 0.8015200805381126,
+          "semantic_cosine": 0.44631227850914,
+          "semantic_norm": 0.44631227850914,
+          "entity_match": 0.5,
+          "source_quality": 1.0,
+          "time_relevance": 0.23280961869143055,
+          "query_token_coverage": 1.0,
+          "final_score": 0.6233818066011099
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.45",
+        "verification_status": "not_checked",
+        "chunk_id": "chunk_ece94fbe157f8a6beb51d816c50bcd03",
+        "metric_id": null,
+        "relation_id": null
+      },
+      {
+        "evidence_id": "ev_chunk_b964f6c22cb1d98458577ddc576dd6b6",
+        "evidence_kind": "chunk",
+        "run_id": "battery_followup_verify_006",
+        "text_or_value": "5、公司需遵守《深圳证券交易所上市公司自律监管指引第4 号——创业板行业信息披露》中的“锂离子\n电池产业链相关业务”的披露要求\n（1）报告期内上市公司从事锂离子电池产业链相关业务的海外销售收入占同期营业收入30%以上\n适用 □不适用\n报告期内，公司销售境外的主要产品为电池系统，较上年同期未发生明显变化。公司境外收入61,208,354 千元，占本\n期营业收入34.22%。公司主要业务地区的当地汇率及关税等经济政策未发生重大变化，境外客户回款情况正常。\n（2）占公司营业收入10%以上的行业、产品或地区情况\n适用 □不适用\n16\n宁德时代新能源科技股份有限公司2025 年半年度报告全文\n单位：千元",
+        "source_ref": {
+          "document_id": "CATL_2025_half_year",
+          "version": "disclosure_1224342874",
+          "title": "2025年半年度报告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-31/1224342874.PDF",
+          "locator": {
+            "type": "pdf",
+            "chunk_id": "chunk_b964f6c22cb1d98458577ddc576dd6b6",
+            "paragraph_ids": [
+              "para_234c9e8989f32f56f3f3b359",
+              "para_c755030a25f1a35235bb5252",
+              "para_ff68b6452cb3c55264889ffa",
+              "para_ca3c5227982a7a788d784e07",
+              "para_6f2d3db2486addb665f30508",
+              "para_bf2055bbffb037af2720bd9d",
+              "para_b997fb24be9326afe8b82e9d",
+              "para_4974da5b8168942231928ae3",
+              "para_add0607538ba64a14ed29e13",
+              "para_090a6522a6b9d780301bc5a7"
+            ],
+            "physical_page_start": 16,
+            "physical_page_end": 17
+          },
+          "published_at": "2025-07-31",
+          "available_at": "2025-07-31T23:59:59.999999+08:00",
+          "provenance_kind": "original",
+          "date_precision": "day"
+        },
+        "score_details": {
+          "bm25_raw": 8.335031185365288,
+          "bm25_norm": 0.7715558604968568,
+          "semantic_cosine": 0.36731916666030884,
+          "semantic_norm": 0.36731916666030884,
+          "entity_match": 0.5,
+          "source_quality": 1.0,
+          "time_relevance": 0.9210952933439548,
+          "query_token_coverage": 1.0,
+          "final_score": 0.6196610241722057
+        },
+        "match_reason": "关键词覆盖 100%；语义相似度 0.37",
+        "verification_status": "not_checked",
+        "chunk_id": "chunk_b964f6c22cb1d98458577ddc576dd6b6",
+        "metric_id": null,
+        "relation_id": null
+      }
+    ],
+    "facts": [],
+    "answer_status": "evidence_retrieved_unconfirmed",
+    "uncertainties": [],
+    "missing_conditions": [],
+    "follow_up_questions": [],
+    "execution": {
+      "run_id": "battery_followup_verify_006",
+      "requested_mode": "offline",
+      "effective_mode": "local_template",
+      "requested_model": null,
+      "effective_model": null,
+      "cache_hit": false,
+      "fallback_reason": null,
+      "generation": "local_template"
+    },
+    "check_summary": {
+      "claims": 3,
+      "evidence_link_coverage": 1.0,
+      "check_coverage": 1.0,
+      "checked_pass_rate": 1.0,
+      "not_checked": 0,
+      "insufficient": 0,
+      "failed": 0,
+      "requires_review": 0
+    },
+    "timings_ms": {
+      "retrieval": 232.1,
+      "local_answer": 2.8,
+      "total": 234.9
+    },
+    "retrieval_log": {
+      "engine_version": "hybrid-retrieval-v1",
+      "run_id": "battery_followup_verify_006",
+      "query": "宁德时代主要产品有哪些？",
+      "provider": "sentence_transformers",
+      "is_semantic": true,
+      "components": [
+        "bm25",
+        "semantic",
+        "entity_match",
+        "source_quality",
+        "time_relevance"
+      ],
+      "weights": {
+        "bm25": 0.35,
+        "semantic": 0.35,
+        "entity_match": 0.15,
+        "source_quality": 0.1,
+        "time_relevance": 0.05
+      },
+      "normalization": {
+        "bm25": "divide_by_max_in_filtered_relevant_pool; all-zero -> 0; single/all-equal -> 1",
+        "semantic": "cosine clipped to [0,1], not pool-relative"
+      },
+      "relevance_gate": {
+        "bm25_raw_gt": 0,
+        "semantic_cosine_gte": 0.35,
+        "strong_semantic_gte": 0.55,
+        "strong_coverage_gte": 0.6,
+        "threshold_status": "provisional_untuned"
+      },
+      "query_tokens": [
+        "产品",
+        "要产"
+      ],
+      "filters": {
+        "cutoff": "2025-08-30T23:59:59.999999+08:00",
+        "company_ids": [
+          "CATL"
+        ],
+        "company_constraint_source": "request",
+        "source_types": [],
+        "relation_review_statuses": [
+          "auto_accepted",
+          "human_approved"
+        ],
+        "metric_quality_status": "verified"
+      },
+      "understanding": {
+        "entities": {
+          "CATL": "exact_alias"
+        },
+        "research_companies": [
+          "CATL"
+        ],
+        "alias_expansion": [
+          "宁德时代新能源科技股份有限公司",
+          "CATL",
+          "Contemporary Amperex Technology"
+        ],
+        "unresolved": [],
+        "topic_text": "主要产品有哪些？",
+        "years": []
+      },
+      "filtered_chunks": 3605,
+      "candidate_pool": 164,
+      "relevant_candidates": 164,
+      "returned": [
+        "chunk_2ea76ff8eaa52f06e37f02395a82be77",
+        "chunk_6db8e00d94311632f9ca90a88c0821b8",
+        "chunk_016978973b7e280805c5fc55f2d6a0d0",
+        "chunk_ece94fbe157f8a6beb51d816c50bcd03",
+        "chunk_b964f6c22cb1d98458577ddc576dd6b6"
+      ],
+      "evidence_status": "relevant_candidates",
+      "elapsed_ms": 229.545
+    },
+    "versions": {
+      "qa": "research-qa-v2",
+      "validator": "claim-validator-v1",
+      "prompt": "qa-evidence-bound-v1",
+      "local_template": "qa-local-template-v1"
+    }
+  },
+  "report": {
+    "report_id": "report_707ca22f7d6b4e9ac7fd",
+    "state": "draft",
+    "statistics": {
+      "all_claims": {
+        "claims": 20,
+        "evidence_link_coverage": 1.0,
+        "check_coverage": 1.0,
+        "checked_pass_rate": 1.0,
+        "not_checked": 0,
+        "insufficient": 0,
+        "failed": 0,
+        "requires_review": 0
+      },
+      "key_number_claims": {
+        "claims": 0,
+        "evidence_link_coverage": null,
+        "check_coverage": null,
+        "checked_pass_rate": null,
+        "not_checked": 0,
+        "insufficient": 0,
+        "failed": 0,
+        "requires_review": 0
+      },
+      "sections": {
+        "overview": "evidence_quotes",
+        "industry_chain": "insufficient",
+        "competition": "insufficient",
+        "company_comparison": "insufficient",
+        "events_policy": "candidate_events",
+        "risks": "evidence_quotes",
+        "pending": "list"
+      }
+    },
+    "files": {
+      "report_707ca22f7d6b4e9ac7fd.md": "8597faf5d17542474a3ad1d65654c46d539058a0b39da520939c86923a61c71e",
+      "report_707ca22f7d6b4e9ac7fd.html": "325456bf11fa5c85b11953c7dbdf360989711de48c1024bca59902455caf25cb",
+      "report_707ca22f7d6b4e9ac7fd_card.md": "4a53332ad2401014d8991120ae390a2da9cdf2e20ec5c017bf2a9289ed103b0d"
+    }
+  },
+  "run_unchanged": true,
+  "passed": true
+}

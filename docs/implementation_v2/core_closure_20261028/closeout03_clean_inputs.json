@@ -1,0 +1,342 @@
+{
+ "python_executable": "D:\\vscode\\Project\\stock_strategy\\.venv-industry-r10\\Scripts\\python.exe",
+ "lock_sha256": "fc1ed7270cebf5c77a4325c4505e61740bd5166c26042c437135ebb50f7f2adf",
+ "installation": "Existing R10 locked environment reused; no new installation or download",
+ "versions": {
+  "akshare": "1.19.1",
+  "altair": "6.3.0",
+  "annotated-doc": "0.0.5",
+  "annotated-types": "0.8.0",
+  "anyio": "4.15.1",
+  "attrs": "26.1.0",
+  "backtrader": "1.9.78.123",
+  "beautifulsoup4": "4.15.0",
+  "blinker": "1.9.0",
+  "bs4": "0.0.2",
+  "cachetools": "7.2.4",
+  "certifi": "2026.10.19",
+  "cffi": "2.1.1",
+  "charset-normalizer": "3.5.2",
+  "clarabel": "0.11.1",
+  "click": "8.5.0",
+  "cloudpickle": "3.1.2",
+  "colorama": "0.4.6",
+  "contourpy": "1.3.3",
+  "curl_cffi": "0.16.3",
+  "cvxpy": "1.9.3",
+  "cycler": "0.12.1",
+  "decorator": "5.3.1",
+  "et_xmlfile": "2.0.0",
+  "faiss-cpu": "1.15.1",
+  "filelock": "4.2.4",
+  "fonttools": "4.67.0",
+  "formulaic": "1.2.2",
+  "fsspec": "2026.9.0",
+  "gitdb": "4.0.12",
+  "GitPython": "3.2.1",
+  "h11": "0.16.0",
+  "hf-xet": "1.7.0",
+  "highspy": "1.15.1",
+  "html5lib": "1.1",
+  "httpcore": "1.0.9",
+  "httpcore2": "2.16.0",
+  "httpx": "0.28.1",
+  "httpx2": "2.16.0",
+  "huggingface_hub": "1.33.0",
+  "idna": "3.20",
+  "iniconfig": "2.3.1",
+  "interface_meta": "2.0.1",
+  "Jinja2": "3.1.6",
+  "jiter": "0.17.0",
+  "joblib": "1.6.0",
+  "jsonpath": "0.82.2",
+  "jsonschema": "4.26.0",
+  "jsonschema-specifications": "2025.9.1",
+  "kiwisolver": "1.5.1",
+  "lxml": "6.1.3",
+  "Markdown": "3.11.2",
+  "markdown-it-py": "4.2.0",
+  "MarkupSafe": "3.0.4",
+  "matplotlib": "3.11.2",
+  "mdurl": "0.1.2",
+  "mini-racer": "0.14.1",
+  "mpmath": "1.3.0",
+  "narwhals": "2.27.1",
+  "networkx": "3.6.1",
+  "numpy": "2.4.4",
+  "openai": "3.13.0",
+  "openpyxl": "3.1.5",
+  "osqp": "1.1.3",
+  "packaging": "26.3",
+  "pandas": "3.0.2",
+  "patsy": "1.0.3",
+  "pillow": "12.3.0",
+  "pip": "23.2.1",
+  "plotly": "7.1.0",
+  "pluggy": "1.7.0",
+  "protobuf": "7.36.2",
+  "pyarrow": "23.0.1",
+  "pycparser": "3.11",
+  "pydantic": "2.14.1",
+  "pydantic_core": "2.50.1",
+  "pydeck": "0.9.3",
+  "Pygments": "2.21.0",
+  "PyMuPDF": "1.26.7",
+  "pyparsing": "3.3.3",
+  "pytest": "9.1.1",
+  "pytest-timeout": "2.4.0",
+  "python-dateutil": "3.0.0",
+  "PyYAML": "6.0.3",
+  "qdldl": "0.1.9.post1",
+  "referencing": "0.37.0",
+  "regex": "2026.9.29",
+  "requests": "2.34.2",
+  "rich": "15.0.0",
+  "rpds-py": "2026.9.1",
+  "safetensors": "0.8.0",
+  "scikit-learn": "1.8.0",
+  "scipy": "1.17.1",
+  "scs": "3.3.1",
+  "seaborn": "0.13.2",
+  "sentence-transformers": "5.4.1",
+  "setuptools": "65.5.0",
+  "shellingham": "1.5.4",
+  "simplejson": "4.2.0",
+  "six": "1.17.0",
+  "smmap": "5.0.3",
+  "sniffio": "1.3.1",
+  "soupsieve": "3.0.4",
+  "sparsediffpy": "0.6.1",
+  "statsmodels": "0.15.0",
+  "streamlit": "1.56.0",
+  "sympy": "1.14.0",
+  "tabulate": "0.10.0",
+  "tenacity": "9.2.1",
+  "threadpoolctl": "3.7.0",
+  "tokenizers": "0.22.2",
+  "toml": "0.10.2",
+  "torch": "2.11.0",
+  "tornado": "6.6",
+  "tqdm": "4.70.1",
+  "transformers": "5.7.0",
+  "truststore": "0.10.5",
+  "tushare": "1.4.29",
+  "typer": "0.27.3",
+  "typing-inspection": "0.4.4",
+  "typing_extensions": "4.16.0",
+  "tzdata": "2026.5",
+  "urllib3": "2.8.0",
+  "watchdog": "6.0.0",
+  "webencodings": "0.6.1",
+  "websocket-client": "1.9.2",
+  "wrapt": "2.5.1",
+  "xlrd": "2.0.2"
+ },
+ "copied_files": [
+  {
+   "path": "annotations/reviewed_relations_v1.json",
+   "sha256": "ed7e6741c077c0e84c5f70ce122293d54d67fe0180ed855cdb2435e639d4a5d2"
+  },
+  {
+   "path": "dictionaries/battery_entities_core_v2.json",
+   "sha256": "7275511188e6d87be6e690266312bee604475d3776868ae34ee3b5899bcae6b3"
+  },
+  {
+   "path": "evaluation/retrieval_dev_questions_v1.json",
+   "sha256": "b09e308eea4cf45b6319057c92104b762cc6d44a199dc7e89bf708fa156f4893"
+  },
+  {
+   "path": "financials/battery_metrics_v1.json",
+   "sha256": "40219a260219020582e916157173a53ee7879ed72b780c70a07a3f2a40dd5e81"
+  },
+  {
+   "path": "financials/metric_catalog_v1.json",
+   "sha256": "f17e1c5d3e9add0d0256884093426358e260b742741b8bf48bb6e57cdff8bdbc"
+  },
+  {
+   "path": "manifests/battery_sources_core_v2.json",
+   "sha256": "9bb54e312ee4ec75fb9e26bc2b33272e1d1d26fe32d8c30bea58e4d9187fbce6"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/1_Pooling/config.json",
+   "sha256": "aaa8861589f80c961a03cc86c7eeaef7605c1676b9ab55329d33a304738769c6"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/README.md",
+   "sha256": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/config.json",
+   "sha256": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/config_sentence_transformers.json",
+   "sha256": "940d5f50db195fa6e5e6a4f122c095f77880de259d74b14a65779ed48bdd7c56"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/model.safetensors",
+   "sha256": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/model_manifest.json",
+   "sha256": "428dd270c17ca426ab8934e86c36e338c462b333ecebf1c1764dc54f8fb11a8b"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/modules.json",
+   "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/sentence_bert_config.json",
+   "sha256": "84e39fda68ccbff05bfa723ae9c0e70e23e2ec373b76e0f8c6e71af72a693cbf"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/special_tokens_map.json",
+   "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/tokenizer.json",
+   "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/tokenizer_config.json",
+   "sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a"
+  },
+  {
+   "path": "models/bge-small-zh-v1.5/vocab.txt",
+   "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  },
+  {
+   "path": "sources/06/06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa.pdf",
+   "sha256": "06be1a045d1ec713113cdcf626abfa534e2068f358770d5940975818a5a538aa"
+  },
+  {
+   "path": "sources/0c/0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb.html",
+   "sha256": "0cb7c98328e13de086763a7d6b5ec8f7b2030029fd9748f419f19c76f48059fb"
+  },
+  {
+   "path": "sources/1c/1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32.html",
+   "sha256": "1c2e43fc7953fa635f36362cce79538a303d85ee0a47eb8cc1e07ad9304a5b32"
+  },
+  {
+   "path": "sources/28/28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652.pdf",
+   "sha256": "28f193e0c8f4d19b4868d451d29ad47d52f0c4ba8d3bf3f34705e5f8b885e652"
+  },
+  {
+   "path": "sources/29/2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4.pdf",
+   "sha256": "2975737e2371b27ffd6bdd47c06d07624729447271dd2ce83f88d0fb32d314a4"
+  },
+  {
+   "path": "sources/2a/2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1.pdf",
+   "sha256": "2a690cb2471c1f0d4539d909a9f068c03710a838ddd35313175790169e85eab1"
+  },
+  {
+   "path": "sources/3d/3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a.pdf",
+   "sha256": "3dcc9508ae6a66035f132b9a4e5dc4bde96c79b8c55a099d7a3da0c44120d66a"
+  },
+  {
+   "path": "sources/5d/5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0.pdf",
+   "sha256": "5d9152d8beb4d4a0f7347bb176ce5b161a45769cc12f0b224d39ad57fee965b0"
+  },
+  {
+   "path": "sources/5d/5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b.pdf",
+   "sha256": "5df877c420aa5569a39790ca8737278a3b15dee0b2c034ff84e6d53eb843aa9b"
+  },
+  {
+   "path": "sources/5e/5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04.pdf",
+   "sha256": "5e6d31c56f73e9ef5f664fb3b3211f58bf11b4931af7fbafb5fa905b803dcf04"
+  },
+  {
+   "path": "sources/60/6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471.pdf",
+   "sha256": "6081f0377617dddb82f900569d6458c278a7ab26697b34c87684188eac083471"
+  },
+  {
+   "path": "sources/62/62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2.html",
+   "sha256": "62a374e70625d61c042a9eedbf6e2dfd59a73df1b69aee7ceb629f394f32b9a2"
+  },
+  {
+   "path": "sources/69/69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906.pdf",
+   "sha256": "69decc23b29cc4f4af05eaac74ea31a2909392a5bb8b9ae9ab26414dd53a6906"
+  },
+  {
+   "path": "sources/76/769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba.pdf",
+   "sha256": "769e9fc195141e7f525d65f0daa308d441c7e39408f0dd584a3722cfc8a306ba"
+  },
+  {
+   "path": "sources/7c/7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259.pdf",
+   "sha256": "7c7811e050cecb1cb5483caed3472c07d83d568816312cd2bd17fded2be27259"
+  },
+  {
+   "path": "sources/83/83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08.pdf",
+   "sha256": "83a50217f16c1ec354aa5885d2c37a43d728f88444ad5a3130b12d354e4e0d08"
+  },
+  {
+   "path": "sources/86/865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d.pdf",
+   "sha256": "865d69b0da6dfa059de2c924e16eb8a4e5b11fabc1b19c985769baf44c94739d"
+  },
+  {
+   "path": "sources/8b/8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a.pdf",
+   "sha256": "8b4ab7e92d600876ec34e7d96cdce82b3e177894686478f8e05ac0b382f7852a"
+  },
+  {
+   "path": "sources/94/94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f.pdf",
+   "sha256": "94da19aaaf50205fa69d8afa9598262e1c785159c34c42f459bd1104fa14c46f"
+  },
+  {
+   "path": "sources/95/959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036.pdf",
+   "sha256": "959b00a12055470a63962303d90557dca90e84d104d92025aeb70805aa7cc036"
+  },
+  {
+   "path": "sources/95/959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e.pdf",
+   "sha256": "959d6d51d529fd5129c829d1358ad41d384c95560ef2f8dc23caedd91e01f33e"
+  },
+  {
+   "path": "sources/a1/a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa.pdf",
+   "sha256": "a1aafa48da5063d8e936bda0c6bc863dca9b8549061f1512a1b4faeec980a8aa"
+  },
+  {
+   "path": "sources/a9/a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee.pdf",
+   "sha256": "a9d7ad4059731e2efec864855ddb9e16d33fd794313b65be326cda3c38b05aee"
+  },
+  {
+   "path": "sources/b4/b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad.pdf",
+   "sha256": "b4f1713d7b821eb076c102711d177fe942ccc2bc8dd171ae5d7a95799a65b0ad"
+  },
+  {
+   "path": "sources/c4/c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea.pdf",
+   "sha256": "c42620b87a67995ed7c2bc78fbcc99bede6732fede6a0dbb3f49221ac1ec96ea"
+  },
+  {
+   "path": "sources/c9/c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365.pdf",
+   "sha256": "c9f9b49581e210a04959c782becfe6a7b86bd16d4082ec89b865f112d412a365"
+  },
+  {
+   "path": "sources/ca/cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba.pdf",
+   "sha256": "cacf470f2dea6d0cf64ed9aa61872c726f739129a3715876a0b1059d2a9168ba"
+  },
+  {
+   "path": "sources/cb/cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2.pdf",
+   "sha256": "cb01f44d74b1c6a190fa5607498fd50bb0d064b535c9728a4c3d12563e8979b2"
+  },
+  {
+   "path": "sources/d7/d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa.pdf",
+   "sha256": "d798d9243c5b096648dd15a9e77a84aea35eefbfccfa0baaa84d5a04b039b2fa"
+  },
+  {
+   "path": "sources/de/de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0.pdf",
+   "sha256": "de699eb9b96a0622977d26949d9919732c09d1cf70686480e7bde4f4326307d0"
+  },
+  {
+   "path": "sources/e7/e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4.html",
+   "sha256": "e7fa2709f4d0d84bf1eb9fe693b47a1bbc77e7c2f1492f4b2d2139dfb2c451b4"
+  },
+  {
+   "path": "sources/e9/e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3.pdf",
+   "sha256": "e9c2d7fdd088e151ccb6c8ad3d95587b2b014b10f2c9731508d23ce07fde4de3"
+  },
+  {
+   "path": "sources/f7/f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c.html",
+   "sha256": "f797d4cd851ceff2c54c8e0ca3cc0a1911c8fd591845a6ee9d3b3dffdc523b5c"
+  }
+ ],
+ "initial_run_outputs_empty": true
+}

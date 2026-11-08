@@ -1,0 +1,14 @@
+{
+  "scope": "Previously authorized GB38031-2025 official public page, no acquisition scope extension",
+  "checked_at": "2026-10-29T19:31:08+08:00",
+  "method": "web open official metadata page",
+  "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3AB693FAFF5D9716DF61C61D6FD2187A",
+  "standard": "GB 38031-2025",
+  "published_at": "2025-03-28",
+  "effective_at": "2026-07-01",
+  "technical_body_obtained": false,
+  "normal_download_endpoint_retried_this_time": false,
+  "observed": "Metadata and preview/download buttons are visible; rendered text reports browser preview unsupported. This read did not return technical body or a downloadable file link.",
+  "counted_as_new_body_source": false,
+  "restriction": "No CAPTCHA, login or access-control bypass; current page status is not backfilled into the unconfirmed 2025 cutoff."
+}

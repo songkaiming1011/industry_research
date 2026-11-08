@@ -1,0 +1,36 @@
+{
+  "stage": "R8",
+  "scope": "Closeout only; R9 and R10 not started",
+  "closeout_completed": true,
+  "overall_stage_status": "partial_missing_real_financial_values_and_human_review",
+  "run_id": "battery_r8_verify_003",
+  "report_id": "report_56619c16d55a44977996",
+  "profile": "verification",
+  "run_status": "building",
+  "published_snapshot": false,
+  "profile_acceptance": "not_run",
+  "offline_regression": {
+    "tests": 419,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "online_executed": false,
+  "online_not_executed": 4,
+  "r8_targeted_tests_passed": 30,
+  "real_artifact_checks": {
+    "passed": 171,
+    "failed": 0
+  },
+  "financial_facts": 0,
+  "human_report_review": "not_completed",
+  "research_cutoff_confirmation": "pending_user",
+  "code_version": "sha256:e88cb7d6b67aa51b04a74edbaa54afb7268d54e50ea87e8906ff0d5dab8bc1b5",
+  "historical_audit": {
+    "files": 16,
+    "unchanged": true
+  },
+  "source_and_run_manifests_unchanged_after_review": true,
+  "next_action": "Wait for user notice before R9",
+  "recorded_at": "2026-10-27T09:56:23.454565+08:00"
+}

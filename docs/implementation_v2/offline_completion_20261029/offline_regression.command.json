@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/industry",
+    "-m",
+    "not online",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "docs/implementation_v2/offline_completion_20261029/pytest_regression",
+    "--tb=short",
+    "--junitxml=docs/implementation_v2/offline_completion_20261029/offline_regression.xml"
+  ],
+  "exit_code": 0,
+  "seconds": 244.5,
+  "source_before": "sha256:579cc35bc63990af99edf29d8062f6066dff787edc91182a3bd517f7326a4573",
+  "source_after": "sha256:579cc35bc63990af99edf29d8062f6066dff787edc91182a3bd517f7326a4573",
+  "source_unchanged": true,
+  "finished_at": "2026-10-29T19:14:11.562641+08:00",
+  "log": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\offline_regression.log"
+}

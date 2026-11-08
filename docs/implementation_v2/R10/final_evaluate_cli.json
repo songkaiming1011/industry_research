@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/evaluate_industry.py",
+    "--run-id",
+    "demo_run_002",
+    "--split",
+    "all",
+    "--output",
+    "docs/implementation_v2/R10/final_evaluate_cli"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 134.89
+}

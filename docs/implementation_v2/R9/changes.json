@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "path": "app/industry_dashboard.py",
+      "sha256": "285b555042d65c751d85ebb34248ff2513ca060dcf0f24217961fc7309a03d47"
+    },
+    {
+      "path": "app/industry_workbench.py",
+      "sha256": "aa590dd65508df1e973758dfe864f945e222685b4b4552926d2e037f1acc360a"
+    },
+    {
+      "path": "industry_core/run_view.py",
+      "sha256": "e2bbcefe315159eed3a51d4dd1231a732590d193975c42f0754bdd21b799777c"
+    },
+    {
+      "path": "industry_core/dashboard_service.py",
+      "sha256": "92198ad161b91beb81a04af6dc157f8dd7860d95f1415c821d2ddb5ce61e0a28"
+    },
+    {
+      "path": "industry_visualization/evidence_cards.py",
+      "sha256": "86d51816460b5cd8e453211f5f7a2b287d9a866f2f2f4609964b9a961e14d890"
+    },
+    {
+      "path": "industry_visualization/event_timeline.py",
+      "sha256": "5b5c9c2ceafabe60d70b73fdd01b9200dac8550150b093388e10c3daa1bf46ee"
+    },
+    {
+      "path": "retrieval/stages.py",
+      "sha256": "7cb93efa7a452f642fa0c41c50904a79c6edf30046a9af30c39a2f3896b8c7c4"
+    },
+    {
+      "path": "industry_reporting/stages.py",
+      "sha256": "100a0e7fb60adacf246b2caad2736d5733eab559be31bc5b417f3d2f9487cc6d"
+    },
+    {
+      "path": "tests/industry/test_r9_dashboard.py",
+      "sha256": "b5b23245333f05cc90bad53270c308bd0b1ddf4f495ff81fa0caf2dac061b38c"
+    }
+  ],
+  "code_version": "sha256:b75565ebb14dd9684d28ba213854284287a258a9fe041d0fe99f0e3bf55b103b",
+  "locks_modified": false,
+  "thresholds_modified": false
+}

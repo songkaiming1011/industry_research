@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/replay_industry_questions.py",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--run-id",
+    "battery_followup_verify_006",
+    "--questions",
+    "docs/implementation_v2/core_closure_20261028/negative_future_cutoff_questions.json",
+    "--output",
+    "docs/implementation_v2/core_closure_20261028/rejected_future_cutoff_output"
+  ],
+  "exit_code": 2,
+  "elapsed_seconds": 69.86
+}

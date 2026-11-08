@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/industry_pipeline.py",
+    "accept",
+    "--config",
+    "config/industry/battery_r6_verification.json",
+    "--run-id",
+    "battery_followup_verify_006",
+    "--validation-inputs",
+    "data/industry/evaluation/human_work_followup006_20261028/validation_manifest.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 154.219
+}

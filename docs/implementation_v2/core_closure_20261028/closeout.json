@@ -1,0 +1,80 @@
+{
+ "scope": "core_closure_verification_only",
+ "source": "sha256:e37832118c21d1fb3ab10fb4eecb445d6a55d9d4bc3bccb2efc8cbaf2cae7972",
+ "code_and_offline_checks_passed": true,
+ "overall_final_acceptance_completed": false,
+ "main_run": "battery_core_verify_002",
+ "clean_run": "core_clean_verify_002",
+ "demo_run_unchanged": "demo_run_002",
+ "offline_tests": {
+  "tests": 581,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0
+ },
+ "online": {
+  "executed": false,
+  "count": 4,
+  "test_ids": [
+   "tests/industry/test_r7_qa.py::test_real_cloud_call_is_evidence_bound",
+   "tests/test_tushare.py::test_tushare_connection",
+   "tests/test_week7_day1-2.py::test_text_data_collection",
+   "tests/test_week7_day3-4.py::test_rag_system"
+  ]
+ },
+ "sources": 33,
+ "chunks": 16127,
+ "policy_bodies_added": 8,
+ "standard_body_obtained": false,
+ "model_official_files_matched": 11,
+ "metrics": 0,
+ "verified_metrics": 0,
+ "human_approved_relations": 0,
+ "human_judged_answers": 0,
+ "no_answer_false_answer_rate": null,
+ "cutoff_confirmed": false,
+ "minimal_gaps": [
+  "frozen_profile_binding",
+  "minimum_common_metrics",
+  "minimum_reviewed_relations",
+  "key_financial_check_coverage",
+  "key_financial_check_pass_rate",
+  "report_approved",
+  "human_browser_review",
+  "human_review_no_unresolved_critical_errors"
+ ],
+ "full_gaps": [
+  "frozen_profile_binding",
+  "minimum_sources",
+  "minimum_common_metrics",
+  "minimum_reviewed_relations",
+  "key_financial_check_coverage",
+  "key_financial_check_pass_rate",
+  "report_approved",
+  "minimum_evaluation_queries",
+  "recall_at_5",
+  "mrr_at_5",
+  "human_browser_review",
+  "human_review_no_unresolved_critical_errors",
+  "minimum_independent_report_reviewers",
+  "extraction_human_evaluated",
+  "extraction_quality_measured"
+ ],
+ "optional_features": "LLM_enhancement_and_additional_UI_deferred_by_user",
+ "pending": [
+  "cutoff_and_scope_confirmation",
+  "real_financial_registration_and_human_verification",
+  "human_relation_approval",
+  "independent_gold_and_extraction_labels",
+  "human_answer_judgements",
+  "two_independent_report_reviews",
+  "human_browser_and_15_minute_demo",
+  "17_more_independent_sources_and_structure",
+  "standard_technical_body",
+  "policy_relation_event_recall_evaluation",
+  "separately_authorized_cloud_test",
+  "new_quality_threshold_version_decision",
+  "minimal_full_builds"
+ ],
+ "report": "核心闭环补充实施与验收报告.md"
+}

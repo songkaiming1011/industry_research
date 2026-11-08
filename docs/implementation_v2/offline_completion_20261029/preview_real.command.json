@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/offline_completion_20261029/preview_real.py"
+  ],
+  "exit_code": 0,
+  "seconds": 67.047,
+  "source_before": "sha256:579cc35bc63990af99edf29d8062f6066dff787edc91182a3bd517f7326a4573",
+  "source_after": "sha256:579cc35bc63990af99edf29d8062f6066dff787edc91182a3bd517f7326a4573",
+  "source_unchanged": true,
+  "finished_at": "2026-10-29T19:12:03.805558+08:00",
+  "log": "D:\\vscode\\Project\\stock_strategy\\docs\\implementation_v2\\offline_completion_20261029\\preview_real.log"
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\vscode\\Project\\stock_strategy\\.venv-industry\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "docs/implementation_v2/R10/closeout_checks_final.py",
+    "--output",
+    "docs/implementation_v2/R10/final_closeout_checks.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 133.047
+}
