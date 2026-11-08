@@ -3,10 +3,12 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+from importlib import metadata
 import json
 import os
 from pathlib import Path
 import platform
+import re
 import socket
 import subprocess
 import sys
@@ -19,6 +21,30 @@ def digest(path):
 
 def git(root, *args):
     return subprocess.check_output(['git', '-C', str(root), *args], stderr=subprocess.DEVNULL).decode('utf-8').strip()
+
+
+def check_locked_environment(path, version_lookup=metadata.version):
+    packages = set()
+    for line in path.read_text(encoding='utf-8-sig').splitlines():
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        if not re.fullmatch(r'[A-Za-z0-9_.-]+==[^\s;]+', line):
+            raise ValueError('Unsupported line in the fixed collaboration lock file')
+        name, expected = line.split('==', 1)
+        normalized = re.sub(r'[-_.]+', '-', name).lower()
+        if normalized in packages:
+            raise ValueError('Duplicate package in the fixed lock file')
+        packages.add(normalized)
+        try:
+            actual = version_lookup(name)
+        except metadata.PackageNotFoundError:
+            raise ValueError('Missing locked package: ' + name) from None
+        if actual != expected:
+            raise ValueError('Installed version differs from the lock: ' + name)
+    if not packages:
+        raise ValueError('The fixed lock file must not be empty')
+    return len(packages)
 
 
 def main(argv=None):
@@ -60,6 +86,7 @@ def main(argv=None):
                 raise ValueError('Asset hash/size mismatch: ' + row['path'])
             total += row['bytes']
         phase = 'dependencies'
+        locked_packages = check_locked_environment(root / 'requirements-industry.lock.txt')
         check = subprocess.run([sys.executable, '-m', 'pip', 'check'], stdout=subprocess.PIPE,
                                stderr=subprocess.STDOUT)
         if check.returncode:
@@ -90,6 +117,7 @@ def main(argv=None):
             raise ValueError('Review workspace resolves to a different data root')
         preflight(work)
         summary = {'status': 'passed', 'asset_files': len(paths), 'asset_bytes': total,
+                   'locked_packages_verified': locked_packages,
                    'archive_checked': bool(args.archive), 'preflight': result,
                    'snapshot': {'run_id': view.context.run_id, 'profile': view.context.acceptance_profile,
                                 'status': view.context.run_status, 'artifacts': len(view.manifest['artifacts'])},

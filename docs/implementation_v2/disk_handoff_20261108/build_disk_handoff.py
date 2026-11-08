@@ -1,4 +1,5 @@
 """Copy the fixed external ZIP and current instructions into a standalone disk folder."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -16,6 +17,14 @@ def sha(path):
 
 
 def main():
+    global OUT
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    if args.output:
+        OUT = (ROOT / args.output).resolve()
+        if not OUT.is_relative_to(ROOT / 'docs'):
+            raise ValueError('Delivery must stay within the project docs directory')
     if OUT.exists():
         raise FileExistsError('Preserve existing disk deliveries; choose a new version')
     manifest_path = ROOT / 'docs/协作外置资产清单.json'
@@ -68,7 +77,7 @@ def main():
     readme_path.write_text(readme, encoding='utf-8')
     rows.append({'name': readme_path.name, 'bytes': readme_path.stat().st_size, 'sha256': sha(readme_path)})
     result = {
-        'asset_version': 'industry-disk-handoff-20261108-v1',
+        'asset_version': OUT.name,
         'repository': 'https://github.com/songkaiming1011/industry_research.git',
         'base_commit_before_handoff_changes': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT).decode().strip(),
         'code_rule': 'Clone latest main including check_industry_collaboration.py and both portable configurations; ZIP has no code.',
