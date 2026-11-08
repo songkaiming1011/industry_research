@@ -1,0 +1,17 @@
+{
+  "document": "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md",
+  "sha256": "d2004709bdfbec2a40c205510c1a863b173dfe509ada79f34fa805c333f5d702",
+  "bytes": 58345,
+  "task_summary_rows": 30,
+  "unique_task_detail_sections": 30,
+  "enhancement_test_mappings": 15,
+  "local_links_valid": 20,
+  "basis_commit": "101e381b6221d780884248916a6e66e48a5bc6d1",
+  "basis_run": "battery_offline_verify_001",
+  "business_tests_rerun": false,
+  "human_records_created": false,
+  "online_calls": false,
+  "tracked_diff_names": [
+    "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md"
+  ]
+}

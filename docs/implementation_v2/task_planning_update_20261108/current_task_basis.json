@@ -1,0 +1,56 @@
+{
+  "basis_commit": "101e381b6221d780884248916a6e66e48a5bc6d1",
+  "run_id": "battery_offline_verify_001",
+  "profile": "verification",
+  "run_status": "completed",
+  "sources": 33,
+  "chunks": 16127,
+  "graph_nodes": 67,
+  "relations": 110,
+  "relation_statuses": {
+    "candidate": 110
+  },
+  "events": 65,
+  "metrics_in_snapshot": 0,
+  "report_state": "draft",
+  "proposed_files_present": {
+    "retrieval/reranker_provider.py": false,
+    "industry_reporting/evidence_bundle.py": false,
+    "industry_core/enhancement_session.py": false,
+    "industry_reporting/enhanced_report.py": false,
+    "industry_evaluation/enhancement.py": false
+  },
+  "live_metric_counts": {
+    "financials/battery_metrics_v1.json": 0,
+    "financials/human_handoff_20261030/metrics.json": 0
+  },
+  "question_sets": {
+    "development": {
+      "questions": 15,
+      "label_statuses": {
+        "unlabeled": 15
+      }
+    },
+    "acceptance": {
+      "questions": 20,
+      "label_statuses": {
+        "unlabeled": 20
+      }
+    }
+  },
+  "first_batch_metric_codes": [
+    "revenue",
+    "net_profit_parent",
+    "rd_expense",
+    "operating_cash_flow",
+    "gross_margin",
+    "debt_to_asset_ratio"
+  ],
+  "not_performed": [
+    "new business build",
+    "test rerun",
+    "human annotation",
+    "online call",
+    "model download"
+  ]
+}
