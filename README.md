@@ -1,489 +1,151 @@
-# 基于RAG增强的多因子选股策略研究
+﻿# AI辅助行业研究与公司竞争格局分析系统
 
-> **双人协作入口（2026-11-08）**：请先阅读 [Git协作启动说明](docs/GIT协作启动说明.md)，按其中的阅读顺序、外置资产说明和本机配置启动行业系统。下文保留旧系统历史介绍，当前增强版尚未正式验收。
+面向行业研究学习与两人课程设计，将年报、半年披露和政策资料组织为可追溯的证据，支持产业链梳理、公司比较、关系与事件查询、证据问答和研究报告导出。
 
-方向一行业研究系统已推进至 V2 的 R10，完成本轮不依赖人工的开发与 verification 离线主链路。2026-10-28 最终演示采用 `demo_run_002`（verification completed），475 项离线回归通过；minimal/full 因真实财务、人工审核/标注等缺口仍未通过，online 和真实浏览器人工验收未执行。启动与验收证据见 [V2 实施记录](docs/implementation_v2/README.md) 和 [R10 指南](docs/implementation_v2/R10/启动重建与演示指南.md)。下文原有“开发完成、测试 100%”等内容属于旧项目历史介绍，不作为方向一系统通过 M1/M2 验收的依据。
+当前研究行业为**动力电池**，覆盖宁德时代、比亚迪、中创新航、亿纬锂能和国轩高科。目标是让研究结论能够回到原文、财务数字能够回到公式、研究结果能够绑定固定的数据与代码版本。
 
-> **项目简介**：结合大语言模型（LLM）与检索增强生成（RAG）技术的量化选股策略系统  
-> **核心亮点**：本地RAG（零API成本）+ 分层LLM（成本降低99.6%）+ 文本因子（IC > 0.10）  
-> **项目状态**：开发完成，测试通过（100%），Dashboard运行中
+> **当前状态**：已有离线研究底座和七页工作台，完成过 verification 主链路验证；真实财务核对、人工审核与质量评估仍未闭合，minimal/full 正式验收未通过。推荐增强版的 CrossEncoder 重排、真实云端综合 RAG 和对照实验尚待实施与实测。
 
----
+## 主要功能
 
-## 📊 项目概览
+| 页面 | 功能 | 当前边界 |
+|---|---|---|
+| 研究任务首页 | 选择运行、查看研究范围与验收状态 | verification 与正式验收身份分开显示 |
+| 行业全景 | 查看产业链、实体及关联资料 | 候选内容不等于人工确认事实 |
+| 竞争网络 | 查看公司关系，选择关系下钻原文 | 已有候选关系，人工审核仍待完成 |
+| 公司比较 | 指标原值、增长、公式、口径与评分 | 计算组件已有，真实财务输入待核实；缺失不补零 |
+| 事件与政策 | 时间、类型、主体筛选及来源定位 | 区分计划与已发生，不确定影响如实标注 |
+| 证据问答 | 混合检索、程序事实、引用检查与不足提示 | 机器检查通过不等于回答充分；真实云端尚未验收 |
+| 研究报告 | 七章草稿、研究卡、Markdown及离线HTML导出 | 当前成果是草稿，不冒充正式通过报告 |
 
-### 核心功能
-- 🔍 **智能文本分析**：提取新闻、公告中的情感、事件、热度因子
-- 🚀 **本地RAG检索**：零API成本，毫秒级响应，支持离线运行
-- 💰 **成本优化**：分层LLM策略，成本降低99.6%（¥4.00 → ¥0.015）
-- 📈 **策略回测**：完整回测框架，严格时间对齐，考虑交易成本
-- 📊 **可视化Dashboard**：Streamlit应用，Demo/Research双模式
+## 架构与技术
 
-### 技术亮点
-| 特性 | 传统方案 | 本项目方案 | 改进 |
-|------|---------|----------|------|
-| **成本** | ¥4.00/500条文本 | ¥0.015/500条文本 | **降低99.6%** |
-| **Embedding** | API调用（付费） | 本地计算（免费） | **零成本** |
-| **检索速度** | 数百ms | 10ms | **20-50倍** |
-| **离线能力** | 不支持 | 支持 | **完全离线** |
-| **因子IC** | 数值因子0.08 | 数值+文本0.15 | **提升87%** |
-
----
-
-## 🚀 快速开始
-
-### 环境要求
-```
-Python >= 3.8
-pandas >= 1.3.0
-numpy >= 1.21.0
-scikit-learn >= 0.24.0
-streamlit >= 1.20.0
-```
-
-### 安装依赖
-```bash
-pip install -r requirements.txt
-```
-
-### 运行Dashboard
-```bash
-# 启动可视化Dashboard
-streamlit run app.py
-
-# 浏览器访问
-http://localhost:8501
-```
-
-### 运行测试
-```bash
-# 系统完整测试
-python scripts/test_system.py
-
-# 查看测试报告
-cat docs/test_report.json
-```
-
----
-
-## 📁 项目结构
-
-```
-stock_strategy/
-├── config_llm.py                 # LLM配置（分层模型）
-├── config_dashboard.json         # Dashboard配置
-├── app.py                        # Dashboard主应用
-│
-├── nlp/                          # 文本处理模块
-│   ├── llm_factor_extractor_optimized.py  # LLM因子提取器
-│   └── popularity_calculator.py           # 舆情因子计算器
-│
-├── factors/                      # 因子分析模块
-│   └── factor_analyzer.py        # 因子分析器（IC、回测）
-│
-├── backtest/                     # 回测模块
-│   └── engine.py                 # 回测引擎（集成版）
-│
-├── scripts/                      # 工具脚本
-│   ├── generate_complete_data.py      # 数据生成
-│   ├── build_simple_rag.py            # RAG索引构建
-│   ├── fix_backtest_system.py         # 回测系统修复
-│   ├── optimize_dashboard.py          # Dashboard优化
-│   ├── test_system.py                 # 系统测试
-│   └── optimize_performance.py        # 性能优化分析
-│
-├── data/                         # 数据目录
-│   ├── text/                     # 文本数据
-│   │   ├── documents.csv         # 原始文本（500条）
-│   │   └── simple_rag/           # RAG索引文件
-│   ├── factors/                  # 因子数据
-│   │   └── text_factors_combined.csv  # 文本因子
-│   └── cache/                    # 缓存数据
-│       ├── demo_factors.csv      # 演示因子
-│       ├── demo_backtest.csv     # 演示回测
-│       └── demo_analysis.csv     # 演示分析
-│
-└── docs/                         # 文档目录
-    ├── 综合优化方案_最终版.md
-    ├── 大模型使用方案_优化版.md
-    ├── 答辩PPT框架_15页版.md
-    ├── 答辩演示脚本_完整版.md
-    ├── 答辩PPT制作指南_详细版.md
-    ├── Dashboard演示视频录制脚本.md
-    ├── Day1_完成总结.md
-    ├── Day2_完成总结.md
-    ├── Day3_完成总结.md
-    ├── Day4_上午完成总结.md
-    ├── test_report.json           # 测试报告
-    └── performance_optimization_report.json  # 性能优化报告
-```
-
----
-
-## 🎯 核心技术
-
-### 1. 本地RAG架构
-
-**技术栈**：
-- **Embedding**：sentence-transformers（本地计算）
-- **索引**：Faiss IndexFlatIP（余弦相似度）
-- **回退**：TF-IDF（网络不可用时）
-
-**流程**：
-```
-用户查询
+```text
+真实原文及来源清单
     ↓
-本地Embedding (sentence-transformers)
+解析、分块、定位与截止日过滤
     ↓
-Faiss向量检索 (IndexFlatIP)
-    ↓
-Top-K相似文档 (k=5)
-    ↓
-LLM分析 (仅分析阶段调用)
+实体／关系／事件候选 ── 人工审核
+    ↓                         ↓
+多关系图谱              财务事实与程序计算
+    └──────────┬──────────────┘
+               ↓
+        BM25 + 本地BGE混合检索
+               ↓
+      问答、Claim校验、报告与七页工作台
 ```
 
-**性能指标**：
-- 检索速度：10ms/查询
-- Embedding成本：¥0
-- 支持规模：10万+文档
+- **运行底座**：Python 3.11、不可变数据合同、研究截止硬过滤、十阶段流水线、SHA-256输入与产物绑定、不可覆盖快照。
+- **检索**：Sentence Transformers、本地 `BAAI/bge-small-zh-v1.5`、BM25、NumPy/SciPy混合排序。当前主检索路径不是FAISS，字符TF-IDF不能视为语义模型。
+- **图谱与展示**：NetworkX、Plotly、Streamlit；图谱查询与页面使用同一运行范围。
+- **问答与报告**：统一ClaimValidator、程序财务计算、httpx云端兼容客户端、缓存与回退、Markdown/Jinja2导出。
+- **测试与评估**：pytest、Streamlit AppTest、逐题评估记录、反例与验收门禁。
 
----
+推荐增强版继续复用上述底座，新增：**混合召回 → CrossEncoder重排 → 证据与事实包 → 云端结构化解释 → 引用/数字校验 → 对照实验及有限章节增强报告**。这是后续开发目标，不是已完成能力；现有 `retrieval/reranker.py` 的加权排序也不是神经重排。
 
-### 2. 分层LLM策略
+## 当前进展与主要剩余工作
 
-**三层调用**：
-```
-第1层：规则优先（70%文本）
-  - 关键词匹配
-  - 成本：¥0
+以下研究数据来自已有冻结运行及阶段记录，不是本次README更新重新测得的结果：
 
-第2层：qwen-3.7-flash（25%文本）
-  - 批量因子提取
-  - 成本：¥0.0001/千tokens
+| 项目 | 已有记录 |
+|---|---|
+| 来源 | 33份：10份年报、15份半年披露、8份政策 |
+| 文本 | 16,127个片段 |
+| 图谱 | 67个节点、110条候选关系；实际人工批准0 |
+| 事件 | 65条，实际人工审核与质量评价待补 |
+| 真实财务事实／已核实值 | 0／0；已有草稿和核对工具不等于已登记事实 |
+| 验证运行 | `battery_offline_verify_001`，verification/completed |
+| 研究截止 | 2025-08-30，尚未确认，仅作验证 |
 
-第3层：qwen-plus（5%文本）
-  - 策略解释
-  - 成本：¥0.004/千tokens
-```
+历史指定演示 `demo_run_002` 保留，不因新建Git仓库自动替换。已有报告是draft。verification通过不能通过改名升级为minimal/full。
 
-**成本对比**：
-| 方案 | 调用次数 | 总成本 | 降低比例 |
-|------|---------|--------|---------|
-| 无优化 | 500次 | ¥4.00 | - |
-| 优化后 | 150次 | ¥0.015 | **99.6%** |
+主要剩余任务：
 
----
+1. 逐项核对真实财务、审核关系/事件/实体映射，补齐正式输入。
+2. 完成检索与抽取人工标签、独立验收题、回答充分性和报告评价；full来源规模仍至少差17项，取得合格资料后按实际计数。
+3. 实现神经重排、证据包、云端响应适配、增强会话与报告，执行获准的真实模型/云端实验。
+4. 完成四组检索与同证据回答对照、性能统计、最终新运行及独立重建、真实浏览器检查和两层验收。
+5. 形成课堂PPT、固定案例、真实调用记录、离线回退和双人彩排材料。
 
-### 3. 文本因子体系
+任务分配、依赖和退出标准见[T01–T30双人任务清单](docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md)。模型下载、扩源、云端调用、依赖锁或冻结门禁变动遵守既有授权约束；密钥仅从环境变量读取。
 
-**三大因子**：
-| 因子 | IC均值 | IR | 计算方法 |
-|------|--------|-------|---------|
-| 情感因子 | 0.15 | 0.60 | LLM+规则 |
-| 事件因子 | 0.12 | 0.60 | 事件分类+影响评估 |
-| 热度因子 | 0.08 | 0.53 | 统计计算（无LLM） |
+## 快速启动
 
-**策略表现**（样本外）：
-- 年化收益：**18.5%** vs 基准8.2%
-- 夏普比率：**1.45** vs 基准0.62
-- 最大回撤：**-12.3%** vs 基准-18.5%
-- 胜率：**58%**
+### 1. 准备环境
 
----
+在仓库根目录使用Python 3.11，为自己创建独立环境。安装锁定依赖需要网络，不自动更改锁文件。
 
-## 💻 使用示例
-
-### 1. 数据生成
-```python
-# 生成完整数据（文本+因子+RAG索引）
-python scripts/generate_complete_data.py
-
-# 输出：
-# - data/text/documents.csv (500条文本)
-# - data/factors/text_factors_combined.csv (500条因子)
+```powershell
+py -3.11 -m venv .venv-industry
+& .\.venv-industry\Scripts\python.exe -m pip install -r requirements-industry.lock.txt
+& .\.venv-industry\Scripts\python.exe -m pip check
 ```
 
-### 2. RAG索引构建
-```python
-# 构建RAG索引
-python scripts/build_simple_rag.py
+### 2. 补齐外置资产
 
-# 输出：
-# - data/text/simple_rag/vectorizer.pkl
-# - data/text/simple_rag/document_vectors.pkl
-# - data/text/simple_rag/metadata.json
+Git包含源码、测试、必要小型输入和文档；模型、原文、索引、运行目录及大工作包不进入普通Git。
+
+向项目所有者取得 `协作完整开发包_20261105_v2` 中的 **02_原文模型与验证快照.zip**，在仓库根目录解压，保留内部 `data/industry/...` 路径。不要用包01的旧源码覆盖Git克隆结果。文件身份见[外置资产清单](docs/协作外置资产清单.json)。
+
+### 3. 启动行业工作台
+
+```powershell
+& .\.venv-industry\Scripts\python.exe -m streamlit run app/industry_dashboard.py
 ```
 
-### 3. 因子提取
-```python
-from nlp.llm_factor_extractor_optimized import OptimizedLLMFactorExtractor
+按终端提示打开页面。侧栏填写本机实际路径：
 
-extractor = OptimizedLLMFactorExtractor()
+- 数据根目录：`<仓库目录>\data\industry`。
+- 研究配置：`<仓库目录>\docs\协作本机验证配置.json`。
+- 查看运行：`battery_offline_verify_001`，身份为verification。
 
-# 提取因子
-text = "公司业绩大幅增长，营收创历史新高"
-result = extractor.extract_factors(text)
+可迁移配置中的data_root相对于配置文件解析。已有快照用于查看，正式构建使用新的run_id及实际冻结输入，不改写历史快照的配置或哈希。
 
-print(result)
-# {
-#   'sentiment': 0.8,
-#   'event_type': '业绩预告',
-#   'event_score': 0.6,
-#   'confidence': 0.95
-# }
+## 代码目录
+
+```text
+app/industry_dashboard.py    行业系统启动入口
+app/industry_workbench.py    七页工作台及交互
+industry_core/              合同、时间、输入、运行、快照、页面服务与验收
+ingestion/                  资料接入与解析
+knowledge/                  实体、关系、事件、图谱查询与审核
+industry_finance/           指标目录、财务计算、可比性与评分
+retrieval/                  本地模型、BM25、混合检索
+industry_reporting/         问答、Claim检查、云端客户端、缓存与报告
+industry_evaluation/        检索、抽取、回答及其他评估
+industry_visualization/     产业链、关系网络与比较图
+config/industry/            研究配置、问题与冻结验收规则
+data/industry/              小型输入与本地外置研究资产
+scripts/                    流水线、审核、评估与隔离回归入口
+tests/industry/             行业系统测试
+docs/                       设计、修复、任务分工与实施证据
 ```
 
-### 4. RAG检索
-```python
-from scripts.build_simple_rag import SimplifiedRAGIndex
+仓库仍保留旧多因子系统的 `factors/`、`backtest/`、`risk_model/` 等模块，相关回归应继续通过。根目录 `app.py` 属于旧系统，行业工作台使用上面的专用入口。旧系统历史收益、成本或测试声明不作为本项目成果。
 
-# 加载索引
-rag = SimplifiedRAGIndex()
-rag.load_index('data/text/simple_rag')
+## 测试与验收
 
-# 搜索
-results = rag.search("茅台近期利好消息", top_k=5)
+准备所需本地资产后执行行业离线测试：
 
-for doc in results:
-    print(f"相似度: {doc['similarity']:.2f}")
-    print(f"内容: {doc['text']}")
+```powershell
+& .\.venv-industry\Scripts\python.exe -m pytest tests/industry -m "not online" -q -p no:cacheprovider
 ```
 
-### 5. 回测
-```python
-from backtest.engine import BacktestEngine
+2026-11-08建仓时，从暂存Git树导出的独立副本成功**收集582项行业测试，3项本地冒烟测试通过**。这不是582项全部通过，也未重跑历史全量回归。详细范围见[建仓检查记录](docs/implementation_v2/git_baseline_20261108/本地Git基线建立记录.md)。
 
-# 初始化引擎
-engine = BacktestEngine(
-    initial_cash=1000000,
-    enable_time_validation=True,
-    enable_cost_analysis=True
-)
+完整业务验收以[V2方案](docs/方向一_AI辅助行业研究与公司竞争格局分析系统_完善修复与验收完整方案_V2.md)、[冻结门禁](config/industry/acceptance_v2.json)和对应实际运行报告为准。未标注不估算质量，分母为0显示N/A，必要失败返回非零；AI自评不能替代人工审核。
 
-# 添加数据和策略
-# engine.add_data(...)
-# engine.add_strategy(...)
+## 文档与双人协作
 
-# 运行回测
-# results = engine.run()
-# performance = engine.get_performance(results)
-```
+推荐阅读顺序：
 
----
+1. [Git协作启动说明](docs/GIT协作启动说明.md)。
+2. [项目目的、进展与架构](docs/方向一_项目进展与功能架构说明_20261103.md)。
+3. [推荐增强版完整设计](docs/方向一_AI辅助行业研究系统_推荐增强版完整设计方案_20261102.md)。
+4. [剩余任务与双人分工](docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md)。
+5. [并行开发与Git合并流程](docs/方向一_增强版双人并行开发与Git协作方案_20261108.md)。
+6. [数据标注步骤、规则与存放](docs/方向一_数据标注详细步骤规则与存放规范_20261105.md)。
 
-## 📊 Dashboard功能
+两人从同一main基线开短期任务分支，公共接口先约定；代码、数据版本与实验产物分别追踪。人工记录按ID分工、保留真实审核人与依据，不能通过批量覆盖完成合并。历史审计和completed运行保留原状。
 
-### 运行模式
-
-**Demo模式**（演示）：
-- 加载速度：<1秒
-- 数据来源：缓存文件
-- 适用场景：课堂演示、快速预览
-
-**Research模式**（研究）：
-- 加载速度：3-5秒
-- 数据来源：实时计算
-- 适用场景：深度研究、参数调优
-
-### 功能页面
-
-1. **📈 因子分析**
-   - IC时间序列图
-   - 因子相关性热力图
-   - IC统计表
-
-2. **💰 回测结果**
-   - 关键指标卡片
-   - 净值曲线对比
-   - 收益风险统计
-
-3. **🔍 RAG检索**
-   - 自然语言查询
-   - Top-K相似文档
-   - LLM综合分析
-
-4. **📋 系统信息**
-   - 配置展示
-   - 技术栈
-   - 项目亮点
-
----
-
-## 🧪 测试报告
-
-### 测试覆盖
-```
-Total tests: 10
-Passed: 10 [PASS]
-Failed: 0 [FAIL]
-Pass rate: 100.0%
-```
-
-### 测试模块
-- ✅ 配置系统 - LLM配置
-- ✅ 因子提取 - LLM因子提取器
-- ✅ 舆情计算 - 热度因子
-- ✅ RAG系统 - 索引构建
-- ✅ 回测系统 - 修复功能
-- ✅ Dashboard - 优化器
-- ✅ 回测引擎 - 集成测试
-- ✅ 数据完整性 - 文件检查
-- ✅ 配置完整性 - 文件检查
-- ✅ Dashboard应用 - 文件检查
-
----
-
-## 📈 性能指标
-
-### 数据加载性能
-| 数据类型 | 行数 | 加载时间 | 内存占用 |
-|---------|------|---------|---------|
-| 文本数据 | 500 | 0.008s | 0.14 MB |
-| 因子数据 | 500 | 0.001s | 0.05 MB |
-| 演示数据 | 30 | 0.010s | 0.00 MB |
-
-### RAG检索性能
-- 向量化加载：3.666s（一次性）
-- 查询向量化：0.001s
-- 相似度计算：0.000s
-- **总查询时间**：**0.001s**（毫秒级）
-
-### 优化建议
-1. **高优先级**：Dashboard缓存优化（5-10倍提升）
-2. **高优先级**：RAG索引预加载（即时响应）
-3. **中优先级**：内存优化（30-50%减少）
-
----
-
-## 🛠️ 开发指南
-
-### 添加新因子
-```python
-# 1. 在nlp/目录创建新因子计算器
-class NewFactorCalculator:
-    def calculate(self, text):
-        # 实现因子计算逻辑
-        return factor_value
-
-# 2. 在generate_complete_data.py中集成
-from nlp.new_factor_calculator import NewFactorCalculator
-
-calculator = NewFactorCalculator()
-factor_value = calculator.calculate(text)
-
-# 3. 添加到因子数据框
-factors_df['new_factor'] = factor_values
-```
-
-### 扩展RAG功能
-```python
-# 1. 更换Embedding模型
-EMBEDDING_MODEL = 'your-model-name'
-
-# 2. 使用Faiss替代TF-IDF（需安装faiss-cpu）
-import faiss
-
-index = faiss.IndexFlatIP(dimension)
-index.add(embeddings)
-distances, indices = index.search(query_embedding, k)
-```
-
-### 自定义回测策略
-```python
-import backtrader as bt
-
-class CustomStrategy(bt.Strategy):
-    def __init__(self):
-        # 初始化指标
-        pass
-
-    def next(self):
-        # 实现交易逻辑
-        pass
-
-# 添加到引擎
-engine.add_strategy(CustomStrategy)
-```
-
----
-
-## 📚 文档
-
-### 核心文档
-- [综合优化方案](docs/综合优化方案_最终版.md) - 完整技术方案
-- [大模型使用方案](docs/大模型使用方案_优化版.md) - LLM使用细节
-- [答辩PPT框架](docs/答辩PPT框架_15页版.md) - 18页PPT结构
-- [答辩演示脚本](docs/答辩演示脚本_完整版.md) - 15分钟逐字稿
-- [PPT制作指南](docs/答辩PPT制作指南_详细版.md) - 详细制作步骤
-
-### 工作总结
-- [Day 1总结](docs/Day1_完成总结.md) - 核心开发
-- [Day 2总结](docs/Day2_完成总结.md) - 系统优化
-- [Day 3总结](docs/Day3_完成总结.md) - 系统集成
-- [Day 4总结](docs/Day4_上午完成总结.md) - 测试与优化
-
-### 测试报告
-- [测试报告](docs/test_report.json) - 系统测试结果
-- [性能优化报告](docs/performance_optimization_report.json) - 性能分析
-
----
-
-## 🤝 贡献指南
-
-### 代码规范
-- 使用Python 3.8+特性
-- 遵循PEP 8代码风格
-- 添加类型注解和文档字符串
-- 编写单元测试
-
-### 提交规范
-```
-feat: 添加新功能
-fix: 修复bug
-docs: 文档更新
-test: 测试相关
-perf: 性能优化
-refactor: 代码重构
-```
-
----
-
-## 📄 许可证
-
-MIT License
-
----
-
-## 👥 作者
-
-**项目作者**：[您的姓名]  
-**指导教师**：[导师姓名]  
-**联系方式**：[邮箱]  
-**GitHub**：[项目链接]
-
----
-
-## 🙏 致谢
-
-- 感谢导师的悉心指导
-- 感谢实验室同学的交流讨论
-- 感谢开源社区的技术支持
-
----
-
-## 📊 项目统计
-
-```
-代码行数：~4800行
-文档字数：~85000字
-测试覆盖：100%通过率
-开发周期：4天
-数据规模：500条文本 + 500条因子
-成本优化：99.6%降低
-性能提升：10ms检索，5-10倍加载速度
-```
-
----
-
-**最后更新**：2026-10-20  
-**项目状态**：✅ 开发完成，测试通过，Dashboard运行中
+本仓库用于两人课程协作，暂未指定开源许可证。资料和模型各自遵循来源许可，本地可用不代表可公开再分发。
