@@ -12,7 +12,7 @@ MODULES = {'analysis', 'app', 'backtest', 'config', 'factors', 'industry_core',
            'industry_visualization', 'ingestion', 'knowledge', 'ml', 'models',
            'nlp', 'notebooks', 'retrieval', 'risk_model', 'scripts', 'tests', 'utils', 'visualization'}
 TEXT = {'.py', '.sh', '.yaml', '.yml', '.json', '.ini', '.txt', '.md', '.toml',
-        '.html', '.css', '.js', '.ipynb', '.csv'}
+        '.html', '.css', '.js', '.ipynb', '.csv', '.bat', '.ps1', '.cmd'}
 PATTERNS = {
     'provider_key': re.compile(r'\bsk-[A-Za-z0-9_-]{24,}\b'),
     'aws_access_key': re.compile(r'\bAKIA[0-9A-Z]{16}\b'),
@@ -56,6 +56,8 @@ def select():
                 allowed = False
             if parts and parts[0] == 'docs':
                 allowed = path.suffix.lower() in {'.md', '.py', '.json', '.txt'} and path.stat().st_size <= 2 * 1024**2
+                if rel == 'docs/implementation_v2/human_handoff_20261030/tasks.json':
+                    allowed = True
             if path.stat().st_size > 10 * 1024**2:
                 allowed = False
             if allowed:

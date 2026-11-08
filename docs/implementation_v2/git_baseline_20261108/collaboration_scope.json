@@ -1,0 +1,54 @@
+{
+  "source_and_config_files_checked": 240,
+  "untracked_source_or_config": [],
+  "reading_documents": [
+    {
+      "path": "README.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/GIT协作启动说明.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/方向一_项目进展与功能架构说明_20261103.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/方向一_AI辅助行业研究系统_推荐增强版完整设计方案_20261102.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/方向一_推荐增强版剩余任务与双人分工执行清单_20261103.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/方向一_增强版双人并行开发与Git协作方案_20261108.md",
+      "tracked": true,
+      "untracked_local_links": []
+    },
+    {
+      "path": "docs/方向一_数据标注详细步骤规则与存放规范_20261105.md",
+      "tracked": true,
+      "untracked_local_links": [
+        {
+          "path": "data/industry/sources",
+          "exists_locally": true
+        }
+      ]
+    }
+  ],
+  "external_asset_count": 116,
+  "external_groups": {
+    "evaluation": 3,
+    "models": 12,
+    "runs": 68,
+    "sources": 33
+  },
+  "scope": "Current business/test modules and reading route; generated copies are not source modules."
+}

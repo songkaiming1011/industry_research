@@ -233,7 +233,6 @@ credentials.json
 /docs/implementation_v2/followup_20261028/exit_verification_release/r0-pytest.xml
 /docs/implementation_v2/followup_20261028/previous_snapshot_ui_outputs/report_eadd583da0ea2c952c98.html
 /docs/implementation_v2/followup_20261028/run_durable.ps1
-/docs/implementation_v2/human_handoff_20261030/tasks.json
 /docs/implementation_v2/offline_completion_20261029/app_test_outputs/report_aeb73f1e553e65b367c8.html
 /docs/implementation_v2/offline_completion_20261029/delivery/exports/report_d84dc8353d1ef2e7af55.html
 /docs/implementation_v2/offline_completion_20261029/exit_verification/r0-pytest.xml
@@ -242,4 +241,3 @@ credentials.json
 /docs/implementation_v2/offline_completion_20261029/offline_regression.xml
 /docs/implementation_v2/offline_completion_20261029/preview_real/report_590ea0c1ccbff689e57f.html
 /docs/implementation_v2/offline_completion_20261029/source_changes.diff
-/scripts/start.bat
