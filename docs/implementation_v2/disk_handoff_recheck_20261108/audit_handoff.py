@@ -68,7 +68,13 @@ def ui_check(checkout):
         app.button(key='iv_ask').click().run()
         assert not app.exception and not app.error
         answer = app.session_state['iv_result_answer']
-        assert answer['evidence'] and answer['execution']['effective_mode'] == 'offline'
+        print(json.dumps({'qa_diagnostic': {'status': answer['answer_status'], 'evidence_count': len(answer['evidence']),
+                                          'effective_mode': answer['execution']['effective_mode'],
+                                          'missing_conditions': answer['missing_conditions']}}, ensure_ascii=False), flush=True)
+        assert answer['evidence']
+        assert answer['execution']['requested_mode'] == 'offline'
+        assert answer['execution']['effective_mode'] == 'local_template'
+        assert answer['execution']['effective_model'] is None
         app.radio(key='industry_page').set_value('研究报告').run()
         app.button(key='iv_generate_report').click().run()
         assert not app.exception and not app.error

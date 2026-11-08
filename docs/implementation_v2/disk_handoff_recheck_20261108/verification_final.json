@@ -1,0 +1,59 @@
+{
+  "remote_checkout_commit": "e9cf8b89e8c61f653e5002fe4685be1da0591209",
+  "tracked_files": 1113,
+  "local_source_config_files_checked": 252,
+  "external_assets": 116,
+  "required_raw_inputs_covered": 82,
+  "git_zip_overlap": 0,
+  "package_matches_remote_files": true,
+  "zip_all_member_hashes_verified": true,
+  "reading_documents": 8,
+  "reading_local_links_checked": 80,
+  "status": "passed",
+  "initial_checks": [
+    {
+      "name": "setup_semantic",
+      "exit_code": 0
+    },
+    {
+      "name": "full_industry_offline",
+      "exit_code": 0
+    },
+    {
+      "name": "real_snapshot_apptest",
+      "exit_code": 1
+    }
+  ],
+  "followup_checks": [
+    {
+      "name": "real_snapshot_apptest_retry02",
+      "exit_code": 0,
+      "reused": true,
+      "source": "Previously observed successful subprocess and its complete output log"
+    },
+    {
+      "name": "relation_review_list_final",
+      "exit_code": 0
+    }
+  ],
+  "initial_audit_failure_retained": true,
+  "audit_failure_reason": "Audit compared effective_mode with offline; existing contract uses requested_mode=offline and effective_mode=local_template.",
+  "corrected_checks": [
+    "nonempty evidence",
+    "requested_mode=offline",
+    "effective_mode=local_template",
+    "effective_model=None"
+  ],
+  "runtime_code_version": "sha256:2ce2814fa2cbc3dfbbe2bb122038725981738379c24ed04d4e3067fd5e318b34",
+  "excluded_ignored_local_scratch_sources": [
+    "tmp/pdfs/build_privacy_preparation.py",
+    "tmp/pdfs/check_privacy_preparation.py"
+  ],
+  "delivered_source_hashes_match": true,
+  "tracked_tree_unchanged": true,
+  "fresh_locked_dependency_install": false,
+  "partner_account_push": false,
+  "human_browser_check": false,
+  "cloud_calls": false,
+  "model_downloads": false
+}

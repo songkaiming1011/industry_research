@@ -1,0 +1,14 @@
+{
+  "fresh_virtual_environment_created": true,
+  "dependency_install_attempted": false,
+  "expected_exit": 1,
+  "actual_exit": 1,
+  "result": {
+    "status": "failed",
+    "phase": "dependencies",
+    "error_type": "ValueError",
+    "message": "Missing locked package: akshare"
+  },
+  "network_downloads": false,
+  "environment_used_for_positive_validation": false
+}

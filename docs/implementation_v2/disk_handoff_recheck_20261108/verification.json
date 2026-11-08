@@ -1,0 +1,26 @@
+{
+  "remote_checkout_commit": "e9cf8b89e8c61f653e5002fe4685be1da0591209",
+  "checks": [
+    {
+      "name": "setup_semantic",
+      "exit_code": 0
+    },
+    {
+      "name": "full_industry_offline",
+      "exit_code": 0
+    },
+    {
+      "name": "real_snapshot_apptest",
+      "exit_code": 1
+    }
+  ],
+  "tracked_files": 1113,
+  "local_source_config_files_checked": 252,
+  "external_assets": 116,
+  "required_raw_inputs_covered": 82,
+  "git_zip_overlap": 0,
+  "package_matches_remote_files": true,
+  "zip_all_member_hashes_verified": true,
+  "reading_documents": 8,
+  "reading_local_links_checked": 80
+}
