@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "name": "relocated_semantic",
+      "exit_code": 0,
+      "expected_exit_code": 0
+    },
+    {
+      "name": "collection",
+      "exit_code": 0,
+      "expected_exit_code": 0
+    },
+    {
+      "name": "smoke",
+      "exit_code": 0,
+      "expected_exit_code": 0
+    },
+    {
+      "name": "wrong_project_root",
+      "exit_code": 1,
+      "expected_exit_code": 1
+    },
+    {
+      "name": "corrupt_archive_rejected",
+      "exit_code": 1,
+      "expected_exit_code": 1
+    }
+  ],
+  "separate_clone": true,
+  "asset_files": 116,
+  "archive_extracted_and_checked": true,
+  "package_manifest_verified": true,
+  "same_existing_virtual_environment_used": true,
+  "fresh_dependency_install": false,
+  "partner_browser_check": false,
+  "partner_remote_push_check": false,
+  "full_regression": false,
+  "network_downloads": false,
+  "cloud_calls": false
+}

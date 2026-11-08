@@ -40,7 +40,7 @@ def select():
         elif parts[0] == 'docs':
             dirs[:] = [d for d in dirs if not (
                 d.startswith(('协作', 'pytest', 'test_', 'before', '.'))
-                or d in {'models', 'runs', 'data', 'sources', 'chrome_profile', 'Default', 'before', 'clone_check'}
+                or d in {'models', 'runs', 'data', 'sources', 'chrome_profile', 'Default', 'before', 'clone_check', 'relocation_check'}
                 or 'clean' in d.lower() or d == 'generated_v2')]
         for name in names:
             path = Path(parent) / name
